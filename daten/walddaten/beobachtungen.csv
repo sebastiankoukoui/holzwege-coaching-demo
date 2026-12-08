@@ -1,0 +1,440 @@
+source_id,geography_type,geography_code,geography_name,reference_period,measure,category_code,category_label,category_kind,value,unit,value_status,standard_error_relative_percent,standard_error_status
+bfs_fs_0703010000_102,canton,AG,Aargau,2025,harvest,broadleaves,Laubholz,species_group,174944,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,AG,Aargau,2025,harvest,conifers,Nadelholz,species_group,166972,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,AG,Aargau,2025,harvest,total,Holzartengruppe - Total,total,341916,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,AI,Appenzell Innerrhoden,2025,harvest,broadleaves,Laubholz,species_group,1949,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,AI,Appenzell Innerrhoden,2025,harvest,conifers,Nadelholz,species_group,16728,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,AI,Appenzell Innerrhoden,2025,harvest,total,Holzartengruppe - Total,total,18677,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,AR,Appenzell Ausserrhoden,2025,harvest,broadleaves,Laubholz,species_group,6580,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,AR,Appenzell Ausserrhoden,2025,harvest,conifers,Nadelholz,species_group,34942,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,AR,Appenzell Ausserrhoden,2025,harvest,total,Holzartengruppe - Total,total,41522,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,BE,Bern,2025,harvest,broadleaves,Laubholz,species_group,284402,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,BE,Bern,2025,harvest,conifers,Nadelholz,species_group,674392,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,BE,Bern,2025,harvest,total,Holzartengruppe - Total,total,958794,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,BL,Basel-Landschaft,2025,harvest,broadleaves,Laubholz,species_group,97593,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,BL,Basel-Landschaft,2025,harvest,conifers,Nadelholz,species_group,37001,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,BL,Basel-Landschaft,2025,harvest,total,Holzartengruppe - Total,total,134594,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,BS,Basel-Stadt,2025,harvest,broadleaves,Laubholz,species_group,2398,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,BS,Basel-Stadt,2025,harvest,conifers,Nadelholz,species_group,0,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,BS,Basel-Stadt,2025,harvest,total,Holzartengruppe - Total,total,2398,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,country,CH,Schweiz,2025,harvest,broadleaves,Laubholz,species_group,1643625,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,country,CH,Schweiz,2025,harvest,conifers,Nadelholz,species_group,3214799,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,country,CH,Schweiz,2025,harvest,total,Holzartengruppe - Total,total,4858424,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,FR,Freiburg,2025,harvest,broadleaves,Laubholz,species_group,74670,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,FR,Freiburg,2025,harvest,conifers,Nadelholz,species_group,204108,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,FR,Freiburg,2025,harvest,total,Holzartengruppe - Total,total,278778,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,GE,Genf,2025,harvest,broadleaves,Laubholz,species_group,7084,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,GE,Genf,2025,harvest,conifers,Nadelholz,species_group,1259,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,GE,Genf,2025,harvest,total,Holzartengruppe - Total,total,8343,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,GL,Glarus,2025,harvest,broadleaves,Laubholz,species_group,14758,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,GL,Glarus,2025,harvest,conifers,Nadelholz,species_group,27801,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,GL,Glarus,2025,harvest,total,Holzartengruppe - Total,total,42559,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,GR,Graubünden,2025,harvest,broadleaves,Laubholz,species_group,23071,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,GR,Graubünden,2025,harvest,conifers,Nadelholz,species_group,328042,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,GR,Graubünden,2025,harvest,total,Holzartengruppe - Total,total,351113,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,JU,Jura,2025,harvest,broadleaves,Laubholz,species_group,82061,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,JU,Jura,2025,harvest,conifers,Nadelholz,species_group,82832,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,JU,Jura,2025,harvest,total,Holzartengruppe - Total,total,164893,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,LU,Luzern,2025,harvest,broadleaves,Laubholz,species_group,57601,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,LU,Luzern,2025,harvest,conifers,Nadelholz,species_group,183873,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,LU,Luzern,2025,harvest,total,Holzartengruppe - Total,total,241474,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,NE,Neuenburg,2025,harvest,broadleaves,Laubholz,species_group,22151,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,NE,Neuenburg,2025,harvest,conifers,Nadelholz,species_group,149653,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,NE,Neuenburg,2025,harvest,total,Holzartengruppe - Total,total,171804,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,NW,Nidwalden,2025,harvest,broadleaves,Laubholz,species_group,10807,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,NW,Nidwalden,2025,harvest,conifers,Nadelholz,species_group,13584,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,NW,Nidwalden,2025,harvest,total,Holzartengruppe - Total,total,24391,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,OW,Obwalden,2025,harvest,broadleaves,Laubholz,species_group,22317,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,OW,Obwalden,2025,harvest,conifers,Nadelholz,species_group,47198,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,OW,Obwalden,2025,harvest,total,Holzartengruppe - Total,total,69515,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,SG,St. Gallen,2025,harvest,broadleaves,Laubholz,species_group,106815,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,SG,St. Gallen,2025,harvest,conifers,Nadelholz,species_group,209668,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,SG,St. Gallen,2025,harvest,total,Holzartengruppe - Total,total,316483,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,SH,Schaffhausen,2025,harvest,broadleaves,Laubholz,species_group,46236,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,SH,Schaffhausen,2025,harvest,conifers,Nadelholz,species_group,30027,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,SH,Schaffhausen,2025,harvest,total,Holzartengruppe - Total,total,76263,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,SO,Solothurn,2025,harvest,broadleaves,Laubholz,species_group,114749,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,SO,Solothurn,2025,harvest,conifers,Nadelholz,species_group,66304,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,SO,Solothurn,2025,harvest,total,Holzartengruppe - Total,total,181053,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,SZ,Schwyz,2025,harvest,broadleaves,Laubholz,species_group,25430,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,SZ,Schwyz,2025,harvest,conifers,Nadelholz,species_group,90753,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,SZ,Schwyz,2025,harvest,total,Holzartengruppe - Total,total,116183,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,TG,Thurgau,2025,harvest,broadleaves,Laubholz,species_group,67066,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,TG,Thurgau,2025,harvest,conifers,Nadelholz,species_group,77361,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,TG,Thurgau,2025,harvest,total,Holzartengruppe - Total,total,144427,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,TI,Tessin,2025,harvest,broadleaves,Laubholz,species_group,86133,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,TI,Tessin,2025,harvest,conifers,Nadelholz,species_group,53070,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,TI,Tessin,2025,harvest,total,Holzartengruppe - Total,total,139203,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,UR,Uri,2025,harvest,broadleaves,Laubholz,species_group,7552,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,UR,Uri,2025,harvest,conifers,Nadelholz,species_group,24720,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,UR,Uri,2025,harvest,total,Holzartengruppe - Total,total,32272,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,VD,Waadt,2025,harvest,broadleaves,Laubholz,species_group,94719,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,VD,Waadt,2025,harvest,conifers,Nadelholz,species_group,331992,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,VD,Waadt,2025,harvest,total,Holzartengruppe - Total,total,426711,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,VS,Wallis,2025,harvest,broadleaves,Laubholz,species_group,12884,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,VS,Wallis,2025,harvest,conifers,Nadelholz,species_group,136718,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,VS,Wallis,2025,harvest,total,Holzartengruppe - Total,total,149602,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,ZG,Zug,2025,harvest,broadleaves,Laubholz,species_group,16459,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,ZG,Zug,2025,harvest,conifers,Nadelholz,species_group,34492,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,ZG,Zug,2025,harvest,total,Holzartengruppe - Total,total,50951,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,ZH,Zürich,2025,harvest,broadleaves,Laubholz,species_group,183196,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,ZH,Zürich,2025,harvest,conifers,Nadelholz,species_group,191309,m3,reported,,not_reported_full_survey
+bfs_fs_0703010000_102,canton,ZH,Zürich,2025,harvest,total,Holzartengruppe - Total,total,374505,m3,reported,,not_reported_full_survey
+bl_holzabgabe_7_2_2,canton,BL,Basel-Landschaft,2020/21,wood_deliveries,fuel,Brennholz,assortment,71064,m3,reported,,not_reported
+bl_holzabgabe_7_2_2,canton,BL,Basel-Landschaft,2020/21,wood_deliveries,industrial,Industrieholz,assortment,15259,m3,reported,,not_reported
+bl_holzabgabe_7_2_2,canton,BL,Basel-Landschaft,2020/21,wood_deliveries,logs,Stammholz,assortment,34311,m3,reported,,not_reported
+bl_holzabgabe_7_2_2,canton,BL,Basel-Landschaft,2020/21,wood_deliveries,total,Holzabgabe insgesamt,total,120634,m3,reported,,not_reported
+bl_holzabgabe_7_2_2,canton,BL,Basel-Landschaft,2021/22,wood_deliveries,fuel,Brennholz,assortment,70879,m3,reported,,not_reported
+bl_holzabgabe_7_2_2,canton,BL,Basel-Landschaft,2021/22,wood_deliveries,industrial,Industrieholz,assortment,10050,m3,reported,,not_reported
+bl_holzabgabe_7_2_2,canton,BL,Basel-Landschaft,2021/22,wood_deliveries,logs,Stammholz,assortment,37728,m3,reported,,not_reported
+bl_holzabgabe_7_2_2,canton,BL,Basel-Landschaft,2021/22,wood_deliveries,total,Holzabgabe insgesamt,total,118657,m3,reported,,not_reported
+bl_holzabgabe_7_2_2,canton,BL,Basel-Landschaft,2022/23,wood_deliveries,fuel,Brennholz,assortment,80633,m3,reported,,not_reported
+bl_holzabgabe_7_2_2,canton,BL,Basel-Landschaft,2022/23,wood_deliveries,industrial,Industrieholz,assortment,10888,m3,reported,,not_reported
+bl_holzabgabe_7_2_2,canton,BL,Basel-Landschaft,2022/23,wood_deliveries,logs,Stammholz,assortment,31136,m3,reported,,not_reported
+bl_holzabgabe_7_2_2,canton,BL,Basel-Landschaft,2022/23,wood_deliveries,total,Holzabgabe insgesamt,total,122657,m3,reported,,not_reported
+bl_holzabgabe_7_2_2,canton,BL,Basel-Landschaft,2023/24,wood_deliveries,fuel,Brennholz,assortment,84357,m3,reported,,not_reported
+bl_holzabgabe_7_2_2,canton,BL,Basel-Landschaft,2023/24,wood_deliveries,industrial,Industrieholz,assortment,7850,m3,reported,,not_reported
+bl_holzabgabe_7_2_2,canton,BL,Basel-Landschaft,2023/24,wood_deliveries,logs,Stammholz,assortment,33845,m3,reported,,not_reported
+bl_holzabgabe_7_2_2,canton,BL,Basel-Landschaft,2023/24,wood_deliveries,total,Holzabgabe insgesamt,total,126052,m3,reported,,not_reported
+bl_holzabgabe_7_2_2,canton,BL,Basel-Landschaft,2024/25,wood_deliveries,fuel,Brennholz,assortment,76582,m3,reported,,not_reported
+bl_holzabgabe_7_2_2,canton,BL,Basel-Landschaft,2024/25,wood_deliveries,industrial,Industrieholz,assortment,10963,m3,reported,,not_reported
+bl_holzabgabe_7_2_2,canton,BL,Basel-Landschaft,2024/25,wood_deliveries,logs,Stammholz,assortment,40222,m3,reported,,not_reported
+bl_holzabgabe_7_2_2,canton,BL,Basel-Landschaft,2024/25,wood_deliveries,total,Holzabgabe insgesamt,total,127767,m3,reported,,not_reported
+wsl_lfi5_2315011,canton,AG,Aargau,2018-2022,growing_stock,ash,Esche,main_species_category,751,1000 m3,estimate,29,reported
+wsl_lfi5_2315011,canton,AG,Aargau,2018-2022,growing_stock,beech,Buche,main_species_category,4653,1000 m3,estimate,16,reported
+wsl_lfi5_2315011,canton,AG,Aargau,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,AG,Aargau,2018-2022,growing_stock,fir,Tanne,main_species_category,1417,1000 m3,estimate,28,reported
+wsl_lfi5_2315011,canton,AG,Aargau,2018-2022,growing_stock,larch,Lärche,main_species_category,287,1000 m3,estimate,41,reported
+wsl_lfi5_2315011,canton,AG,Aargau,2018-2022,growing_stock,maple,Ahorn,main_species_category,642,1000 m3,estimate,22,reported
+wsl_lfi5_2315011,canton,AG,Aargau,2018-2022,growing_stock,oak,Eiche,main_species_category,830,1000 m3,estimate,34,reported
+wsl_lfi5_2315011,canton,AG,Aargau,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,692,1000 m3,estimate,24,reported
+wsl_lfi5_2315011,canton,AG,Aargau,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,199,1000 m3,estimate,50,reported
+wsl_lfi5_2315011,canton,AG,Aargau,2018-2022,growing_stock,pine,Föhre,main_species_category,144,1000 m3,estimate,58,reported
+wsl_lfi5_2315011,canton,AG,Aargau,2018-2022,growing_stock,spruce,Fichte,main_species_category,2656,1000 m3,estimate,21,reported
+wsl_lfi5_2315011,canton,AG,Aargau,2018-2022,growing_stock,stone_pine,Arve,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,AG,Aargau,2018-2022,growing_stock,total,Total,total,12272,1000 m3,estimate,11,reported
+wsl_lfi5_2315011,canton,AI,Appenzell Innerrhoden,2018-2022,growing_stock,ash,Esche,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,AI,Appenzell Innerrhoden,2018-2022,growing_stock,beech,Buche,main_species_category,329,1000 m3,estimate,48,reported
+wsl_lfi5_2315011,canton,AI,Appenzell Innerrhoden,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,AI,Appenzell Innerrhoden,2018-2022,growing_stock,fir,Tanne,main_species_category,621,1000 m3,estimate,41,reported
+wsl_lfi5_2315011,canton,AI,Appenzell Innerrhoden,2018-2022,growing_stock,larch,Lärche,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,AI,Appenzell Innerrhoden,2018-2022,growing_stock,maple,Ahorn,main_species_category,25,1000 m3,estimate,75,reported
+wsl_lfi5_2315011,canton,AI,Appenzell Innerrhoden,2018-2022,growing_stock,oak,Eiche,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,AI,Appenzell Innerrhoden,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,AI,Appenzell Innerrhoden,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,AI,Appenzell Innerrhoden,2018-2022,growing_stock,pine,Föhre,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,AI,Appenzell Innerrhoden,2018-2022,growing_stock,spruce,Fichte,main_species_category,2827,1000 m3,estimate,30,reported
+wsl_lfi5_2315011,canton,AI,Appenzell Innerrhoden,2018-2022,growing_stock,stone_pine,Arve,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,AI,Appenzell Innerrhoden,2018-2022,growing_stock,total,Total,total,3802,1000 m3,estimate,28,reported
+wsl_lfi5_2315011,canton,AR,Appenzell Ausserrhoden,2018-2022,growing_stock,ash,Esche,main_species_category,259,1000 m3,estimate,55,reported
+wsl_lfi5_2315011,canton,AR,Appenzell Ausserrhoden,2018-2022,growing_stock,beech,Buche,main_species_category,499,1000 m3,estimate,36,reported
+wsl_lfi5_2315011,canton,AR,Appenzell Ausserrhoden,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,AR,Appenzell Ausserrhoden,2018-2022,growing_stock,fir,Tanne,main_species_category,1574,1000 m3,estimate,36,reported
+wsl_lfi5_2315011,canton,AR,Appenzell Ausserrhoden,2018-2022,growing_stock,larch,Lärche,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,AR,Appenzell Ausserrhoden,2018-2022,growing_stock,maple,Ahorn,main_species_category,266,1000 m3,estimate,42,reported
+wsl_lfi5_2315011,canton,AR,Appenzell Ausserrhoden,2018-2022,growing_stock,oak,Eiche,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,AR,Appenzell Ausserrhoden,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,75,1000 m3,estimate,69,reported
+wsl_lfi5_2315011,canton,AR,Appenzell Ausserrhoden,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,14,1000 m3,estimate,74,reported
+wsl_lfi5_2315011,canton,AR,Appenzell Ausserrhoden,2018-2022,growing_stock,pine,Föhre,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,AR,Appenzell Ausserrhoden,2018-2022,growing_stock,spruce,Fichte,main_species_category,2131,1000 m3,estimate,30,reported
+wsl_lfi5_2315011,canton,AR,Appenzell Ausserrhoden,2018-2022,growing_stock,stone_pine,Arve,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,AR,Appenzell Ausserrhoden,2018-2022,growing_stock,total,Total,total,4818,1000 m3,estimate,24,reported
+wsl_lfi5_2315011,canton,BE,Bern,2018-2022,growing_stock,ash,Esche,main_species_category,1386,1000 m3,estimate,23,reported
+wsl_lfi5_2315011,canton,BE,Bern,2018-2022,growing_stock,beech,Buche,main_species_category,14234,1000 m3,estimate,9,reported
+wsl_lfi5_2315011,canton,BE,Bern,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,BE,Bern,2018-2022,growing_stock,fir,Tanne,main_species_category,16667,1000 m3,estimate,9,reported
+wsl_lfi5_2315011,canton,BE,Bern,2018-2022,growing_stock,larch,Lärche,main_species_category,272,1000 m3,estimate,45,reported
+wsl_lfi5_2315011,canton,BE,Bern,2018-2022,growing_stock,maple,Ahorn,main_species_category,2508,1000 m3,estimate,12,reported
+wsl_lfi5_2315011,canton,BE,Bern,2018-2022,growing_stock,oak,Eiche,main_species_category,710,1000 m3,estimate,20,reported
+wsl_lfi5_2315011,canton,BE,Bern,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,1563,1000 m3,estimate,15,reported
+wsl_lfi5_2315011,canton,BE,Bern,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,576,1000 m3,estimate,41,reported
+wsl_lfi5_2315011,canton,BE,Bern,2018-2022,growing_stock,pine,Föhre,main_species_category,1362,1000 m3,estimate,28,reported
+wsl_lfi5_2315011,canton,BE,Bern,2018-2022,growing_stock,spruce,Fichte,main_species_category,29850,1000 m3,estimate,7,reported
+wsl_lfi5_2315011,canton,BE,Bern,2018-2022,growing_stock,stone_pine,Arve,main_species_category,12,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton,BE,Bern,2018-2022,growing_stock,total,Total,total,69141,1000 m3,estimate,5,reported
+wsl_lfi5_2315011,canton_group,BL_BS,Basel-Landschaft / Basel-Stadt,2018-2022,growing_stock,ash,Esche,main_species_category,345,1000 m3,estimate,42,reported
+wsl_lfi5_2315011,canton_group,BL_BS,Basel-Landschaft / Basel-Stadt,2018-2022,growing_stock,beech,Buche,main_species_category,2562,1000 m3,estimate,19,reported
+wsl_lfi5_2315011,canton_group,BL_BS,Basel-Landschaft / Basel-Stadt,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton_group,BL_BS,Basel-Landschaft / Basel-Stadt,2018-2022,growing_stock,fir,Tanne,main_species_category,553,1000 m3,estimate,37,reported
+wsl_lfi5_2315011,canton_group,BL_BS,Basel-Landschaft / Basel-Stadt,2018-2022,growing_stock,larch,Lärche,main_species_category,27,1000 m3,estimate,71,reported
+wsl_lfi5_2315011,canton_group,BL_BS,Basel-Landschaft / Basel-Stadt,2018-2022,growing_stock,maple,Ahorn,main_species_category,490,1000 m3,estimate,27,reported
+wsl_lfi5_2315011,canton_group,BL_BS,Basel-Landschaft / Basel-Stadt,2018-2022,growing_stock,oak,Eiche,main_species_category,193,1000 m3,estimate,52,reported
+wsl_lfi5_2315011,canton_group,BL_BS,Basel-Landschaft / Basel-Stadt,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,211,1000 m3,estimate,32,reported
+wsl_lfi5_2315011,canton_group,BL_BS,Basel-Landschaft / Basel-Stadt,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,254,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton_group,BL_BS,Basel-Landschaft / Basel-Stadt,2018-2022,growing_stock,pine,Föhre,main_species_category,299,1000 m3,estimate,35,reported
+wsl_lfi5_2315011,canton_group,BL_BS,Basel-Landschaft / Basel-Stadt,2018-2022,growing_stock,spruce,Fichte,main_species_category,777,1000 m3,estimate,35,reported
+wsl_lfi5_2315011,canton_group,BL_BS,Basel-Landschaft / Basel-Stadt,2018-2022,growing_stock,stone_pine,Arve,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton_group,BL_BS,Basel-Landschaft / Basel-Stadt,2018-2022,growing_stock,total,Total,total,5710,1000 m3,estimate,16,reported
+wsl_lfi5_2315011,country,CH,Schweiz,2018-2022,growing_stock,ash,Esche,main_species_category,14824,1000 m3,estimate,7,reported
+wsl_lfi5_2315011,country,CH,Schweiz,2018-2022,growing_stock,beech,Buche,main_species_category,75566,1000 m3,estimate,3,reported
+wsl_lfi5_2315011,country,CH,Schweiz,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,5635,1000 m3,estimate,12,reported
+wsl_lfi5_2315011,country,CH,Schweiz,2018-2022,growing_stock,fir,Tanne,main_species_category,65564,1000 m3,estimate,4,reported
+wsl_lfi5_2315011,country,CH,Schweiz,2018-2022,growing_stock,larch,Lärche,main_species_category,26705,1000 m3,estimate,6,reported
+wsl_lfi5_2315011,country,CH,Schweiz,2018-2022,growing_stock,maple,Ahorn,main_species_category,14914,1000 m3,estimate,5,reported
+wsl_lfi5_2315011,country,CH,Schweiz,2018-2022,growing_stock,oak,Eiche,main_species_category,7958,1000 m3,estimate,10,reported
+wsl_lfi5_2315011,country,CH,Schweiz,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,15961,1000 m3,estimate,6,reported
+wsl_lfi5_2315011,country,CH,Schweiz,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,2249,1000 m3,estimate,25,reported
+wsl_lfi5_2315011,country,CH,Schweiz,2018-2022,growing_stock,pine,Föhre,main_species_category,10693,1000 m3,estimate,8,reported
+wsl_lfi5_2315011,country,CH,Schweiz,2018-2022,growing_stock,spruce,Fichte,main_species_category,177433,1000 m3,estimate,2,reported
+wsl_lfi5_2315011,country,CH,Schweiz,2018-2022,growing_stock,stone_pine,Arve,main_species_category,2906,1000 m3,estimate,13,reported
+wsl_lfi5_2315011,country,CH,Schweiz,2018-2022,growing_stock,total,Total,total,420409,1000 m3,estimate,1,reported
+wsl_lfi5_2315011,canton,FR,Freiburg,2018-2022,growing_stock,ash,Esche,main_species_category,1355,1000 m3,estimate,28,reported
+wsl_lfi5_2315011,canton,FR,Freiburg,2018-2022,growing_stock,beech,Buche,main_species_category,3414,1000 m3,estimate,19,reported
+wsl_lfi5_2315011,canton,FR,Freiburg,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,FR,Freiburg,2018-2022,growing_stock,fir,Tanne,main_species_category,2299,1000 m3,estimate,24,reported
+wsl_lfi5_2315011,canton,FR,Freiburg,2018-2022,growing_stock,larch,Lärche,main_species_category,98,1000 m3,estimate,69,reported
+wsl_lfi5_2315011,canton,FR,Freiburg,2018-2022,growing_stock,maple,Ahorn,main_species_category,579,1000 m3,estimate,24,reported
+wsl_lfi5_2315011,canton,FR,Freiburg,2018-2022,growing_stock,oak,Eiche,main_species_category,236,1000 m3,estimate,43,reported
+wsl_lfi5_2315011,canton,FR,Freiburg,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,524,1000 m3,estimate,31,reported
+wsl_lfi5_2315011,canton,FR,Freiburg,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,FR,Freiburg,2018-2022,growing_stock,pine,Föhre,main_species_category,334,1000 m3,estimate,55,reported
+wsl_lfi5_2315011,canton,FR,Freiburg,2018-2022,growing_stock,spruce,Fichte,main_species_category,8784,1000 m3,estimate,14,reported
+wsl_lfi5_2315011,canton,FR,Freiburg,2018-2022,growing_stock,stone_pine,Arve,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,FR,Freiburg,2018-2022,growing_stock,total,Total,total,17622,1000 m3,estimate,11,reported
+wsl_lfi5_2315011,canton,GE,Genf,2018-2022,growing_stock,ash,Esche,main_species_category,9,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton,GE,Genf,2018-2022,growing_stock,beech,Buche,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,GE,Genf,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,GE,Genf,2018-2022,growing_stock,fir,Tanne,main_species_category,4,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton,GE,Genf,2018-2022,growing_stock,larch,Lärche,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,GE,Genf,2018-2022,growing_stock,maple,Ahorn,main_species_category,3,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton,GE,Genf,2018-2022,growing_stock,oak,Eiche,main_species_category,391,1000 m3,estimate,58,reported
+wsl_lfi5_2315011,canton,GE,Genf,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,14,1000 m3,estimate,65,reported
+wsl_lfi5_2315011,canton,GE,Genf,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,GE,Genf,2018-2022,growing_stock,pine,Föhre,main_species_category,69,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton,GE,Genf,2018-2022,growing_stock,spruce,Fichte,main_species_category,4,1000 m3,estimate,75,reported
+wsl_lfi5_2315011,canton,GE,Genf,2018-2022,growing_stock,stone_pine,Arve,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,GE,Genf,2018-2022,growing_stock,total,Total,total,494,1000 m3,estimate,54,reported
+wsl_lfi5_2315011,canton,GL,Glarus,2018-2022,growing_stock,ash,Esche,main_species_category,262,1000 m3,estimate,44,reported
+wsl_lfi5_2315011,canton,GL,Glarus,2018-2022,growing_stock,beech,Buche,main_species_category,953,1000 m3,estimate,31,reported
+wsl_lfi5_2315011,canton,GL,Glarus,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,GL,Glarus,2018-2022,growing_stock,fir,Tanne,main_species_category,561,1000 m3,estimate,45,reported
+wsl_lfi5_2315011,canton,GL,Glarus,2018-2022,growing_stock,larch,Lärche,main_species_category,51,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton,GL,Glarus,2018-2022,growing_stock,maple,Ahorn,main_species_category,433,1000 m3,estimate,34,reported
+wsl_lfi5_2315011,canton,GL,Glarus,2018-2022,growing_stock,oak,Eiche,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,GL,Glarus,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,156,1000 m3,estimate,47,reported
+wsl_lfi5_2315011,canton,GL,Glarus,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,3,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton,GL,Glarus,2018-2022,growing_stock,pine,Föhre,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,GL,Glarus,2018-2022,growing_stock,spruce,Fichte,main_species_category,3676,1000 m3,estimate,23,reported
+wsl_lfi5_2315011,canton,GL,Glarus,2018-2022,growing_stock,stone_pine,Arve,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,GL,Glarus,2018-2022,growing_stock,total,Total,total,6095,1000 m3,estimate,18,reported
+wsl_lfi5_2315011,canton,GR,Graubünden,2018-2022,growing_stock,ash,Esche,main_species_category,361,1000 m3,estimate,35,reported
+wsl_lfi5_2315011,canton,GR,Graubünden,2018-2022,growing_stock,beech,Buche,main_species_category,2044,1000 m3,estimate,21,reported
+wsl_lfi5_2315011,canton,GR,Graubünden,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,517,1000 m3,estimate,44,reported
+wsl_lfi5_2315011,canton,GR,Graubünden,2018-2022,growing_stock,fir,Tanne,main_species_category,2127,1000 m3,estimate,23,reported
+wsl_lfi5_2315011,canton,GR,Graubünden,2018-2022,growing_stock,larch,Lärche,main_species_category,9515,1000 m3,estimate,9,reported
+wsl_lfi5_2315011,canton,GR,Graubünden,2018-2022,growing_stock,maple,Ahorn,main_species_category,523,1000 m3,estimate,26,reported
+wsl_lfi5_2315011,canton,GR,Graubünden,2018-2022,growing_stock,oak,Eiche,main_species_category,187,1000 m3,estimate,61,reported
+wsl_lfi5_2315011,canton,GR,Graubünden,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,1922,1000 m3,estimate,19,reported
+wsl_lfi5_2315011,canton,GR,Graubünden,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,47,1000 m3,estimate,32,reported
+wsl_lfi5_2315011,canton,GR,Graubünden,2018-2022,growing_stock,pine,Föhre,main_species_category,2808,1000 m3,estimate,17,reported
+wsl_lfi5_2315011,canton,GR,Graubünden,2018-2022,growing_stock,spruce,Fichte,main_species_category,36875,1000 m3,estimate,6,reported
+wsl_lfi5_2315011,canton,GR,Graubünden,2018-2022,growing_stock,stone_pine,Arve,main_species_category,1795,1000 m3,estimate,18,reported
+wsl_lfi5_2315011,canton,GR,Graubünden,2018-2022,growing_stock,total,Total,total,58722,1000 m3,estimate,5,reported
+wsl_lfi5_2315011,canton,JU,Jura,2018-2022,growing_stock,ash,Esche,main_species_category,775,1000 m3,estimate,29,reported
+wsl_lfi5_2315011,canton,JU,Jura,2018-2022,growing_stock,beech,Buche,main_species_category,3462,1000 m3,estimate,17,reported
+wsl_lfi5_2315011,canton,JU,Jura,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,JU,Jura,2018-2022,growing_stock,fir,Tanne,main_species_category,3946,1000 m3,estimate,20,reported
+wsl_lfi5_2315011,canton,JU,Jura,2018-2022,growing_stock,larch,Lärche,main_species_category,22,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton,JU,Jura,2018-2022,growing_stock,maple,Ahorn,main_species_category,512,1000 m3,estimate,24,reported
+wsl_lfi5_2315011,canton,JU,Jura,2018-2022,growing_stock,oak,Eiche,main_species_category,333,1000 m3,estimate,45,reported
+wsl_lfi5_2315011,canton,JU,Jura,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,397,1000 m3,estimate,34,reported
+wsl_lfi5_2315011,canton,JU,Jura,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,11,1000 m3,estimate,74,reported
+wsl_lfi5_2315011,canton,JU,Jura,2018-2022,growing_stock,pine,Föhre,main_species_category,388,1000 m3,estimate,37,reported
+wsl_lfi5_2315011,canton,JU,Jura,2018-2022,growing_stock,spruce,Fichte,main_species_category,2265,1000 m3,estimate,23,reported
+wsl_lfi5_2315011,canton,JU,Jura,2018-2022,growing_stock,stone_pine,Arve,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,JU,Jura,2018-2022,growing_stock,total,Total,total,12112,1000 m3,estimate,12,reported
+wsl_lfi5_2315011,canton,LU,Luzern,2018-2022,growing_stock,ash,Esche,main_species_category,583,1000 m3,estimate,49,reported
+wsl_lfi5_2315011,canton,LU,Luzern,2018-2022,growing_stock,beech,Buche,main_species_category,3813,1000 m3,estimate,17,reported
+wsl_lfi5_2315011,canton,LU,Luzern,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,LU,Luzern,2018-2022,growing_stock,fir,Tanne,main_species_category,6423,1000 m3,estimate,14,reported
+wsl_lfi5_2315011,canton,LU,Luzern,2018-2022,growing_stock,larch,Lärche,main_species_category,28,1000 m3,estimate,59,reported
+wsl_lfi5_2315011,canton,LU,Luzern,2018-2022,growing_stock,maple,Ahorn,main_species_category,566,1000 m3,estimate,21,reported
+wsl_lfi5_2315011,canton,LU,Luzern,2018-2022,growing_stock,oak,Eiche,main_species_category,309,1000 m3,estimate,48,reported
+wsl_lfi5_2315011,canton,LU,Luzern,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,319,1000 m3,estimate,27,reported
+wsl_lfi5_2315011,canton,LU,Luzern,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,358,1000 m3,estimate,71,reported
+wsl_lfi5_2315011,canton,LU,Luzern,2018-2022,growing_stock,pine,Föhre,main_species_category,248,1000 m3,estimate,54,reported
+wsl_lfi5_2315011,canton,LU,Luzern,2018-2022,growing_stock,spruce,Fichte,main_species_category,7126,1000 m3,estimate,14,reported
+wsl_lfi5_2315011,canton,LU,Luzern,2018-2022,growing_stock,stone_pine,Arve,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,LU,Luzern,2018-2022,growing_stock,total,Total,total,19774,1000 m3,estimate,10,reported
+wsl_lfi5_2315011,canton,NE,Neuenburg,2018-2022,growing_stock,ash,Esche,main_species_category,100,1000 m3,estimate,46,reported
+wsl_lfi5_2315011,canton,NE,Neuenburg,2018-2022,growing_stock,beech,Buche,main_species_category,1327,1000 m3,estimate,18,reported
+wsl_lfi5_2315011,canton,NE,Neuenburg,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,NE,Neuenburg,2018-2022,growing_stock,fir,Tanne,main_species_category,4661,1000 m3,estimate,17,reported
+wsl_lfi5_2315011,canton,NE,Neuenburg,2018-2022,growing_stock,larch,Lärche,main_species_category,41,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton,NE,Neuenburg,2018-2022,growing_stock,maple,Ahorn,main_species_category,607,1000 m3,estimate,27,reported
+wsl_lfi5_2315011,canton,NE,Neuenburg,2018-2022,growing_stock,oak,Eiche,main_species_category,89,1000 m3,estimate,60,reported
+wsl_lfi5_2315011,canton,NE,Neuenburg,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,61,1000 m3,estimate,35,reported
+wsl_lfi5_2315011,canton,NE,Neuenburg,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,8,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton,NE,Neuenburg,2018-2022,growing_stock,pine,Föhre,main_species_category,123,1000 m3,estimate,59,reported
+wsl_lfi5_2315011,canton,NE,Neuenburg,2018-2022,growing_stock,spruce,Fichte,main_species_category,4705,1000 m3,estimate,15,reported
+wsl_lfi5_2315011,canton,NE,Neuenburg,2018-2022,growing_stock,stone_pine,Arve,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,NE,Neuenburg,2018-2022,growing_stock,total,Total,total,11722,1000 m3,estimate,11,reported
+wsl_lfi5_2315011,canton,NW,Nidwalden,2018-2022,growing_stock,ash,Esche,main_species_category,512,1000 m3,estimate,59,reported
+wsl_lfi5_2315011,canton,NW,Nidwalden,2018-2022,growing_stock,beech,Buche,main_species_category,495,1000 m3,estimate,42,reported
+wsl_lfi5_2315011,canton,NW,Nidwalden,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,NW,Nidwalden,2018-2022,growing_stock,fir,Tanne,main_species_category,373,1000 m3,estimate,56,reported
+wsl_lfi5_2315011,canton,NW,Nidwalden,2018-2022,growing_stock,larch,Lärche,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,NW,Nidwalden,2018-2022,growing_stock,maple,Ahorn,main_species_category,156,1000 m3,estimate,41,reported
+wsl_lfi5_2315011,canton,NW,Nidwalden,2018-2022,growing_stock,oak,Eiche,main_species_category,5,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton,NW,Nidwalden,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,91,1000 m3,estimate,51,reported
+wsl_lfi5_2315011,canton,NW,Nidwalden,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,NW,Nidwalden,2018-2022,growing_stock,pine,Föhre,main_species_category,4,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton,NW,Nidwalden,2018-2022,growing_stock,spruce,Fichte,main_species_category,1743,1000 m3,estimate,34,reported
+wsl_lfi5_2315011,canton,NW,Nidwalden,2018-2022,growing_stock,stone_pine,Arve,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,NW,Nidwalden,2018-2022,growing_stock,total,Total,total,3378,1000 m3,estimate,26,reported
+wsl_lfi5_2315011,canton,OW,Obwalden,2018-2022,growing_stock,ash,Esche,main_species_category,117,1000 m3,estimate,76,reported
+wsl_lfi5_2315011,canton,OW,Obwalden,2018-2022,growing_stock,beech,Buche,main_species_category,1385,1000 m3,estimate,30,reported
+wsl_lfi5_2315011,canton,OW,Obwalden,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,OW,Obwalden,2018-2022,growing_stock,fir,Tanne,main_species_category,1279,1000 m3,estimate,34,reported
+wsl_lfi5_2315011,canton,OW,Obwalden,2018-2022,growing_stock,larch,Lärche,main_species_category,18,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton,OW,Obwalden,2018-2022,growing_stock,maple,Ahorn,main_species_category,270,1000 m3,estimate,49,reported
+wsl_lfi5_2315011,canton,OW,Obwalden,2018-2022,growing_stock,oak,Eiche,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,OW,Obwalden,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,51,1000 m3,estimate,39,reported
+wsl_lfi5_2315011,canton,OW,Obwalden,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,9,1000 m3,estimate,91,reported
+wsl_lfi5_2315011,canton,OW,Obwalden,2018-2022,growing_stock,pine,Föhre,main_species_category,219,1000 m3,estimate,83,reported
+wsl_lfi5_2315011,canton,OW,Obwalden,2018-2022,growing_stock,spruce,Fichte,main_species_category,4224,1000 m3,estimate,20,reported
+wsl_lfi5_2315011,canton,OW,Obwalden,2018-2022,growing_stock,stone_pine,Arve,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,OW,Obwalden,2018-2022,growing_stock,total,Total,total,7571,1000 m3,estimate,17,reported
+wsl_lfi5_2315011,canton,SG,St. Gallen,2018-2022,growing_stock,ash,Esche,main_species_category,1506,1000 m3,estimate,23,reported
+wsl_lfi5_2315011,canton,SG,St. Gallen,2018-2022,growing_stock,beech,Buche,main_species_category,5799,1000 m3,estimate,15,reported
+wsl_lfi5_2315011,canton,SG,St. Gallen,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,SG,St. Gallen,2018-2022,growing_stock,fir,Tanne,main_species_category,4295,1000 m3,estimate,17,reported
+wsl_lfi5_2315011,canton,SG,St. Gallen,2018-2022,growing_stock,larch,Lärche,main_species_category,322,1000 m3,estimate,46,reported
+wsl_lfi5_2315011,canton,SG,St. Gallen,2018-2022,growing_stock,maple,Ahorn,main_species_category,1825,1000 m3,estimate,17,reported
+wsl_lfi5_2315011,canton,SG,St. Gallen,2018-2022,growing_stock,oak,Eiche,main_species_category,99,1000 m3,estimate,56,reported
+wsl_lfi5_2315011,canton,SG,St. Gallen,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,537,1000 m3,estimate,24,reported
+wsl_lfi5_2315011,canton,SG,St. Gallen,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,349,1000 m3,estimate,98,reported
+wsl_lfi5_2315011,canton,SG,St. Gallen,2018-2022,growing_stock,pine,Föhre,main_species_category,154,1000 m3,estimate,50,reported
+wsl_lfi5_2315011,canton,SG,St. Gallen,2018-2022,growing_stock,spruce,Fichte,main_species_category,10981,1000 m3,estimate,13,reported
+wsl_lfi5_2315011,canton,SG,St. Gallen,2018-2022,growing_stock,stone_pine,Arve,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,SG,St. Gallen,2018-2022,growing_stock,total,Total,total,25866,1000 m3,estimate,9,reported
+wsl_lfi5_2315011,canton,SH,Schaffhausen,2018-2022,growing_stock,ash,Esche,main_species_category,233,1000 m3,estimate,46,reported
+wsl_lfi5_2315011,canton,SH,Schaffhausen,2018-2022,growing_stock,beech,Buche,main_species_category,2188,1000 m3,estimate,21,reported
+wsl_lfi5_2315011,canton,SH,Schaffhausen,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,SH,Schaffhausen,2018-2022,growing_stock,fir,Tanne,main_species_category,185,1000 m3,estimate,59,reported
+wsl_lfi5_2315011,canton,SH,Schaffhausen,2018-2022,growing_stock,larch,Lärche,main_species_category,36,1000 m3,estimate,59,reported
+wsl_lfi5_2315011,canton,SH,Schaffhausen,2018-2022,growing_stock,maple,Ahorn,main_species_category,103,1000 m3,estimate,53,reported
+wsl_lfi5_2315011,canton,SH,Schaffhausen,2018-2022,growing_stock,oak,Eiche,main_species_category,212,1000 m3,estimate,47,reported
+wsl_lfi5_2315011,canton,SH,Schaffhausen,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,39,1000 m3,estimate,48,reported
+wsl_lfi5_2315011,canton,SH,Schaffhausen,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,67,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton,SH,Schaffhausen,2018-2022,growing_stock,pine,Föhre,main_species_category,334,1000 m3,estimate,39,reported
+wsl_lfi5_2315011,canton,SH,Schaffhausen,2018-2022,growing_stock,spruce,Fichte,main_species_category,1414,1000 m3,estimate,28,reported
+wsl_lfi5_2315011,canton,SH,Schaffhausen,2018-2022,growing_stock,stone_pine,Arve,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,SH,Schaffhausen,2018-2022,growing_stock,total,Total,total,4812,1000 m3,estimate,18,reported
+wsl_lfi5_2315011,canton,SO,Solothurn,2018-2022,growing_stock,ash,Esche,main_species_category,511,1000 m3,estimate,26,reported
+wsl_lfi5_2315011,canton,SO,Solothurn,2018-2022,growing_stock,beech,Buche,main_species_category,4885,1000 m3,estimate,15,reported
+wsl_lfi5_2315011,canton,SO,Solothurn,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,SO,Solothurn,2018-2022,growing_stock,fir,Tanne,main_species_category,1443,1000 m3,estimate,22,reported
+wsl_lfi5_2315011,canton,SO,Solothurn,2018-2022,growing_stock,larch,Lärche,main_species_category,20,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton,SO,Solothurn,2018-2022,growing_stock,maple,Ahorn,main_species_category,743,1000 m3,estimate,22,reported
+wsl_lfi5_2315011,canton,SO,Solothurn,2018-2022,growing_stock,oak,Eiche,main_species_category,214,1000 m3,estimate,42,reported
+wsl_lfi5_2315011,canton,SO,Solothurn,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,382,1000 m3,estimate,35,reported
+wsl_lfi5_2315011,canton,SO,Solothurn,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,57,1000 m3,estimate,58,reported
+wsl_lfi5_2315011,canton,SO,Solothurn,2018-2022,growing_stock,pine,Föhre,main_species_category,324,1000 m3,estimate,32,reported
+wsl_lfi5_2315011,canton,SO,Solothurn,2018-2022,growing_stock,spruce,Fichte,main_species_category,1855,1000 m3,estimate,26,reported
+wsl_lfi5_2315011,canton,SO,Solothurn,2018-2022,growing_stock,stone_pine,Arve,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,SO,Solothurn,2018-2022,growing_stock,total,Total,total,10433,1000 m3,estimate,12,reported
+wsl_lfi5_2315011,canton,SZ,Schwyz,2018-2022,growing_stock,ash,Esche,main_species_category,630,1000 m3,estimate,37,reported
+wsl_lfi5_2315011,canton,SZ,Schwyz,2018-2022,growing_stock,beech,Buche,main_species_category,2051,1000 m3,estimate,23,reported
+wsl_lfi5_2315011,canton,SZ,Schwyz,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,SZ,Schwyz,2018-2022,growing_stock,fir,Tanne,main_species_category,2181,1000 m3,estimate,24,reported
+wsl_lfi5_2315011,canton,SZ,Schwyz,2018-2022,growing_stock,larch,Lärche,main_species_category,58,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton,SZ,Schwyz,2018-2022,growing_stock,maple,Ahorn,main_species_category,395,1000 m3,estimate,26,reported
+wsl_lfi5_2315011,canton,SZ,Schwyz,2018-2022,growing_stock,oak,Eiche,main_species_category,20,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton,SZ,Schwyz,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,317,1000 m3,estimate,33,reported
+wsl_lfi5_2315011,canton,SZ,Schwyz,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,9,1000 m3,estimate,72,reported
+wsl_lfi5_2315011,canton,SZ,Schwyz,2018-2022,growing_stock,pine,Föhre,main_species_category,81,1000 m3,estimate,76,reported
+wsl_lfi5_2315011,canton,SZ,Schwyz,2018-2022,growing_stock,spruce,Fichte,main_species_category,5587,1000 m3,estimate,16,reported
+wsl_lfi5_2315011,canton,SZ,Schwyz,2018-2022,growing_stock,stone_pine,Arve,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,SZ,Schwyz,2018-2022,growing_stock,total,Total,total,11328,1000 m3,estimate,13,reported
+wsl_lfi5_2315011,canton,TG,Thurgau,2018-2022,growing_stock,ash,Esche,main_species_category,786,1000 m3,estimate,27,reported
+wsl_lfi5_2315011,canton,TG,Thurgau,2018-2022,growing_stock,beech,Buche,main_species_category,1757,1000 m3,estimate,20,reported
+wsl_lfi5_2315011,canton,TG,Thurgau,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,TG,Thurgau,2018-2022,growing_stock,fir,Tanne,main_species_category,1400,1000 m3,estimate,32,reported
+wsl_lfi5_2315011,canton,TG,Thurgau,2018-2022,growing_stock,larch,Lärche,main_species_category,71,1000 m3,estimate,60,reported
+wsl_lfi5_2315011,canton,TG,Thurgau,2018-2022,growing_stock,maple,Ahorn,main_species_category,485,1000 m3,estimate,38,reported
+wsl_lfi5_2315011,canton,TG,Thurgau,2018-2022,growing_stock,oak,Eiche,main_species_category,972,1000 m3,estimate,46,reported
+wsl_lfi5_2315011,canton,TG,Thurgau,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,594,1000 m3,estimate,33,reported
+wsl_lfi5_2315011,canton,TG,Thurgau,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,5,1000 m3,estimate,72,reported
+wsl_lfi5_2315011,canton,TG,Thurgau,2018-2022,growing_stock,pine,Föhre,main_species_category,407,1000 m3,estimate,42,reported
+wsl_lfi5_2315011,canton,TG,Thurgau,2018-2022,growing_stock,spruce,Fichte,main_species_category,2599,1000 m3,estimate,21,reported
+wsl_lfi5_2315011,canton,TG,Thurgau,2018-2022,growing_stock,stone_pine,Arve,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,TG,Thurgau,2018-2022,growing_stock,total,Total,total,9075,1000 m3,estimate,13,reported
+wsl_lfi5_2315011,canton,TI,Tessin,2018-2022,growing_stock,ash,Esche,main_species_category,836,1000 m3,estimate,32,reported
+wsl_lfi5_2315011,canton,TI,Tessin,2018-2022,growing_stock,beech,Buche,main_species_category,6126,1000 m3,estimate,12,reported
+wsl_lfi5_2315011,canton,TI,Tessin,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,4948,1000 m3,estimate,13,reported
+wsl_lfi5_2315011,canton,TI,Tessin,2018-2022,growing_stock,fir,Tanne,main_species_category,1380,1000 m3,estimate,27,reported
+wsl_lfi5_2315011,canton,TI,Tessin,2018-2022,growing_stock,larch,Lärche,main_species_category,5003,1000 m3,estimate,13,reported
+wsl_lfi5_2315011,canton,TI,Tessin,2018-2022,growing_stock,maple,Ahorn,main_species_category,404,1000 m3,estimate,29,reported
+wsl_lfi5_2315011,canton,TI,Tessin,2018-2022,growing_stock,oak,Eiche,main_species_category,992,1000 m3,estimate,20,reported
+wsl_lfi5_2315011,canton,TI,Tessin,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,4300,1000 m3,estimate,12,reported
+wsl_lfi5_2315011,canton,TI,Tessin,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,83,1000 m3,estimate,98,reported
+wsl_lfi5_2315011,canton,TI,Tessin,2018-2022,growing_stock,pine,Föhre,main_species_category,155,1000 m3,estimate,52,reported
+wsl_lfi5_2315011,canton,TI,Tessin,2018-2022,growing_stock,spruce,Fichte,main_species_category,7553,1000 m3,estimate,19,reported
+wsl_lfi5_2315011,canton,TI,Tessin,2018-2022,growing_stock,stone_pine,Arve,main_species_category,8,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton,TI,Tessin,2018-2022,growing_stock,total,Total,total,31788,1000 m3,estimate,6,reported
+wsl_lfi5_2315011,canton,UR,Uri,2018-2022,growing_stock,ash,Esche,main_species_category,219,1000 m3,estimate,57,reported
+wsl_lfi5_2315011,canton,UR,Uri,2018-2022,growing_stock,beech,Buche,main_species_category,1074,1000 m3,estimate,32,reported
+wsl_lfi5_2315011,canton,UR,Uri,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,UR,Uri,2018-2022,growing_stock,fir,Tanne,main_species_category,902,1000 m3,estimate,32,reported
+wsl_lfi5_2315011,canton,UR,Uri,2018-2022,growing_stock,larch,Lärche,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,UR,Uri,2018-2022,growing_stock,maple,Ahorn,main_species_category,224,1000 m3,estimate,38,reported
+wsl_lfi5_2315011,canton,UR,Uri,2018-2022,growing_stock,oak,Eiche,main_species_category,86,1000 m3,estimate,72,reported
+wsl_lfi5_2315011,canton,UR,Uri,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,247,1000 m3,estimate,37,reported
+wsl_lfi5_2315011,canton,UR,Uri,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,7,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton,UR,Uri,2018-2022,growing_stock,pine,Föhre,main_species_category,266,1000 m3,estimate,53,reported
+wsl_lfi5_2315011,canton,UR,Uri,2018-2022,growing_stock,spruce,Fichte,main_species_category,4513,1000 m3,estimate,20,reported
+wsl_lfi5_2315011,canton,UR,Uri,2018-2022,growing_stock,stone_pine,Arve,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,UR,Uri,2018-2022,growing_stock,total,Total,total,7538,1000 m3,estimate,17,reported
+wsl_lfi5_2315011,canton,VD,Waadt,2018-2022,growing_stock,ash,Esche,main_species_category,1387,1000 m3,estimate,22,reported
+wsl_lfi5_2315011,canton,VD,Waadt,2018-2022,growing_stock,beech,Buche,main_species_category,6898,1000 m3,estimate,12,reported
+wsl_lfi5_2315011,canton,VD,Waadt,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,6,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton,VD,Waadt,2018-2022,growing_stock,fir,Tanne,main_species_category,7137,1000 m3,estimate,13,reported
+wsl_lfi5_2315011,canton,VD,Waadt,2018-2022,growing_stock,larch,Lärche,main_species_category,500,1000 m3,estimate,31,reported
+wsl_lfi5_2315011,canton,VD,Waadt,2018-2022,growing_stock,maple,Ahorn,main_species_category,1242,1000 m3,estimate,15,reported
+wsl_lfi5_2315011,canton,VD,Waadt,2018-2022,growing_stock,oak,Eiche,main_species_category,1198,1000 m3,estimate,24,reported
+wsl_lfi5_2315011,canton,VD,Waadt,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,1520,1000 m3,estimate,28,reported
+wsl_lfi5_2315011,canton,VD,Waadt,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,106,1000 m3,estimate,58,reported
+wsl_lfi5_2315011,canton,VD,Waadt,2018-2022,growing_stock,pine,Föhre,main_species_category,182,1000 m3,estimate,46,reported
+wsl_lfi5_2315011,canton,VD,Waadt,2018-2022,growing_stock,spruce,Fichte,main_species_category,12707,1000 m3,estimate,10,reported
+wsl_lfi5_2315011,canton,VD,Waadt,2018-2022,growing_stock,stone_pine,Arve,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,VD,Waadt,2018-2022,growing_stock,total,Total,total,32884,1000 m3,estimate,7,reported
+wsl_lfi5_2315011,canton,VS,Wallis,2018-2022,growing_stock,ash,Esche,main_species_category,493,1000 m3,estimate,30,reported
+wsl_lfi5_2315011,canton,VS,Wallis,2018-2022,growing_stock,beech,Buche,main_species_category,932,1000 m3,estimate,30,reported
+wsl_lfi5_2315011,canton,VS,Wallis,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,165,1000 m3,estimate,51,reported
+wsl_lfi5_2315011,canton,VS,Wallis,2018-2022,growing_stock,fir,Tanne,main_species_category,1662,1000 m3,estimate,26,reported
+wsl_lfi5_2315011,canton,VS,Wallis,2018-2022,growing_stock,larch,Lärche,main_species_category,10010,1000 m3,estimate,11,reported
+wsl_lfi5_2315011,canton,VS,Wallis,2018-2022,growing_stock,maple,Ahorn,main_species_category,490,1000 m3,estimate,26,reported
+wsl_lfi5_2315011,canton,VS,Wallis,2018-2022,growing_stock,oak,Eiche,main_species_category,279,1000 m3,estimate,33,reported
+wsl_lfi5_2315011,canton,VS,Wallis,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,1219,1000 m3,estimate,18,reported
+wsl_lfi5_2315011,canton,VS,Wallis,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,13,1000 m3,estimate,58,reported
+wsl_lfi5_2315011,canton,VS,Wallis,2018-2022,growing_stock,pine,Föhre,main_species_category,1947,1000 m3,estimate,19,reported
+wsl_lfi5_2315011,canton,VS,Wallis,2018-2022,growing_stock,spruce,Fichte,main_species_category,15670,1000 m3,estimate,9,reported
+wsl_lfi5_2315011,canton,VS,Wallis,2018-2022,growing_stock,stone_pine,Arve,main_species_category,1091,1000 m3,estimate,21,reported
+wsl_lfi5_2315011,canton,VS,Wallis,2018-2022,growing_stock,total,Total,total,33972,1000 m3,estimate,6,reported
+wsl_lfi5_2315011,canton,ZG,Zug,2018-2022,growing_stock,ash,Esche,main_species_category,116,1000 m3,estimate,60,reported
+wsl_lfi5_2315011,canton,ZG,Zug,2018-2022,growing_stock,beech,Buche,main_species_category,320,1000 m3,estimate,44,reported
+wsl_lfi5_2315011,canton,ZG,Zug,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,ZG,Zug,2018-2022,growing_stock,fir,Tanne,main_species_category,400,1000 m3,estimate,44,reported
+wsl_lfi5_2315011,canton,ZG,Zug,2018-2022,growing_stock,larch,Lärche,main_species_category,40,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton,ZG,Zug,2018-2022,growing_stock,maple,Ahorn,main_species_category,111,1000 m3,estimate,46,reported
+wsl_lfi5_2315011,canton,ZG,Zug,2018-2022,growing_stock,oak,Eiche,main_species_category,12,1000 m3,estimate,100,reported
+wsl_lfi5_2315011,canton,ZG,Zug,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,7,1000 m3,estimate,63,reported
+wsl_lfi5_2315011,canton,ZG,Zug,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,ZG,Zug,2018-2022,growing_stock,pine,Föhre,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,ZG,Zug,2018-2022,growing_stock,spruce,Fichte,main_species_category,1056,1000 m3,estimate,37,reported
+wsl_lfi5_2315011,canton,ZG,Zug,2018-2022,growing_stock,stone_pine,Arve,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,ZG,Zug,2018-2022,growing_stock,total,Total,total,2062,1000 m3,estimate,30,reported
+wsl_lfi5_2315011,canton,ZH,Zürich,2018-2022,growing_stock,ash,Esche,main_species_category,1291,1000 m3,estimate,22,reported
+wsl_lfi5_2315011,canton,ZH,Zürich,2018-2022,growing_stock,beech,Buche,main_species_category,4365,1000 m3,estimate,14,reported
+wsl_lfi5_2315011,canton,ZH,Zürich,2018-2022,growing_stock,chestnut,Kastanie,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,ZH,Zürich,2018-2022,growing_stock,fir,Tanne,main_species_category,2073,1000 m3,estimate,20,reported
+wsl_lfi5_2315011,canton,ZH,Zürich,2018-2022,growing_stock,larch,Lärche,main_species_category,288,1000 m3,estimate,37,reported
+wsl_lfi5_2315011,canton,ZH,Zürich,2018-2022,growing_stock,maple,Ahorn,main_species_category,1313,1000 m3,estimate,18,reported
+wsl_lfi5_2315011,canton,ZH,Zürich,2018-2022,growing_stock,oak,Eiche,main_species_category,592,1000 m3,estimate,25,reported
+wsl_lfi5_2315011,canton,ZH,Zürich,2018-2022,growing_stock,other_broadleaves,übrige Laubhölzer,other_species_group,720,1000 m3,estimate,25,reported
+wsl_lfi5_2315011,canton,ZH,Zürich,2018-2022,growing_stock,other_conifers,übrige Nadelhölzer,other_species_group,75,1000 m3,estimate,49,reported
+wsl_lfi5_2315011,canton,ZH,Zürich,2018-2022,growing_stock,pine,Föhre,main_species_category,846,1000 m3,estimate,22,reported
+wsl_lfi5_2315011,canton,ZH,Zürich,2018-2022,growing_stock,spruce,Fichte,main_species_category,5858,1000 m3,estimate,14,reported
+wsl_lfi5_2315011,canton,ZH,Zürich,2018-2022,growing_stock,stone_pine,Arve,main_species_category,0,1000 m3,zero_without_measured_se,,not_calculable_for_zero
+wsl_lfi5_2315011,canton,ZH,Zürich,2018-2022,growing_stock,total,Total,total,17421,1000 m3,estimate,9,reported

@@ -1,0 +1,4 @@
+{
+  "database": "produkte.sqlite3",
+  "data_root": "."
+}

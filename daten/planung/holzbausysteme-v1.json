@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "status": "Eigene Navigationsordnung, fachlich anhand öffentlicher Quellen eingeordnet. Keine kopierten Buchzeichnungen oder geprüften Aufbauten.",
+  "sources": [
+    {"title": "Holzbau mit System, 4. Auflage 2024, öffentliche Leseprobe", "url": "https://www.lignum.ch/files/shopimages/HolzbauMitSystem_Leseprobe.pdf", "locator": "Systemübersicht B1: Buchseiten 100–105; Inhaltsverzeichnis zu B1 40, B11 40–80 und C3–C7", "observed_on": "2026-10-18"},
+    {"title": "Lignum: Konstruktion", "url": "https://www.lignum.ch/holz_a_z/konstruktion/", "locator": "Bausysteme und Kombinationen", "observed_on": "2026-10-18"}
+  ],
+  "levels": ["Bauteil", "Tragwerks- oder Bauweise", "Funktion / Schicht", "Produktart", "publizierte Ausführung"],
+  "construction_families": [
+    {"id": "timber", "label": "Holzbau", "variants": ["Holzrahmenbau", "Holzskelettbau", "Massivholzbau", "Fachwerk / Riegelbau", "Blockbau" ]},
+    {"id": "mineral", "label": "Massivbau (mineralisch)", "note": "Beton und Mauerwerk werden für die Holzsuche hier nicht weiter aufgeteilt. Massivholzbau bleibt getrennt."},
+    {"id": "metal", "label": "Stahl- / Metallbau", "note": "Dazu können Innenwände mit Metallprofilen gehören. Daraus folgt keine hölzerne Tragstruktur; Holzbekleidungen bleiben separat möglich."},
+    {"id": "other", "label": "Andere Bauweise", "note": "Beispielsweise Lehmbau; hier noch keine vollständige Material- oder Nachhaltigkeitsbewertung."}
+  ],
+  "combinations": {"label": "Hybrid / Kombination", "scope": "Kann auf Gebäude-, System- oder Bauteilebene liegen. Kein Synonym für Holz-Beton-Verbund und keine eigene einzelne Holzproduktart."},
+  "prefabrication": {"label": "Raummodulbau", "scope": "Als weitere Systemebene dokumentieren; ein Modul kann unterschiedliche Tragwerks- und Schichtausführungen enthalten."},
+  "floor_constructions": ["Balkendecke", "Rippen- / Hohlkastendecke", "Massivholzdecke aus Vollholz", "Massivholzdecke aus verklebten Platten", "Holz-Beton-Verbunddecke"],
+  "matching_boundary": "Bauteil- und Schichtzuordnung ist eine eigene Suchregel. Weder eine Produktbezeichnung noch eine passende Abmessung beweist Statik, Brandschutz, Bauphysik oder eine Systemfreigabe.",
+  "implementation": "Die Materialsuche verwendet die explizite Zuordnung je Bauteilfunktion aus product_use.py. Die Mengenabschätzung unterstützt nur die dort bereits dokumentierten Rechenmodelle, nicht automatisch jede hier benannte Bauweise."
+}

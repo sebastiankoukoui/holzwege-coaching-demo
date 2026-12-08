@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "source_title": "Transporte in der Schweizer Wald- und Holzwirtschaft: Situationsanalyse und Optimierungsmöglichkeiten",
+  "publication_year": 2017,
+  "source_url": "https://www.bafu.admin.ch/dam/fr/sd-web/RPDiZGHM9fDM/situationsanalyse-optimierungsmoeglichkeiten-transportkosten.pdf",
+  "reference": "Tabelle 4-2, Seite 28",
+  "reference_year": 2014,
+  "geographic_scope": "Binnenverkehr Schweiz, befragte Betriebe",
+  "method": "gewichtete mittlere LKW-Transportdistanzen nach Gütergruppe",
+  "measurement_note": "aus Distanzklassen mit Repräsentanten 25/75/175/300 km modelliert, keine GPS-Routenmessung",
+  "representative_for_all_swiss_deliveries": false,
+  "use": "historische Plausibilitätsreferenz für ausdrücklich markierte Szenarien, kein automatischer Ersatz für eine Route oder einen heutigen Liefernachweis",
+  "records": [
+    {"product_stage": "Stammholz", "mean_km": 69, "surveyed_businesses": 19},
+    {"product_stage": "rohe Schnittwaren", "mean_km": 116},
+    {"product_stage": "Holzwerkstoffe", "mean_km": 103},
+    {"product_stage": "Brettschichtholz", "mean_km": 108},
+    {"product_stage": "Konstruktionsvollholz", "mean_km": 95},
+    {"product_stage": "verarbeitete Schnittwaren", "mean_km": 87},
+    {"product_stage": "Massivholzplatten", "mean_km": 77},
+    {"product_stage": "Brettsperrholz und Furnier", "mean_km": 99}
+  ]
+}

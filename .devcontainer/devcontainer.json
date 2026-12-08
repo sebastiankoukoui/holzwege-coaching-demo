@@ -1,0 +1,14 @@
+{
+  "name": "Holzwege Coaching",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "forwardPorts": [
+    8778
+  ],
+  "portsAttributes": {
+    "8778": {
+      "label": "Holzwege",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "postStartCommand": "bash .devcontainer/start-holzwege.sh"
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "Metadaten zum lokalen Betriebsregister-Import",
+  "public_copy": false,
+  "local_reader": {
+    "script": "scripts/import_betriebe.py",
+    "input": "daten/lokal/betriebe/anbieter-mit-label-schweizer-holz_2026-03-01.pdf",
+    "output": "daten/lokal/betriebe/betriebe-label-schweizer-holz-2026-09.json",
+    "missing_source_behavior": "Der Import erzeugt einen leeren Statusdatensatz statt einen unvollständigen Registerauszug vorzutäuschen."
+  },
+  "sources": [
+    {
+      "id": "label-schweizer-holz-anbieter-v2026-09",
+      "publisher": "Marketing Schweizer Holz / Lignum",
+      "url": "https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+      "document_version": "Anbieter mit Label v2026-09",
+      "document_date": "2026-03-01",
+      "coverage": "Öffentliche Lizenznehmer nach Kategorien 10, 20, 30, 40, 50, 60, 70, 80, 90 und 95; Kategorien 30–70 werden im lokalen Datensatz als Verarbeitungskategorien gekennzeichnet.",
+      "rights_handling": "Vollauszug und PDF bleiben lokal/gitignoriert, bis eine ausdrückliche Weitergabefreigabe für das vollständige Register vorliegt."
+    },
+    {
+      "id": "geo-admin-plzreferenz-swisstopo-kantonsgeometrie",
+      "publisher": "geo.admin.ch; Bundesamt für Landestopografie swisstopo",
+      "url": "https://api3.geo.admin.ch/rest/services/ech/SearchServer",
+      "coverage": "Der vorhandene lokale Cache enthält PLZ-Referenzpunkte aus dem geo.admin.ch SearchServer. Der Import ordnet diese Punkte mit der lokal gespeicherten swisstopo-Kantonsgeometrie zu; im Offline-Lauf vom 16.09.2026 erhielten 531 von 537 Verarbeitungseinträgen und 738 von 754 Registereinträgen einen Kantonscode.",
+      "rights_handling": "Der aktuelle Import nutzt den vorhandenen Cache ohne Netzabruf. Neue PLZ-Abfragen erfolgen nur mit --resolve-cantons; der so ermittelte Kanton ist ausdrücklich eine PLZ-Ortsreferenz, keine Einzeladressverifikation. Quellenattribution und Bedingungen der verwendeten swisstopo-Geometrie stehen in src/holzwege/web/cantons.json."
+    }
+  ],
+  "provenance_rule": "Firmenstandort, PLZ, Orts- oder Kantonszuordnung sind nie eine Rohholzherkunft oder ein Liefergebiet."
+}

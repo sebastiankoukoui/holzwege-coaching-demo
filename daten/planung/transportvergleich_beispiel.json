@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "case_status": "rein hypothetische Rechendemonstration, kein reales Produkt oder Lieferlos",
+  "functional_unit": "1 t technisch gleichwertiges Brettschichtholz an dieselbe Baustelle geliefert",
+  "boundary": "Waldabfuhrpunkt bis Baustelle; ausschliesslich LKW-Etappen",
+  "regional": {
+    "route_id": "beispiel-regional",
+    "legs": [
+      {"stage": "Rundholz", "from": "fiktiver Waldabfuhrpunkt A", "to": "fiktives Säge- und Leimwerk A", "mass_t": 1.7, "mass_basis": "hypothetical", "distance_km": 60, "distance_basis": "hypothetical"},
+      {"stage": "fertiges Brettschichtholz", "from": "fiktives Säge- und Leimwerk A", "to": "gleiche fiktive Baustelle", "mass_t": 1, "mass_basis": "hypothetical", "distance_km": 90, "distance_basis": "hypothetical"}
+    ]
+  },
+  "alternative": {
+    "route_id": "beispiel-andere-beschaffung",
+    "legs": [
+      {"stage": "Rundholz", "from": "fiktiver Waldabfuhrpunkt B", "to": "fiktives Sägewerk B", "mass_t": 1.7, "mass_basis": "hypothetical", "distance_km": 80, "distance_basis": "hypothetical"},
+      {"stage": "Bretter", "from": "fiktives Sägewerk B", "to": "fiktives Leimwerk B", "mass_t": 1.2, "mass_basis": "hypothetical", "distance_km": 180, "distance_basis": "hypothetical"},
+      {"stage": "fertiges Brettschichtholz", "from": "fiktives Leimwerk B", "to": "gleiche fiktive Baustelle", "mass_t": 1, "mass_basis": "hypothetical", "distance_km": 350, "distance_basis": "hypothetical"}
+    ]
+  }
+}

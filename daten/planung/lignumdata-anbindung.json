@@ -1,0 +1,517 @@
+{
+  "schema_version": "1.0",
+  "status": "Metadaten der umgesetzten Originalsuche und Vorschlag für eine spätere API-Anbindung. Keine API-Antworten, Produktzeilen oder Zugangsdaten enthalten.",
+  "purpose": "Ein lokaler akademischer Holzwege-Nutzerweg von einem Bedarf über einen Lignumdata-Bauteil- oder Produktbezug zu getrennten technischen, Umwelt-, Bewertungs- und Herkunftsnachweisen.",
+  "observed_public_schema": {
+    "checked_on": "2026-09-16",
+    "swagger_url": "https://lignumdata.ch/apidocs/index.html",
+    "openapi_url": "https://lignumdata.ch/apidocs/v1/swagger.yaml",
+    "api_page_url": "https://lignumdata.ch/system/api_page?locale=de",
+    "server": "https://lignumdata.ch",
+    "authentication": {
+      "scheme_name": "Authorization",
+      "schema_observation": "Die dokumentierten API-Pfade verlangen Authorization; Headerformat und Berechtigungsscope wurden nicht erprobt.",
+      "implementation_rule": "Nur serverseitig aus einer lokalen, ignorierten Konfiguration lesen. Niemals an Browser, Git, Logs oder Exporte geben."
+    },
+    "documented_paths": {
+      "products_index": "/api/v1/get_produkte_index",
+      "products": "/api/v1/get_produkte",
+      "sia_products": "/api/v1/get_sia_products",
+      "kbobs": "/api/v1/get_kbobs",
+      "doors": "/api/v1/get_doors",
+      "components_index": "/api/v2/get_bauteile_index",
+      "components": "/api/v2/get_bauteile",
+      "component_by_id": "/api/v2/get_bauteile/{id}",
+      "component_filters": "/api/v2/get_bauteil_filter"
+    },
+    "schema_observations": {
+      "paging": "Die Listenpfade dokumentieren einen page-Queryparameter vom Schema pagination. Dessen Semantik und Seitengrösse sind ohne zugelassenen Test unbekannt.",
+      "product": {
+        "id_types": {
+          "id": "string",
+          "guid": "string",
+          "internalid": "integer",
+          "produktid": "string",
+          "siaid": "string"
+        },
+        "technical_fields": [
+          "workingtitle",
+          "produktgruppe",
+          "produktfamilie",
+          "materialtyp",
+          "materialkategorie",
+          "funktionen",
+          "brandverhaltensgruppe",
+          "dichte",
+          "waermeleitfaehigkeit",
+          "glue"
+        ],
+        "reference_fields": [
+          "sia_product",
+          "kbobherstellung",
+          "kbobentsorgung",
+          "oekobilanz"
+        ],
+        "contract_warning": "Die v1-Produktliste dokumentiert nur page, keinen Produkt-ID-Filter und keinen Einzelproduktpfad. Ein zugelassener Einzelfallabruf muss vor dem Test von Lignumdata konkret bestätigt werden."
+      },
+      "component": {
+        "id_type": "id: string",
+        "layer_fields": [
+          "produktname",
+          "produktid",
+          "herstellername",
+          "schicht",
+          "dicke",
+          "gewicht",
+          "breite",
+          "achsabstand",
+          "aufbau",
+          "brandverhaltensgruppe",
+          "faserrichtung",
+          "kbob_id"
+        ],
+        "performance_fields": [
+          "uwert",
+          "daemmwerte",
+          "brandschutz",
+          "oekobilanz",
+          "quellekonstruktion",
+          "updated_at"
+        ],
+        "scope_warning": "Die Dokumentation belegt Bauteil- und Schichtfelder, nicht dass ein bestimmtes Nutzer-Bauteil in der v2-Datenmenge vorhanden ist."
+      },
+      "sia": {
+        "id_types": {
+          "id": "integer",
+          "sia_id": "string",
+          "sia_material_group_id": "integer"
+        },
+        "fields": [
+          "label",
+          "density_min",
+          "density_avg",
+          "density_max",
+          "thermal_conductivity",
+          "thermal_conductivity_dry",
+          "thermal_conductivity_design",
+          "water_vapour_diffusion_resistance_number_dry",
+          "water_vapour_diffusion_resistance_number_moist",
+          "valid_until",
+          "state_of_data"
+        ]
+      },
+      "kbob": {
+        "id_types": {
+          "id": "string",
+          "uid": "string",
+          "kbobId": "string",
+          "disposalKbobId": "string"
+        },
+        "fields": [
+          "workingtitle",
+          "ref",
+          "thickness",
+          "density",
+          "size",
+          "ubp",
+          "pe",
+          "thg",
+          "bioc",
+          "disposal"
+        ]
+      }
+    }
+  },
+  "public_navigation": {
+    "checked_on": "2026-09-16",
+    "source": "https://lignumdata.ch/system/bauteile?locale=de",
+    "areas": {
+      "bauholz": "https://lignumdata.ch/system/products?locale=de&type=FA52355E-DF5A-3040-AF74-1F2AD8205B64",
+      "holzwerkstoff": "https://lignumdata.ch/system/products?locale=de&type=E1B92C52-BBFE-318E-925B-7F0EAFE89210",
+      "daemmung": "https://lignumdata.ch/system/products?locale=de&type=8AC023A3-C514-37EE-9896-27E9692EFF8B",
+      "bekleidung": "https://lignumdata.ch/system/products?locale=de&type=A721047C-EA58-302E-8491-B936D3595511",
+      "oberflaeche": "https://lignumdata.ch/system/products?locale=de&type=08D10913-4683-3824-AD88-812CFD50F5E7",
+      "verbindung": "https://lignumdata.ch/system/products?locale=de&type=50EE6D56-E181-3872-80E0-82BFB6FDA703",
+      "sia": "https://lignumdata.ch/system/sia_products?locale=de",
+      "kbob": "https://lignumdata.ch/system/kbobs?locale=de"
+    }
+  },
+  "public_html_search_fallback": {
+    "status": "usable_now_without_api",
+    "observed_on": "2026-09-16",
+    "scope": "Öffentliche HTML-Listen, keine API. Die lokale Abdeckungsdatei unter daten/lokal/lignumdata/public-list-coverage.json enthält keine Produktzeilen.",
+    "verified_parameters": {
+      "locale": "de",
+      "type": "Bereichs-UUID aus public_navigation. Eine Typ-UUID ist eine Kategoriekennung, keine Produktkennung.",
+      "page": "positive Seitennummer; an allen vier Bereichen als Link beobachtet.",
+      "bezeichnung": "Titel-/Namenssuche; im HTML-Formular beobachtet und für Bauholz mit einer öffentlichen Testsuche geprüft. Suchtext vor dem Einsetzen URL-kodieren."
+    },
+    "link_templates": {
+      "bauholz": "https://lignumdata.ch/system/products?locale=de&type=FA52355E-DF5A-3040-AF74-1F2AD8205B64&bezeichnung={url_encoded_query}",
+      "holzwerkstoff": "https://lignumdata.ch/system/products?locale=de&type=E1B92C52-BBFE-318E-925B-7F0EAFE89210&bezeichnung={url_encoded_query}",
+      "bekleidung": "https://lignumdata.ch/system/products?locale=de&type=A721047C-EA58-302E-8491-B936D3595511&bezeichnung={url_encoded_query}",
+      "daemmung": "https://lignumdata.ch/system/products?locale=de&type=8AC023A3-C514-37EE-9896-27E9692EFF8B&bezeichnung={url_encoded_query}",
+      "detail": "https://lignumdata.ch/system/products/{product_uuid_from_original_list}?locale=de"
+    },
+    "coverage_observed": {
+      "bauholz": {
+        "result_count": 181,
+        "page_count": 10
+      },
+      "holzwerkstoff": {
+        "result_count": 301,
+        "page_count": 16
+      },
+      "bekleidung": {
+        "result_count": 80,
+        "page_count": 4
+      },
+      "daemmung": {
+        "result_count": 86,
+        "page_count": 5
+      }
+    },
+    "detail_field_observation": {
+      "method": "Je eine öffentliche Detailseite aus jedem der vier Bereiche wurde nur auf Feldbezeichnungen geprüft; keine Detailinhalte oder Identifikatoren gespeichert.",
+      "common_fields": [
+        "Produktfamilie",
+        "Produktgruppe",
+        "Materialkategorie",
+        "Materialtyp",
+        "Funktionen",
+        "Einsatzbereiche",
+        "Hersteller",
+        "Brandverhaltensgruppe",
+        "Baustoffkennwerte SIA",
+        "Ökobilanzdaten KBOB"
+      ],
+      "conditional_fields": [
+        "Dicken",
+        "Formaldehyd",
+        "Klebstoff",
+        "SIA-Referenz",
+        "KBOB-Herstellungs-/Entsorgungsreferenz",
+        "KBOB-Einheit",
+        "KBOB-Datenstand"
+      ],
+      "null_rule": "Ein sichtbares Feld oder eine Tabellenüberschrift belegt keinen Wert für den einzelnen Datensatz; fehlende Werte bleiben unbekannt."
+    },
+    "curated_product_index": {
+      "status": "not_created_pending_storage_and_reuse_permission",
+      "reason": "Eine direkte Kopie ist ausgeschlossen. Die akademische Nutzung ist laut Nutzerbericht grundsätzlich zugesagt; genaue Regeln für gespeicherte Produktzeilen, Aktualisierung und Weitergabe sind noch nicht dokumentiert. Der derzeit umgesetzte Weg nutzt deshalb die öffentliche Originalsuche und vom Nutzer hinterlegte Quellenlinks.",
+      "future_entry_required": [
+        "lignum_product_uuid",
+        "lignum_id",
+        "product_name",
+        "manufacturer",
+        "product_group",
+        "application_fields",
+        "source_url",
+        "observed_at",
+        "selection_reason",
+        "reuse_permission_reference"
+      ],
+      "no_bulk_rule": "Keine direkte Kopie oder öffentliche Spiegelung des Lignumdata-Angebots; begrenzte Auswertungen nach konkret vereinbartem akademischem Umfang behandeln."
+    }
+  },
+  "component_routes": {
+    "innentuere": {
+      "need_fields": [
+        "width_mm",
+        "height_mm",
+        "fire_requirement",
+        "acoustic_db"
+      ],
+      "navigation_areas": [
+        "holzwerkstoff",
+        "sia",
+        "kbob"
+      ],
+      "api_research_options": [
+        "doors",
+        "components",
+        "products"
+      ],
+      "open_question": "Ob eine Innentür als v2-Bauteil, Türdatensatz oder Produkt-/Schichtkombination fachlich passend abrufbar ist, muss am zugelassenen Einzelfall geprüft werden."
+    },
+    "traeger": {
+      "need_fields": [
+        "length_mm",
+        "width_mm",
+        "height_mm",
+        "timber_type",
+        "strength_class"
+      ],
+      "navigation_areas": [
+        "bauholz",
+        "verbindung",
+        "sia",
+        "kbob"
+      ],
+      "api_research_options": [
+        "products",
+        "components"
+      ],
+      "open_question": "Die Lignumdata-Produktfelder ersetzen weder eine statische Bemessung noch den Leistungsnachweis des gewählten Trägerartikels."
+    },
+    "fassadenbekleidung": {
+      "need_fields": [
+        "thickness_mm",
+        "surface"
+      ],
+      "navigation_areas": [
+        "bekleidung",
+        "oberflaeche",
+        "sia",
+        "kbob"
+      ],
+      "api_research_options": [
+        "components",
+        "products"
+      ],
+      "open_question": "Witterung, Befestigung und konkrete Oberflächenfreigabe sind je Artikel und Aufbau getrennt zu prüfen."
+    },
+    "innenbekleidung": {
+      "need_fields": [
+        "thickness_mm",
+        "acoustic_db"
+      ],
+      "navigation_areas": [
+        "bekleidung",
+        "holzwerkstoff",
+        "sia",
+        "kbob"
+      ],
+      "api_research_options": [
+        "components",
+        "products"
+      ],
+      "open_question": "Die akustische Leistung kann vom Aufbau abhängen; ein Produktkennwert ist kein Aufbau-Nachweis."
+    },
+    "daemmung": {
+      "need_fields": [
+        "thickness_mm",
+        "lambda_max",
+        "location"
+      ],
+      "navigation_areas": [
+        "daemmung",
+        "sia",
+        "kbob"
+      ],
+      "api_research_options": [
+        "components",
+        "products"
+      ],
+      "open_question": "Lambda, Dicke und Einbausituation nur mit Einheit, Datenstand und passendem Artikel beziehungsweise Aufbau vergleichen."
+    }
+  },
+  "relationship_model": {
+    "need_to_component": {
+      "own_relation": "Die Holzwege-Eingabe begrenzt die Recherche; sie behauptet keine Lignumdata-Kategorie oder technische Eignung.",
+      "required": [
+        "component_code",
+        "need_snapshot_id",
+        "requirement_values",
+        "created_at"
+      ]
+    },
+    "component_to_layer": {
+      "source_asserted_relation": "Nur übernehmen, wenn die freigegebene v2-Bauteilantwort die Schicht mit produktid oder kbob_id ausweist.",
+      "preserve": [
+        "component_id",
+        "layer_position",
+        "schicht",
+        "produktid",
+        "kbob_id",
+        "dicke",
+        "brandverhaltensgruppe",
+        "source_checked_at"
+      ],
+      "do_not_infer": [
+        "Eine Schicht ohne produktid ist kein identifizierter Herstellerartikel.",
+        "Ein Bauteilwert gilt nicht automatisch für eine abweichende Schichtfolge."
+      ]
+    },
+    "product_to_reference_values": {
+      "source_asserted_relation": "Nur die im selben Produktobjekt gelieferten Felder siaid, sia_product, kbobherstellung, kbobentsorgung oder oekobilanz als Quellbezug führen.",
+      "preserve": [
+        "product_id",
+        "product_guid",
+        "produktid",
+        "siaid",
+        "sia_product_id",
+        "kbobherstellung_raw",
+        "kbobentsorgung_raw",
+        "unit",
+        "phase",
+        "state_of_data",
+        "source_checked_at"
+      ],
+      "do_not_infer": [
+        "Gleiche Zeichenfolge in produkt.siaid und sia.sia_id ist ohne dokumentierten/gelieferten Bezug kein Join.",
+        "kbobherstellung oder kbobentsorgung nicht allein per Stringgleichheit mit kbob.id, kbob.uid oder kbob.kbobId verbinden.",
+        "Ein KBOB-Referenzwert ist keine Hersteller-EPD und kein Lieferloswert."
+      ]
+    },
+    "product_to_supplier_article": {
+      "own_verified_relation": "Eine Artikelverknüpfung wird erst nach fachlicher Prüfung angelegt.",
+      "required": [
+        "lignum_product_id_or_guid",
+        "supplier_name",
+        "supplier_article_id",
+        "article_variant",
+        "evidence_url_or_document_ref",
+        "checked_on",
+        "match_basis",
+        "reviewer"
+      ],
+      "do_not_infer": [
+        "Produktname, Herstellername oder Produktfamilie allein erzeugen keine Artikelidentität."
+      ]
+    },
+    "article_to_ecobau": {
+      "own_verified_relation": "ecobau ist eine eigene Bewertung je Anwendung. Die Zuordnung braucht einen geprüften Einzelfall und darf nicht automatisiert aus Lignumdata-, KBOB- oder Herstellerkennungen entstehen.",
+      "required": [
+        "supplier_article_id",
+        "ecobau_rating_id",
+        "ecobau_purpose",
+        "rating_validity_checked_on",
+        "evidence_url",
+        "match_basis",
+        "reviewer"
+      ],
+      "do_not_infer": [
+        "KBOB-ID, GWP-Wert, Produktname oder Herstellername sind keine ecobau-RatingID."
+      ]
+    },
+    "article_to_origin_proof": {
+      "own_delivery_relation": "Herkunft ist erst auf der Lieferposition belegbar und bleibt von Umweltbewertung und Bauteilzustand getrennt.",
+      "required": [
+        "supplier_article_id",
+        "lot_or_delivery_position_id",
+        "wood_species",
+        "origin_country",
+        "proof_type",
+        "proof_reference",
+        "issued_on",
+        "checked_on"
+      ],
+      "conditional_required": {
+        "regional_origin_goal": [
+          "origin_region",
+          "traceability_chain_or_lot_reference"
+        ],
+        "own_wood_goal": [
+          "forest_or_owner_reference",
+          "sawmill_or_processor_reference",
+          "lot_reference"
+        ]
+      },
+      "do_not_infer": [
+        "Betriebsstandort, Produktbewertung, Label oder eine allgemeine Herkunftseingabe ersetzen keinen Nachweis des konkreten Lieferloses."
+      ]
+    }
+  },
+  "permitted_single_product_test": {
+    "preconditions": [
+      "Den laut Nutzerbericht zugesagten akademischen Umfang und Zeitraum beachten; konkrete Abruf-, Speicher- und Weitergaberegeln beim technischen Einrichten dokumentieren.",
+      "Lignumdata nennt einen konkreten, minimalen Abrufweg für einen bekannten Testfall; die öffentliche Swagger-Datei dokumentiert keinen Produkt-Einzelpfad.",
+      "Speicher-, Cache-, Screenshot-, Export-, Anzeige- und Weitergaberegeln sind für den Test geklärt.",
+      "Authorization liegt nur serverseitig in lokaler, ignorierter Konfiguration vor."
+    ],
+    "request_record_required": [
+      "request_purpose",
+      "approved_endpoint",
+      "approved_product_selector",
+      "requested_on",
+      "operator",
+      "authorization_storage_check"
+    ],
+    "minimum_normalized_fields": [
+      "source_system=lignumdata",
+      "source_endpoint",
+      "source_checked_at",
+      "product_id",
+      "product_guid",
+      "produktid",
+      "workingtitle",
+      "manufacturer_raw",
+      "produktgruppe_raw",
+      "technical_properties_with_value_unit_and_source_state",
+      "sia_reference_raw",
+      "kbob_manufacture_reference_raw",
+      "kbob_disposal_reference_raw",
+      "original_url_or_documented_source_reference"
+    ],
+    "null_handling": "Nicht gelieferte, mehrdeutige oder nicht erlaubte Werte als null mit reason_code führen; niemals auffüllen oder aus einem anderen Katalog ableiten.",
+    "acceptance_checks": [
+      "Antwort und Kennungen lassen sich dem freigegebenen Testfall zuordnen.",
+      "IDs, Einheiten, Phasen, Datenstand und Nullwerte bleiben unverändert nachvollziehbar.",
+      "Keine automatische Artikel-, ecobau- oder Herkunftszuordnung wird erzeugt.",
+      "Anzeige enthält nur den vereinbarten Minimalumfang und die Quell-/Prüfangabe.",
+      "Ergebnis, offene Fragen und mögliche Verbesserung werden für die quartalsweise Rückmeldung protokolliert."
+    ]
+  },
+  "gates": {
+    "before_api_access": [
+      "contract_scope",
+      "test_selector",
+      "credential_handling",
+      "storage_and_display_rights"
+    ],
+    "before_local_cache": [
+      "written_cache_retention_rule",
+      "access_control",
+      "deletion_or_expiry_rule"
+    ],
+    "before_ui_display": [
+      "display_scope_approved",
+      "source_and_checked_date_visible",
+      "no_catalog_reconstruction_check"
+    ],
+    "before_export_or_publication": [
+      "explicit_redistribution_approval",
+      "ecobau_display_rights_checked",
+      "supplier_evidence_rights_checked"
+    ],
+    "before_refresh": [
+      "refresh_frequency_approved",
+      "change_detection_method",
+      "superseded_snapshot_rule"
+    ],
+    "quarterly_feedback": {
+      "latest_interval": "P3M",
+      "content": [
+        "actual_use",
+        "findings",
+        "problems",
+        "requested_improvements",
+        "next_steps"
+      ],
+      "project_note": "Siehe docs/LIGNUMDATA_NUTZUNG.md; exakter Starttermin und Ablaufdatum sind noch offen."
+    }
+  },
+  "ui_contract": {
+    "current_mode": "navigation_only",
+    "current_message": "Bedarfsbezogene öffentliche Originalsuche mit geprüften Kategorie-, Namens- und Seitenlinks. Akademischer API-Zugang grundsätzlich zugesagt, technisch noch nicht eingerichtet; genaue Speicher- und Weitergabebedingungen offen.",
+    "future_mode": "approved_single_case_only",
+    "result_sections": [
+      "Bedarf",
+      "Bauteil/Schicht",
+      "konkreter Artikel",
+      "technische Kennwerte",
+      "KBOB-Referenz",
+      "ecobau-Bewertung",
+      "Herkunft/Lieferlos",
+      "Ausschreibung"
+    ],
+    "unknown_label": "Nicht belegt / separat zu prüfen",
+    "prohibited_claims": [
+      "Lignumdata-Katalogimport",
+      "automatische ecobau-Zuordnung",
+      "aus Kennwerten abgeleitete Lieferherkunft",
+      "aus Betriebsstandort abgeleitete Rohholzregion"
+    ]
+  }
+}

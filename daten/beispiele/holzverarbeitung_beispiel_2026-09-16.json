@@ -1,0 +1,106 @@
+{
+  "dataset": "Kleine, manuell geprüfte Beispieldatei zu Schweizer Holzverarbeitung",
+  "checked_on": "2026-09-16",
+  "purpose": "Integrationstest für Quellenfelder; kein Branchenverzeichnis und keine Beschaffungsliste.",
+  "scope": {
+    "record_count": 3,
+    "selection": "Drei absichtlich unterschiedliche, öffentlich belegte Fälle: zwei Sägewerksprofile des Branchenverbands und eine Produktlinie eines Herstellers.",
+    "not_included": "Weitere Mitglieder, Preise, Mengen, Lieferfähigkeit, Artikelnummern, Koordinaten, Kontaktpersonen und Lieferketten."
+  },
+  "records": [
+    {
+      "id": "his-egli-holz-uster",
+      "source_type": "Branchenverzeichnis",
+      "company": "Egli Holz",
+      "site": {
+        "street": "Aathalstrasse 88",
+        "postal_code": "8610",
+        "locality": "Uster",
+        "canton": "ZH",
+        "country": "CH",
+        "coordinate": null,
+        "coordinate_status": "nicht erhoben"
+      },
+      "activities": ["Sägewerk", "Hobelwerk", "Holzimprägnierung"],
+      "wood_types": ["Nadelholz", "Laubholz"],
+      "wood_type_precision": "Holzartengruppen des Branchenprofils; keine einzelnen Arten oder Sortimente belegt.",
+      "procurement": {
+        "raw_wood_country": null,
+        "raw_wood_region": null,
+        "raw_wood_region_status": "unbekannt",
+        "evidence_note": "Das geprüfte Verzeichnisprofil weist keine Rohholz-Beschaffungsregion, keinen Lieferanten und keine Charge aus."
+      },
+      "source": {
+        "publisher": "Holzindustrie Schweiz",
+        "url": "https://www.holz-bois.ch/de/holzwerke-finden.html?cHash=88313fcf6bfae0645dcb202d5585b0a873e6d5c15a1797ed5a3368f5a231822e&tx_igmembers_members%5Baction%5D=show&tx_igmembers_members%5Bcontroller%5D=Member&tx_igmembers_members%5Bmember%5D=9755",
+        "observed_fields": ["Adresse", "Sägewerk", "Nadelholz", "Laubholz", "Hobelwerk", "Holzimprägnierung"],
+        "checked_on": "2026-09-16"
+      }
+    },
+    {
+      "id": "his-resgia-schanf",
+      "source_type": "Branchenverzeichnis",
+      "company": "Resgia S-chanf",
+      "site": {
+        "street": "Uffizi Forestel",
+        "postal_code": "7525",
+        "locality": "S-chanf",
+        "canton": "GR",
+        "country": "CH",
+        "coordinate": null,
+        "coordinate_status": "nicht erhoben"
+      },
+      "activities": ["Sägewerk"],
+      "wood_types": ["Nadelholz"],
+      "wood_type_precision": "Holzartengruppe des Branchenprofils; keine einzelne Nadelholzart oder Produktlinie belegt.",
+      "procurement": {
+        "raw_wood_country": null,
+        "raw_wood_region": null,
+        "raw_wood_region_status": "unbekannt",
+        "evidence_note": "Das geprüfte Verzeichnisprofil weist keine Rohholz-Beschaffungsregion, keinen Lieferanten und keine Charge aus."
+      },
+      "source": {
+        "publisher": "Holzindustrie Schweiz",
+        "url": "https://www.holz-bois.ch/holzwerke-finden/detail/Resgia%20S-chanf",
+        "observed_fields": ["Adresse", "Sägewerk", "Nadelholz"],
+        "checked_on": "2026-09-16"
+      }
+    },
+    {
+      "id": "fagus-stabschichtholz-les-breuleux",
+      "source_type": "Hersteller-Produktseite und Hersteller-FAQ",
+      "company": "Fagus Suisse SA",
+      "site": {
+        "street": "Grand’Rue 21",
+        "postal_code": "2345",
+        "locality": "Les Breuleux",
+        "canton": "JU",
+        "country": "CH",
+        "coordinate": null,
+        "coordinate_status": "nicht erhoben"
+      },
+      "product_line": "Stabschichtholz",
+      "activities": ["Verarbeitung von Laubholz zu Stabschichtholz"],
+      "wood_types": ["Buche", "Esche", "Eiche"],
+      "wood_type_precision": "Holzarten der Produktlinie, nicht der Nachweis einer konkreten Ausführung oder Lieferung.",
+      "procurement": {
+        "raw_wood_country": "Schweiz",
+        "raw_wood_country_status": "Herstellerangabe für die Verarbeitung seit Beginn; für StabBuche beschreibt die FAQ 100 % Schweizer Holz.",
+        "raw_wood_region": null,
+        "raw_wood_region_status": "unbekannt",
+        "evidence_note": "Die FAQ nennt verschiedene Schweizer Laubholz-Sägereien und umliegende Schweizer Wälder, aber weder Sägereien, Kantone, Waldgebiete, Chargen noch die Beschaffung einer konkreten Lieferung."
+      },
+      "source": {
+        "publisher": "Fagus Suisse SA",
+        "urls": [
+          "https://fagussuisse.ch/bb_produkt/produkt-2/",
+          "https://fagussuisse.ch/service/faq/"
+        ],
+        "observed_fields": ["Produktlinie", "Holzarten", "Herstelleradresse", "Schweizer-Holz-Aussage"],
+        "checked_on": "2026-09-16"
+      }
+    }
+  ],
+  "provenance_rule": "Ein Betriebssitz, ein Verzeichnismerkmal oder ein Waldraster wird nie zur Rohholzherkunft ergänzt. Ohne Produkt-, Chargen- oder Lieferscheinnachweis bleibt raw_wood_region unbekannt.",
+  "licence_and_reuse": "Die Einträge sind kurze, von Hand verifizierte Fakten mit Originallinks. Sie ersetzen keine Quellendatei. Vor einer wiederkehrenden Übernahme, einer Karte oder einer öffentlichen Anzeige sind die Nutzungsbedingungen der jeweiligen Quelle einzuholen beziehungsweise erneut zu prüfen."
+}

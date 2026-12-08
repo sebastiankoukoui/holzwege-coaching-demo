@@ -1,0 +1,1358 @@
+{
+  "version": "2.0",
+  "groups": [
+    {
+      "id": "latten_und_schalung",
+      "label": "Latten, Schalung und einfache Schnittholzprofile",
+      "description": "Lineare oder flächige Vollholzprodukte für Unterkonstruktionen, Dach- und Wandaufbauten. Sortierung, Festigkeit, Feuchte und Einsatzbedingungen werden am konkreten Produkt geprüft.",
+      "types": [
+        {
+          "id": "dachlatte",
+          "label": "Dachlatte",
+          "aliases": [
+            "Dachlatten",
+            "Lattung",
+            "Traglattung"
+          ],
+          "description": "Latte für Dachdeckungen oder Unterkonstruktionen; keine pauschale Aussage zur statischen Bemessung.",
+          "default_unit": "m",
+          "allowed_units": [
+            "m",
+            "Stk",
+            "m³"
+          ],
+          "dimension_fields": [
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "height_mm",
+              "label": "Höhe",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "kernprodukt_holzbau",
+          "lignum_area": [
+            "bauholz"
+          ],
+          "trade_terms": [
+            "Dachlatte",
+            "Dachlatten",
+            "Lattung"
+          ],
+          "business_categories": [
+            "30",
+            "50"
+          ]
+        },
+        {
+          "id": "konterlatte",
+          "label": "Konterlatte",
+          "aliases": [
+            "Konterlattung",
+            "Hinterlüftungslatte"
+          ],
+          "description": "Latte zur Ausbildung von Konterlattung oder Hinterlüftungsebene.",
+          "default_unit": "m",
+          "allowed_units": [
+            "m",
+            "Stk",
+            "m³"
+          ],
+          "dimension_fields": [
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "height_mm",
+              "label": "Höhe",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "kernprodukt_holzbau",
+          "lignum_area": [
+            "bauholz"
+          ],
+          "trade_terms": [
+            "Konterlatte",
+            "Konterlattung",
+            "Hinterlüftungslatte",
+            "Profillatte"
+          ],
+          "business_categories": [
+            "30",
+            "50"
+          ]
+        },
+        {
+          "id": "schalungsbrett",
+          "label": "Schalungsbrett und Schalung",
+          "aliases": [
+            "Schalungsbretter",
+            "Rauhspund",
+            "Schalung"
+          ],
+          "description": "Bretter oder Profile für Dach-, Wand- oder Deckenschalungen; Sichtqualität und Oberflächenbehandlung bleiben produktbezogen.",
+          "default_unit": "m²",
+          "allowed_units": [
+            "m²",
+            "m",
+            "Stk",
+            "m³"
+          ],
+          "dimension_fields": [
+            {
+              "id": "thickness_mm",
+              "label": "Dicke",
+              "unit": "mm"
+            },
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "kernprodukt_holzbau",
+          "lignum_area": [
+            "bauholz",
+            "bekleidung"
+          ],
+          "trade_terms": [
+            "Schalungsbrett",
+            "Schalung",
+            "Rauhspund",
+            "Nut und Kamm"
+          ],
+          "business_categories": [
+            "30",
+            "50"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "konstruktionsholz_und_traeger",
+      "label": "Konstruktionsholz, Stäbe und Träger",
+      "description": "Tragende lineare Holzprodukte. Festigkeitsklasse, Gebrauchsklasse, Querschnitt, Bearbeitung und Nachweise sind Anforderungen eines Bedarfs oder eines konkreten Artikels, keine Merkmale dieser Taxonomie.",
+      "types": [
+        {
+          "id": "vollholz_konstruktionsholz",
+          "label": "Vollholz und Bauholz",
+          "aliases": [
+            "Konstruktionsholz",
+            "Bauholz",
+            "Schnittholz",
+            "Kantholz"
+          ],
+          "description": "Massives, lineares Holz für tragende oder nichttragende Konstruktionen.",
+          "default_unit": "m³",
+          "allowed_units": [
+            "m³",
+            "m",
+            "Stk"
+          ],
+          "dimension_fields": [
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "height_mm",
+              "label": "Höhe",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "kernprodukt_holzbau",
+          "lignum_area": [
+            "bauholz"
+          ],
+          "trade_terms": [
+            "Konstruktionsholz",
+            "Bauholz",
+            "Kantholz",
+            "Schnittholz"
+          ],
+          "business_categories": [
+            "30",
+            "50"
+          ]
+        },
+        {
+          "id": "kvh",
+          "label": "Konstruktionsvollholz (KVH)",
+          "aliases": [
+            "KVH",
+            "Konstruktionsvollholz"
+          ],
+          "description": "Industriell gefertigtes Vollholzprofil; Sortier- und Festigkeitsangaben sind konkret zu prüfen.",
+          "default_unit": "m",
+          "allowed_units": [
+            "m",
+            "m³",
+            "Stk"
+          ],
+          "dimension_fields": [
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "height_mm",
+              "label": "Höhe",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "kernprodukt_holzbau",
+          "lignum_area": [
+            "bauholz"
+          ],
+          "trade_terms": [
+            "KVH",
+            "Konstruktionsvollholz"
+          ],
+          "business_categories": [
+            "30",
+            "50"
+          ]
+        },
+        {
+          "id": "bsh",
+          "label": "Brettschichtholz (BSH)",
+          "aliases": [
+            "BSH",
+            "Leimbinder",
+            "Brettschichtträger"
+          ],
+          "description": "Verleimtes, tragendes Stabprodukt; GL-Klasse und Geometrie immer am Nachweis prüfen.",
+          "default_unit": "m³",
+          "allowed_units": [
+            "m³",
+            "m",
+            "Stk"
+          ],
+          "dimension_fields": [
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "height_mm",
+              "label": "Höhe",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "kernprodukt_holzbau",
+          "lignum_area": [
+            "bauholz"
+          ],
+          "trade_terms": [
+            "BSH",
+            "Brettschichtholz",
+            "Leimbinder"
+          ],
+          "business_categories": [
+            "30",
+            "50"
+          ]
+        },
+        {
+          "id": "stabschichtholz",
+          "label": "Stabschichtholz",
+          "aliases": [
+            "SSH",
+            "Stabschichtträger"
+          ],
+          "description": "Tragendes Produkt aus kleinen verklebten Vollholzstäben, häufig Laubholz. Von BSH-Lamellen und Furnierschichtholz getrennt.",
+          "default_unit": "m³",
+          "allowed_units": [
+            "m³",
+            "m",
+            "Stk"
+          ],
+          "dimension_fields": [
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "height_mm",
+              "label": "Höhe",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "kernprodukt_holzbau",
+          "lignum_area": [
+            "bauholz"
+          ],
+          "trade_terms": [
+            "Stabschichtholz",
+            "Stabschichtträger",
+            "Baubuche"
+          ],
+          "business_categories": [
+            "30",
+            "50"
+          ]
+        },
+        {
+          "id": "furnierschichtholz",
+          "label": "Furnierschichtholz (LVL)",
+          "aliases": [
+            "LVL",
+            "Laminated Veneer Lumber",
+            "Furnierschichtholz"
+          ],
+          "description": "Furnierbasiertes Holzprodukt für Stäbe, Träger oder Rippen.",
+          "default_unit": "m³",
+          "allowed_units": [
+            "m³",
+            "m",
+            "Stk"
+          ],
+          "dimension_fields": [
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "height_mm",
+              "label": "Höhe",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "kernprodukt_holzbau",
+          "lignum_area": [
+            "holzwerkstoff"
+          ],
+          "trade_terms": [
+            "LVL",
+            "Furnierschichtholz",
+            "Kerto"
+          ],
+          "business_categories": [
+            "30",
+            "50"
+          ]
+        },
+        {
+          "id": "balkenschichtholz",
+          "label": "Balkenschichtholz (Duo / Trio)",
+          "aliases": [
+            "Duo",
+            "Trio",
+            "Duobalken",
+            "Triobalken"
+          ],
+          "description": "Zwei oder drei verklebte Einzelhölzer; kein Stabschichtholz und kein gewöhnliches BSH-Lamellenpaket.",
+          "default_unit": "m³",
+          "allowed_units": [
+            "m³",
+            "m",
+            "Stk"
+          ],
+          "dimension_fields": [
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "height_mm",
+              "label": "Höhe",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "kernprodukt_holzbau",
+          "lignum_area": [
+            "bauholz"
+          ],
+          "trade_terms": [
+            "Balkenschichtholz",
+            "Duo",
+            "Trio"
+          ],
+          "business_categories": [
+            "30",
+            "50"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "massives_flaechenholz",
+      "label": "Massives Flächenholz und tragende Elemente",
+      "description": "Flächige Produkte aus Brettlagen oder Massivholz. Elementformat, Schichtaufbau, Öffnungen und statische Funktion gehören zur konkreten Planung beziehungsweise Produktakte.",
+      "types": [
+        {
+          "id": "clt_bsp",
+          "label": "Brettsperrholz (CLT/BSP)",
+          "aliases": [
+            "CLT",
+            "BSP",
+            "Brettsperrholz",
+            "Kreuzlagenholz"
+          ],
+          "description": "Kreuzweise verleimtes Massivholzelement für Wand, Decke oder Dach.",
+          "default_unit": "m²",
+          "allowed_units": [
+            "m²",
+            "m³",
+            "Stk"
+          ],
+          "dimension_fields": [
+            {
+              "id": "thickness_mm",
+              "label": "Dicke",
+              "unit": "mm"
+            },
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "kernprodukt_holzbau",
+          "lignum_area": [
+            "holzwerkstoff"
+          ],
+          "trade_terms": [
+            "CLT",
+            "BSP",
+            "Brettsperrholz",
+            "Kreuzlagenholz"
+          ],
+          "business_categories": [
+            "30",
+            "50"
+          ]
+        },
+        {
+          "id": "dreischichtplatte",
+          "label": "Dreischichtplatte",
+          "aliases": [
+            "3-Schichtplatte",
+            "Dreischicht-Massivholzplatte",
+            "3S-Platte",
+            "3Schicht",
+            "3 Schicht"
+          ],
+          "description": "Massivholzplatte mit drei Lagen für Bekleidung, Beplankung oder weitere nachzuweisende Anwendungen.",
+          "default_unit": "m²",
+          "allowed_units": [
+            "m²",
+            "m³",
+            "Stk"
+          ],
+          "dimension_fields": [
+            {
+              "id": "thickness_mm",
+              "label": "Dicke",
+              "unit": "mm"
+            },
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "kernprodukt_holzbau",
+          "lignum_area": [
+            "holzwerkstoff"
+          ],
+          "trade_terms": [
+            "Dreischichtplatte",
+            "3-Schichtplatte",
+            "3S-Platte",
+            "3-S Verlegeplatte"
+          ],
+          "business_categories": [
+            "30",
+            "50",
+            "60"
+          ]
+        },
+        {
+          "id": "einschicht_massivholzplatte",
+          "label": "Einschicht-Massivholzplatte",
+          "aliases": [
+            "1-Schicht-Platte",
+            "1 Schicht",
+            "Einschichtplatte",
+            "Leimholzplatte",
+            "Massivholzplatte"
+          ],
+          "description": "Einschichtige Massivholzplatte für Ausbau und geeignete Holzbauanwendungen. Beanspruchung, Verklebung und Einsatzbereich am Artikel prüfen.",
+          "default_unit": "m²",
+          "allowed_units": [
+            "m²",
+            "Stk",
+            "m³"
+          ],
+          "dimension_fields": [
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            },
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "thickness_mm",
+              "label": "Dicke",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "holzbau_und_ausbau",
+          "lignum_area": [
+            "holzwerkstoff"
+          ],
+          "trade_terms": [
+            "1-Schicht",
+            "1 Schicht",
+            "Einschicht",
+            "Leimholzplatte"
+          ],
+          "business_categories": [
+            "30",
+            "60"
+          ]
+        },
+        {
+          "id": "massivholzplatte_mehrschicht",
+          "label": "Mehrschicht-Massivholzplatte",
+          "aliases": [
+            "Massivholzplatte",
+            "5-Schicht-Platte",
+            "Mehrschichtplatte"
+          ],
+          "description": "Flächiges Massivholzprodukt; Trag-, Sicht- oder Ausbauanwendung muss gesondert belegt werden.",
+          "default_unit": "m²",
+          "allowed_units": [
+            "m²",
+            "m³",
+            "Stk"
+          ],
+          "dimension_fields": [
+            {
+              "id": "thickness_mm",
+              "label": "Dicke",
+              "unit": "mm"
+            },
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "holzbau_und_ausbau",
+          "lignum_area": [
+            "holzwerkstoff"
+          ],
+          "trade_terms": [
+            "5-Schicht",
+            "5 Schicht",
+            "Mehrschichtplatte"
+          ],
+          "business_categories": [
+            "30",
+            "50",
+            "60"
+          ]
+        },
+        {
+          "id": "brettstapel_element",
+          "label": "Brettstapel-Element",
+          "aliases": [
+            "Brettstapel",
+            "Brettstapeldecke",
+            "Brettstapelwand"
+          ],
+          "description": "Flächiges Element aus parallel angeordneten Brettern; Verbindung, Aufbau und Tragfunktion sind projektspezifisch.",
+          "default_unit": "m²",
+          "allowed_units": [
+            "m²",
+            "m³",
+            "Stk"
+          ],
+          "dimension_fields": [
+            {
+              "id": "thickness_mm",
+              "label": "Dicke",
+              "unit": "mm"
+            },
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "kernprodukt_holzbau",
+          "lignum_area": [
+            "bauholz",
+            "holzwerkstoff"
+          ],
+          "trade_terms": [
+            "Brettstapel",
+            "Brettstapeldecke",
+            "Brettstapelwand"
+          ],
+          "business_categories": [
+            "30",
+            "50"
+          ]
+        },
+        {
+          "id": "massivholz_wandelement",
+          "label": "Gedübeltes Massivholz-Wandelement",
+          "aliases": [
+            "Vollholz-Wandelement",
+            "Dübelholzwand",
+            "Unverklebt"
+          ],
+          "description": "Eigenes Wandsystem aus mechanisch verbundenen Vollholzbrettern; kein CLT. Aufbau, Verbindung und Tragfunktion am System nachweisen.",
+          "default_unit": "m²",
+          "allowed_units": [
+            "m²",
+            "m³",
+            "Stk"
+          ],
+          "dimension_fields": [
+            {
+              "id": "thickness_mm",
+              "label": "Dicke",
+              "unit": "mm"
+            },
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "kernprodukt_holzbau",
+          "lignum_area": [
+            "bauholz",
+            "holzwerkstoff"
+          ],
+          "trade_terms": [
+            "Massivholzwand",
+            "Dübelholzwand"
+          ],
+          "business_categories": [
+            "30",
+            "50"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holzwerkstoffplatten",
+      "label": "Holzwerkstoffplatten",
+      "description": "Holzbasierte Platten für Beplankung, aussteifende Schichten, Ausbau oder weitere geprüfte Anwendungen. Emissionen, Feuchte- und Brandschutzverhalten werden nicht aus der Plattenbezeichnung abgeleitet.",
+      "types": [
+        {
+          "id": "osb",
+          "label": "OSB-Platte",
+          "aliases": [
+            "OSB",
+            "Oriented Strand Board"
+          ],
+          "description": "Grobspanplatte für Holzbau-Beplankungen und weitere anwendungsabhängige Funktionen.",
+          "default_unit": "m²",
+          "allowed_units": [
+            "m²",
+            "Stk",
+            "m³"
+          ],
+          "dimension_fields": [
+            {
+              "id": "thickness_mm",
+              "label": "Dicke",
+              "unit": "mm"
+            },
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "kernprodukt_holzbau",
+          "lignum_area": [
+            "holzwerkstoff"
+          ],
+          "trade_terms": [
+            "OSB",
+            "OSB/3",
+            "OSB/4",
+            "Oriented Strand Board"
+          ],
+          "business_categories": [
+            "30",
+            "50"
+          ]
+        },
+        {
+          "id": "sperrholz",
+          "label": "Sperrholz und Multiplex",
+          "aliases": [
+            "Sperrholzplatte",
+            "Multiplex",
+            "Schichtholzplatte"
+          ],
+          "description": "Furnierplatte für Beplankung, Ausbau oder weitere geprüfte Anwendungen.",
+          "default_unit": "m²",
+          "allowed_units": [
+            "m²",
+            "Stk",
+            "m³"
+          ],
+          "dimension_fields": [
+            {
+              "id": "thickness_mm",
+              "label": "Dicke",
+              "unit": "mm"
+            },
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "holzbau_und_ausbau",
+          "lignum_area": [
+            "holzwerkstoff"
+          ],
+          "trade_terms": [
+            "Sperrholz",
+            "Multiplex",
+            "Schichtholzplatte"
+          ],
+          "business_categories": [
+            "30",
+            "50",
+            "60"
+          ]
+        },
+        {
+          "id": "spanplatte",
+          "label": "Spanplatte",
+          "aliases": [
+            "Flachpressplatte",
+            "P2",
+            "P3",
+            "P5"
+          ],
+          "description": "Holzspanplatte; der konkrete Nutzungstyp und die Eignung für eine Holzbau-Schicht sind zu belegen.",
+          "default_unit": "m²",
+          "allowed_units": [
+            "m²",
+            "Stk",
+            "m³"
+          ],
+          "dimension_fields": [
+            {
+              "id": "thickness_mm",
+              "label": "Dicke",
+              "unit": "mm"
+            },
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "holzbau_und_ausbau",
+          "lignum_area": [
+            "holzwerkstoff"
+          ],
+          "trade_terms": [
+            "Spanplatte",
+            "Flachpressplatte",
+            "P2",
+            "P3",
+            "P5"
+          ],
+          "business_categories": [
+            "30",
+            "50",
+            "60"
+          ]
+        },
+        {
+          "id": "faserplatte",
+          "label": "Faserplatte · MDF / HDF",
+          "aliases": [
+            "Faserplatte",
+            "MDF",
+            "HDF",
+            "Mitteldichte Faserplatte",
+            "Hochdichte Faserplatte"
+          ],
+          "description": "Verdichtete, homogene Faserwerkstoffe für den Ausbau; MDF und HDF nach konkretem Produkt unterscheiden. Keine Weichfaser-Dämmplatte.",
+          "default_unit": "m²",
+          "allowed_units": [
+            "m²",
+            "Stk",
+            "m³"
+          ],
+          "dimension_fields": [
+            {
+              "id": "thickness_mm",
+              "label": "Dicke",
+              "unit": "mm"
+            },
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "holzbau_und_ausbau",
+          "lignum_area": [
+            "holzwerkstoff"
+          ],
+          "trade_terms": [
+            "Holzfaserplatte",
+            "Faserplatte",
+            "MDF",
+            "HDF"
+          ],
+          "business_categories": [
+            "30",
+            "50",
+            "60"
+          ]
+        },
+        {
+          "id": "hartfaserplatte",
+          "label": "Hartfaserplatte",
+          "aliases": [
+            "Hartfaser",
+            "Harte Faserplatte",
+            "HB"
+          ],
+          "description": "Harte verdichtete Faserplatte, typischerweise dünn; eigene Produktart neben MDF/HDF und Dämmstoffen.",
+          "default_unit": "m²",
+          "allowed_units": [
+            "m²",
+            "Stk",
+            "m³"
+          ],
+          "dimension_fields": [
+            {
+              "id": "thickness_mm",
+              "label": "Dicke",
+              "unit": "mm"
+            },
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "holzbau_und_ausbau",
+          "lignum_area": [
+            "holzwerkstoff"
+          ],
+          "trade_terms": [
+            "Hartfaserplatte",
+            "Hartfaser",
+            "Harte Faserplatte"
+          ],
+          "business_categories": [
+            "30",
+            "50",
+            "60"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bekleidung_und_ausbau",
+      "label": "Bekleidung, Ausbau und Platten mit bedingtem Holzbaubezug",
+      "description": "Produkte für Fassaden, Innenbekleidungen und Ausbau. Der Kontext zeigt, ob ein Typ im Holzbau üblich ist oder erst durch die dokumentierte Anwendung zum relevanten Treffer wird.",
+      "types": [
+        {
+          "id": "fassadenbekleidung_holz",
+          "label": "Holzfassadenbekleidung",
+          "aliases": [
+            "Fassadenschalung",
+            "Fassadenprofil",
+            "Rhombusprofil",
+            "Stülpschalung"
+          ],
+          "description": "Profile und Bretter für vorgehängte Holzfassaden; Dauerhaftigkeit und Oberfläche sind nicht pauschal gesetzt.",
+          "default_unit": "m²",
+          "allowed_units": [
+            "m²",
+            "m",
+            "Stk",
+            "m³"
+          ],
+          "dimension_fields": [
+            {
+              "id": "thickness_mm",
+              "label": "Dicke",
+              "unit": "mm"
+            },
+            {
+              "id": "width_mm",
+              "label": "Deckbreite",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "kernprodukt_holzbau",
+          "lignum_area": [
+            "bekleidung"
+          ],
+          "trade_terms": [
+            "Fassadenbekleidung",
+            "Fassadenprofil",
+            "Rhombus",
+            "Stülpschalung"
+          ],
+          "business_categories": [
+            "30",
+            "50"
+          ]
+        },
+        {
+          "id": "innenbekleidung_holz",
+          "label": "Holz-Innenbekleidung",
+          "aliases": [
+            "Täfer",
+            "Profilbrett",
+            "Wandverkleidung",
+            "Deckenverkleidung"
+          ],
+          "description": "Holzbekleidung für Wände oder Decken im Innenraum.",
+          "default_unit": "m²",
+          "allowed_units": [
+            "m²",
+            "m",
+            "Stk",
+            "m³"
+          ],
+          "dimension_fields": [
+            {
+              "id": "thickness_mm",
+              "label": "Dicke",
+              "unit": "mm"
+            },
+            {
+              "id": "width_mm",
+              "label": "Deckbreite",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "kernprodukt_holzbau",
+          "lignum_area": [
+            "bekleidung"
+          ],
+          "trade_terms": [
+            "Täfer",
+            "Profilbrett",
+            "Wandbekleidung",
+            "Deckenbekleidung"
+          ],
+          "business_categories": [
+            "30",
+            "50",
+            "60"
+          ]
+        },
+        {
+          "id": "akustik_holzplatte",
+          "label": "Akustik-Holzplatte und Akustikbekleidung",
+          "aliases": [
+            "Akustikplatte Holz",
+            "Akustikpaneel",
+            "Akustikbekleidung"
+          ],
+          "description": "Holzbasierte Bekleidung mit akustischer Funktion; der geforderte Kennwert und der Aufbau sind gesondert nachzuweisen.",
+          "default_unit": "m²",
+          "allowed_units": [
+            "m²",
+            "Stk"
+          ],
+          "dimension_fields": [
+            {
+              "id": "thickness_mm",
+              "label": "Dicke",
+              "unit": "mm"
+            },
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "holzbau_und_ausbau",
+          "lignum_area": [
+            "bekleidung",
+            "holzwerkstoff"
+          ],
+          "trade_terms": [
+            "Akustikplatte",
+            "Akustikpaneel",
+            "Akustikbekleidung"
+          ],
+          "business_categories": [
+            "30",
+            "50",
+            "60"
+          ]
+        },
+        {
+          "id": "schreiner_moebelplatte",
+          "label": "Schreiner- und Möbelplatte",
+          "aliases": [
+            "Möbelplatte",
+            "Dekorplatte",
+            "Schreinerplatte"
+          ],
+          "description": "Platte für Schreiner- oder Möbelausbau. Sie wird nicht ausgeschlossen, ist für Holzbau-Suche aber nur bei dokumentiertem Bauteil- oder Ausbaukontext ein Treffer.",
+          "default_unit": "m²",
+          "allowed_units": [
+            "m²",
+            "Stk",
+            "m³"
+          ],
+          "dimension_fields": [
+            {
+              "id": "thickness_mm",
+              "label": "Dicke",
+              "unit": "mm"
+            },
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "bedingt_nur_mit_bauteil_oder_ausbaukontext",
+          "lignum_area": [
+            "holzwerkstoff"
+          ],
+          "trade_terms": [
+            "Möbelplatte",
+            "Dekorplatte",
+            "Schreinerplatte",
+            "Dekorspanplatte"
+          ],
+          "business_categories": [
+            "60"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holzfaser_und_daemmung",
+      "label": "Holzfaser und Dämmprodukte",
+      "description": "Holzbasierte Dämm- und Faserprodukte. Wärme-, Schall-, Brand- und Feuchtewerte werden nur mit Produkt, Einbausituation und Einheit verglichen.",
+      "types": [
+        {
+          "id": "holzfaserdammplatte",
+          "label": "Holzfaserdämmplatte",
+          "aliases": [
+            "Holzfaser-Dämmplatte",
+            "Weichfaserplatte",
+            "Weichfaser-Dämmplatte"
+          ],
+          "description": "Formstabile Holzfaserdämmplatte; von flexiblen Klemmmatten und dichten MDF/HDF-/Hartfaserplatten unterscheiden. Kanten und Anwendung produktbezogen prüfen.",
+          "default_unit": "m²",
+          "allowed_units": [
+            "m²",
+            "m³",
+            "Stk"
+          ],
+          "dimension_fields": [
+            {
+              "id": "thickness_mm",
+              "label": "Dicke",
+              "unit": "mm"
+            },
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "kernprodukt_holzbau",
+          "lignum_area": [
+            "daemmung"
+          ],
+          "trade_terms": [
+            "Holzfaserdämmplatte",
+            "Holzfaser Dämmung",
+            "Weichfaser"
+          ],
+          "business_categories": [
+            "30",
+            "50"
+          ]
+        },
+        {
+          "id": "holzfaserdammmatte",
+          "label": "Holzfaserdämmmatte",
+          "aliases": [
+            "Flexible Holzfaserdämmung",
+            "Holzfaser-Klemmmatte",
+            "Flexible Holzfaserdämmmatte"
+          ],
+          "description": "Flexible faserige Dämmmatte für Gefache, etwa zwischen Ständern und Sparren; keine starre Unterdeckplatte.",
+          "default_unit": "m²",
+          "allowed_units": [
+            "m²",
+            "m³",
+            "Stk"
+          ],
+          "dimension_fields": [
+            {
+              "id": "thickness_mm",
+              "label": "Dicke",
+              "unit": "mm"
+            },
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "kernprodukt_holzbau",
+          "lignum_area": [
+            "daemmung"
+          ],
+          "trade_terms": [
+            "Holzfaserdämmmatte",
+            "Holzfaser Dämmmatte",
+            "Holzfaser Klemmmatte",
+            "Thermoflex",
+            "Flex 50"
+          ],
+          "business_categories": [
+            "30",
+            "50"
+          ]
+        },
+        {
+          "id": "holzfaserdammung_einblas",
+          "label": "Holzfaser-Einblasdämmung",
+          "aliases": [
+            "Einblasdämmung Holzfaser",
+            "Holzfasereinblasdämmung"
+          ],
+          "description": "Lose oder einblasbare Holzfaserdämmung; Einbauverfahren und Verdichtungsangaben sind produkt- und projektspezifisch.",
+          "default_unit": "m³",
+          "allowed_units": [
+            "m³",
+            "kg",
+            "Stk"
+          ],
+          "dimension_fields": [
+            {
+              "id": "thickness_mm",
+              "label": "Einbaudicke",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "kernprodukt_holzbau",
+          "lignum_area": [
+            "daemmung"
+          ],
+          "trade_terms": [
+            "Holzfaser Einblasdämmung",
+            "Einblasdämmung Holzfaser"
+          ],
+          "business_categories": [
+            "30",
+            "50"
+          ]
+        },
+        {
+          "id": "holzwolleplatte",
+          "label": "Holzwolleplatte",
+          "aliases": [
+            "Holzwolle-Leichtbauplatte",
+            "Holzwolle-Akustikplatte"
+          ],
+          "description": "Holzwollebasierte Platte für geprüfte Akustik-, Bekleidungs- oder Dämmanwendungen.",
+          "default_unit": "m²",
+          "allowed_units": [
+            "m²",
+            "Stk",
+            "m³"
+          ],
+          "dimension_fields": [
+            {
+              "id": "thickness_mm",
+              "label": "Dicke",
+              "unit": "mm"
+            },
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "holzbau_und_ausbau",
+          "lignum_area": [
+            "daemmung",
+            "bekleidung"
+          ],
+          "trade_terms": [
+            "Holzwolleplatte",
+            "Holzwolle-Leichtbauplatte",
+            "Holzwolle-Akustikplatte"
+          ],
+          "business_categories": [
+            "30",
+            "50",
+            "60"
+          ]
+        }
+      ]
+    }
+  ]
+}

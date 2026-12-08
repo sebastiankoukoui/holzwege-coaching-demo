@@ -1,0 +1,978 @@
+{
+  "version": "1.0",
+  "updated_on": "2026-10-25",
+  "note": "Quellengeprüfte Ergänzungen; Produktfamilien, kein Lager-/ERP-Bestand.",
+  "products": [
+    {
+      "id": "reviewed:blumer-clt",
+      "producer": "Blumer Lehmann",
+      "family": "CLT-solid · Brettsperrholz",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "clt_bsp"
+      ],
+      "reviewed_kind": "panel",
+      "source_id": "reviewed-source:blumer-clt",
+      "source_url": "https://www.blumer-lehmann.com/produkte-kaufen/leimholzprodukte/clt-solid.html",
+      "additional_source_ids": [],
+      "source_locator": "Öffentliche Produkt-/Sortimentsseite, geprüft 25.10.2026",
+      "source_row": [],
+      "product_description": "CLT-solid wird auf der Produktseite ausdrücklich als Schweizer Holz angeboten; projektbezogene Platten.",
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "origin_region": "CH",
+      "origin_status": "Herstellerdeklaration",
+      "origin_context": "CLT-solid wird auf der Produktseite ausdrücklich als Schweizer Holz angeboten; projektbezogene Platten.",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "evidence": "CLT-solid wird auf der Produktseite ausdrücklich als Schweizer Holz angeboten; projektbezogene Platten.",
+          "scope": "Genannte Produktfamilie / Eigenproduktion; konkretes Lieferlos bestätigen",
+          "locator": "Produktseite; ergänzende Quellen in Details",
+          "source_id": "reviewed-source:blumer-clt"
+        }
+      ],
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "range",
+          "min": 60,
+          "max": 500
+        },
+        "width_mm": {
+          "kind": "range",
+          "min": 2500,
+          "max": 3500
+        },
+        "length_mm": {
+          "kind": "range",
+          "min": 6000,
+          "max": 12000
+        }
+      },
+      "geometry_status": "Produktfamilie / Optionen; keine bestätigte Einzelvariante",
+      "issues": [
+        "Ausführung, technische Eignung, Lieferbarkeit und Lieferlos separat bestätigen."
+      ],
+      "producer_role": "Eigenproduktion laut Produktseite",
+      "media_id": "blumer-clt"
+    },
+    {
+      "id": "reviewed:blumer-bsh",
+      "producer": "Blumer Lehmann",
+      "family": "BSH-standard · Brettschichtholz",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "bsh"
+      ],
+      "reviewed_kind": "laminated_beam",
+      "source_id": "reviewed-source:https://www.blumer-lehmann.com/produkte-kaufen/leimholzprodukte/brettschichtholz.html",
+      "source_url": "https://www.blumer-lehmann.com/produkte-kaufen/leimholzprodukte/brettschichtholz.html",
+      "additional_source_ids": [
+        "reviewed-source:https://www.blumer-lehmann.com/dam/Holzindustrie/Dokumente/Produktekatalog/brettschichtholz-katalog-blumer-lehmann.pdf"
+      ],
+      "source_locator": "Öffentliche Produkt-/Sortimentsseite, geprüft 25.10.2026",
+      "source_row": [],
+      "product_description": "Produktkatalog 2026 nennt für BSH Schweizer Holz, Fichte/Tanne; weitere Holzarten auf Anfrage.",
+      "species": [
+        "Fichte",
+        "Tanne"
+      ],
+      "grade": null,
+      "surface": null,
+      "origin_region": "CH",
+      "origin_status": "Herstellerdeklaration",
+      "origin_context": "Produktkatalog 2026 nennt für BSH Schweizer Holz, Fichte/Tanne; weitere Holzarten auf Anfrage.",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "evidence": "Produktkatalog 2026 nennt für BSH Schweizer Holz, Fichte/Tanne; weitere Holzarten auf Anfrage.",
+          "scope": "Genannte Produktfamilie / Eigenproduktion; konkretes Lieferlos bestätigen",
+          "locator": "Produktseite; ergänzende Quellen in Details",
+          "source_id": "reviewed-source:https://www.blumer-lehmann.com/produkte-kaufen/leimholzprodukte/brettschichtholz.html"
+        }
+      ],
+      "dimension_options": {
+        "length_mm": {
+          "kind": "range",
+          "min": 6000,
+          "max": 13500
+        }
+      },
+      "geometry_status": "Produktfamilie / Optionen; keine bestätigte Einzelvariante",
+      "issues": [
+        "Ausführung, technische Eignung, Lieferbarkeit und Lieferlos separat bestätigen."
+      ],
+      "producer_role": "Eigenproduktion laut Produktseite",
+      "media_id": "blumer-bsh"
+    },
+    {
+      "id": "reviewed:blumer-duo",
+      "producer": "Blumer Lehmann",
+      "family": "Duo · Balkenschichtholz",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "balkenschichtholz"
+      ],
+      "reviewed_kind": "laminated_beam",
+      "source_id": "reviewed-source:blumer-leimholz",
+      "source_url": "https://www.blumer-lehmann.com/produkte-kaufen/leimholzprodukte.html",
+      "additional_source_ids": [],
+      "source_locator": "Öffentliche Produkt-/Sortimentsseite, geprüft 25.10.2026",
+      "source_row": [],
+      "product_description": "Leimholzsortiment aus Schweizer Holz; Duo aus zwei verklebten Einzelhölzern. Kein Stabschichtholz.",
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "origin_region": "CH",
+      "origin_status": "Herstellerdeklaration",
+      "origin_context": "Leimholzsortiment aus Schweizer Holz; Duo aus zwei verklebten Einzelhölzern. Kein Stabschichtholz.",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "evidence": "Leimholzsortiment aus Schweizer Holz; Duo aus zwei verklebten Einzelhölzern. Kein Stabschichtholz.",
+          "scope": "Genannte Produktfamilie / Eigenproduktion; konkretes Lieferlos bestätigen",
+          "locator": "Produktseite; ergänzende Quellen in Details",
+          "source_id": "reviewed-source:blumer-leimholz"
+        }
+      ],
+      "dimension_options": {},
+      "geometry_status": "Produktfamilie / Optionen; keine bestätigte Einzelvariante",
+      "issues": [
+        "Ausführung, technische Eignung, Lieferbarkeit und Lieferlos separat bestätigen."
+      ],
+      "producer_role": "Eigenproduktion laut Produktseite",
+      "media_id": "blumer-duo"
+    },
+    {
+      "id": "reviewed:clt-suisse",
+      "producer": "CLT Suisse",
+      "family": "CLT Suisse · Brettsperrholz",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "clt_bsp"
+      ],
+      "reviewed_kind": "panel",
+      "source_id": "reviewed-source:clt-product",
+      "source_url": "https://www.clt-suisse.ch/de/Produkt",
+      "additional_source_ids": [
+        "reviewed-source:clt-suisse"
+      ],
+      "source_locator": "Öffentliche Produkt-/Sortimentsseite, geprüft 25.10.2026",
+      "source_row": [],
+      "product_description": "Die Produktseite nennt CH-Fichte/Tanne; Vermarktung durch OLWO und JPF-Ducret.",
+      "species": [
+        "Fichte",
+        "Tanne"
+      ],
+      "grade": null,
+      "surface": null,
+      "origin_region": "CH",
+      "origin_status": "Herstellerdeklaration",
+      "origin_context": "Die Produktseite nennt CH-Fichte/Tanne; Vermarktung durch OLWO und JPF-Ducret.",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "evidence": "Die Produktseite nennt CH-Fichte/Tanne; Vermarktung durch OLWO und JPF-Ducret.",
+          "scope": "Genannte Produktfamilie / Eigenproduktion; konkretes Lieferlos bestätigen",
+          "locator": "Produktseite; ergänzende Quellen in Details",
+          "source_id": "reviewed-source:clt-product"
+        }
+      ],
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "range",
+          "min": 60,
+          "max": 300
+        },
+        "width_mm": {
+          "kind": "maximum",
+          "max": 3000
+        },
+        "length_mm": {
+          "kind": "maximum",
+          "max": 13000
+        }
+      },
+      "geometry_status": "Produktfamilie / Optionen; keine bestätigte Einzelvariante",
+      "issues": [
+        "Ausführung, technische Eignung, Lieferbarkeit und Lieferlos separat bestätigen."
+      ],
+      "producer_role": "Marke / Vermarktung durch OLWO und JPF-Ducret; Herstellerstandort je Ausführung prüfen",
+      "media_id": "clt-suisse"
+    },
+    {
+      "id": "reviewed:schilliger-clt",
+      "producer": "Schilliger Holz",
+      "family": "Grossformatplatten CLT",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "clt_bsp"
+      ],
+      "reviewed_kind": "panel",
+      "source_id": "reviewed-source:schilliger-clt",
+      "source_url": "https://www.schilliger.ch/produkte/platten/",
+      "additional_source_ids": [],
+      "source_locator": "Öffentliche Produkt-/Sortimentsseite, geprüft 25.10.2026",
+      "source_row": [],
+      "product_description": "Die Produktlinie wird ausdrücklich als Grossformatplatten CLT aus Schweizer Holz beschrieben.",
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "origin_region": "CH",
+      "origin_status": "Herstellerdeklaration",
+      "origin_context": "Die Produktlinie wird ausdrücklich als Grossformatplatten CLT aus Schweizer Holz beschrieben.",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "evidence": "Die Produktlinie wird ausdrücklich als Grossformatplatten CLT aus Schweizer Holz beschrieben.",
+          "scope": "Genannte Produktfamilie / Eigenproduktion; konkretes Lieferlos bestätigen",
+          "locator": "Produktseite; ergänzende Quellen in Details",
+          "source_id": "reviewed-source:schilliger-clt"
+        }
+      ],
+      "dimension_options": {},
+      "geometry_status": "Produktfamilie / Optionen; keine bestätigte Einzelvariante",
+      "issues": [
+        "Ausführung, technische Eignung, Lieferbarkeit und Lieferlos separat bestätigen."
+      ],
+      "producer_role": "Eigenproduktion laut Produktseite",
+      "media_id": "schilliger-clt"
+    },
+    {
+      "id": "reviewed:strattura",
+      "producer": "STRATTURA / Strüby",
+      "family": "STRATTURA · gedübelter Brettstapel",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "brettstapel_element"
+      ],
+      "reviewed_kind": "panel",
+      "source_id": "reviewed-source:strattura",
+      "source_url": "https://www.strattura.ch/was/geduebelter-brettstapel/",
+      "additional_source_ids": [
+        "reviewed-source:strattura-origin"
+      ],
+      "source_locator": "Öffentliche Produkt-/Sortimentsseite, geprüft 25.10.2026",
+      "source_row": [],
+      "product_description": "STRATTURA beschreibt Schweizer Holz für die Brettstapelelemente. Hartholzdübel verbinden parallele Lamellen; kein CLT.",
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "origin_region": "CH",
+      "origin_status": "Herstellerdeklaration",
+      "origin_context": "STRATTURA beschreibt Schweizer Holz für die Brettstapelelemente. Hartholzdübel verbinden parallele Lamellen; kein CLT.",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "evidence": "STRATTURA beschreibt Schweizer Holz für die Brettstapelelemente. Hartholzdübel verbinden parallele Lamellen; kein CLT.",
+          "scope": "Genannte Produktfamilie / Eigenproduktion; konkretes Lieferlos bestätigen",
+          "locator": "Produktseite; ergänzende Quellen in Details",
+          "source_id": "reviewed-source:strattura"
+        }
+      ],
+      "dimension_options": {
+        "width_mm": {
+          "kind": "maximum",
+          "max": 2300
+        }
+      },
+      "geometry_status": "Produktfamilie / Optionen; keine bestätigte Einzelvariante",
+      "issues": [
+        "Ausführung, technische Eignung, Lieferbarkeit und Lieferlos separat bestätigen."
+      ],
+      "producer_role": "Eigenproduktion laut Produktseite",
+      "media_id": "strattura-dowel"
+    },
+    {
+      "id": "reviewed:isenring-wall",
+      "producer": "Isenring Holzbau",
+      "family": "Gedübelte Vollholz-Wandelemente",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "massivholz_wandelement"
+      ],
+      "reviewed_kind": "panel",
+      "source_id": "reviewed-source:isenring",
+      "source_url": "https://www.isenringholzbau.ch/vollholz",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Öffentliche Produkt-/Sortimentsseite, geprüft 25.10.2026",
+      "source_row": [],
+      "product_description": "Produktseite: einheimische Fichten/Weisstannen für Vollholz. Labelverzeichnis: gesamte Eigenproduktion. Der zusätzlich genannte Unternehmensanteil über 90 % ist kein Nachweis für ein einzelnes Lieferlos.",
+      "species": [
+        "Fichte",
+        "Tanne"
+      ],
+      "grade": null,
+      "surface": null,
+      "origin_region": "CH",
+      "origin_status": "Herstellerdeklaration",
+      "origin_context": "Produktseite: einheimische Fichten/Weisstannen für Vollholz. Labelverzeichnis: gesamte Eigenproduktion. Der zusätzlich genannte Unternehmensanteil über 90 % ist kein Nachweis für ein einzelnes Lieferlos.",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "evidence": "Produktseite: einheimische Fichten/Weisstannen für Vollholz. Labelverzeichnis: gesamte Eigenproduktion. Der zusätzlich genannte Unternehmensanteil über 90 % ist kein Nachweis für ein einzelnes Lieferlos.",
+          "scope": "Genannte Produktfamilie / Eigenproduktion; konkretes Lieferlos bestätigen",
+          "locator": "Produktseite; ergänzende Quellen in Details",
+          "source_id": "reviewed-source:isenring"
+        }
+      ],
+      "dimension_options": {},
+      "geometry_status": "Produktfamilie / Optionen; keine bestätigte Einzelvariante",
+      "issues": [
+        "Ausführung, technische Eignung, Lieferbarkeit und Lieferlos separat bestätigen."
+      ],
+      "producer_role": "Eigenproduktion laut Produktseite",
+      "media_id": "isenring-wall",
+      "visual_profile": "dowel_wall"
+    },
+    {
+      "id": "reviewed:roth-bsh",
+      "producer": "Roth Burgdorf",
+      "family": "Gerades Brettschichtholz",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "bsh"
+      ],
+      "reviewed_kind": "laminated_beam",
+      "source_id": "reviewed-source:roth-bsh",
+      "source_url": "https://rothburgdorf.ch/de/produkte-dienstleistungen/gerades-brettschichtholz",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Öffentliche Produkt-/Sortimentsseite, geprüft 25.10.2026",
+      "source_row": [],
+      "product_description": "Auf der konkreten Produktseite ist Schweizer Holz als Produktnutzen genannt. Labelverzeichnis: Einzelaufträge/Objekte; Lieferlos bestätigen.",
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "origin_region": "CH",
+      "origin_status": "Herstellerdeklaration",
+      "origin_context": "Auf der konkreten Produktseite ist Schweizer Holz als Produktnutzen genannt. Labelverzeichnis: Einzelaufträge/Objekte; Lieferlos bestätigen.",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "evidence": "Auf der konkreten Produktseite ist Schweizer Holz als Produktnutzen genannt. Labelverzeichnis: Einzelaufträge/Objekte; Lieferlos bestätigen.",
+          "scope": "Genannte Produktfamilie / Eigenproduktion; konkretes Lieferlos bestätigen",
+          "locator": "Produktseite; ergänzende Quellen in Details",
+          "source_id": "reviewed-source:roth-bsh"
+        }
+      ],
+      "dimension_options": {},
+      "geometry_status": "Produktfamilie / Optionen; keine bestätigte Einzelvariante",
+      "issues": [
+        "Ausführung, technische Eignung, Lieferbarkeit und Lieferlos separat bestätigen."
+      ],
+      "producer_role": "Eigenproduktion laut Produktseite",
+      "media_id": "roth-bsh"
+    },
+    {
+      "id": "reviewed:roth-duo",
+      "producer": "Roth Burgdorf",
+      "family": "Duo-/Triobalken · Handelsware",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "balkenschichtholz"
+      ],
+      "reviewed_kind": "laminated_beam",
+      "source_id": "reviewed-source:roth-duo",
+      "source_url": "https://rothburgdorf.ch/de/produkte-dienstleistungen/duo-triobalken-kvh-bauholz",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Öffentliche Produkt-/Sortimentsseite, geprüft 25.10.2026",
+      "source_row": [],
+      "product_description": "Die Seite bezeichnet Duo-/Triobalken als Handelsware. Die Firmenzertifizierung für Einzelaufträge belegt hier keine Rohholzherkunft.",
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "origin_region": null,
+      "origin_status": "Nicht angegeben",
+      "origin_context": "Die Seite bezeichnet Duo-/Triobalken als Handelsware. Die Firmenzertifizierung für Einzelaufträge belegt hier keine Rohholzherkunft.",
+      "origin_claims": [],
+      "dimension_options": {},
+      "geometry_status": "Produktfamilie / Optionen; keine bestätigte Einzelvariante",
+      "issues": [
+        "Ausführung, technische Eignung, Lieferbarkeit und Lieferlos separat bestätigen."
+      ],
+      "producer_role": "Handelsware laut Produktseite",
+      "media_id": "roth-duo"
+    },
+    {
+      "id": "reviewed:roth-kvh",
+      "producer": "Roth Burgdorf",
+      "family": "Konstruktionsvollholz · Handelsware",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "kvh"
+      ],
+      "reviewed_kind": "beam",
+      "source_id": "reviewed-source:roth-duo",
+      "source_url": "https://rothburgdorf.ch/de/produkte-dienstleistungen/duo-triobalken-kvh-bauholz",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Öffentliche Produkt-/Sortimentsseite, geprüft 25.10.2026",
+      "source_row": [],
+      "product_description": "KVH wird als Handelsware beschrieben. Rohholzherkunft dieses Sortiments nicht produktbezogen belegt.",
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "origin_region": null,
+      "origin_status": "Nicht angegeben",
+      "origin_context": "KVH wird als Handelsware beschrieben. Rohholzherkunft dieses Sortiments nicht produktbezogen belegt.",
+      "origin_claims": [],
+      "dimension_options": {},
+      "geometry_status": "Produktfamilie / Optionen; keine bestätigte Einzelvariante",
+      "issues": [
+        "Ausführung, technische Eignung, Lieferbarkeit und Lieferlos separat bestätigen."
+      ],
+      "producer_role": "Handelsware laut Produktseite"
+    },
+    {
+      "id": "reviewed:roth-floor",
+      "producer": "Roth Burgdorf",
+      "family": "Bodendielen · verleimtes Deckenelement",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "bsh"
+      ],
+      "reviewed_kind": "laminated_beam",
+      "source_id": "reviewed-source:roth-boden",
+      "source_url": "https://rothburgdorf.ch/de/produkte-dienstleistungen/bodendielen",
+      "additional_source_ids": [],
+      "source_locator": "Öffentliche Produkt-/Sortimentsseite, geprüft 25.10.2026",
+      "source_row": [],
+      "product_description": "Verleimtes Deckenelement, auf Produktseite mit Schweizer Holz ausgewiesen; kein Parkett und kein gedübelter Brettstapel.",
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "origin_region": "CH",
+      "origin_status": "Herstellerdeklaration",
+      "origin_context": "Verleimtes Deckenelement, auf Produktseite mit Schweizer Holz ausgewiesen; kein Parkett und kein gedübelter Brettstapel.",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "evidence": "Verleimtes Deckenelement, auf Produktseite mit Schweizer Holz ausgewiesen; kein Parkett und kein gedübelter Brettstapel.",
+          "scope": "Genannte Produktfamilie / Eigenproduktion; konkretes Lieferlos bestätigen",
+          "locator": "Produktseite; ergänzende Quellen in Details",
+          "source_id": "reviewed-source:roth-boden"
+        }
+      ],
+      "dimension_options": {},
+      "geometry_status": "Produktfamilie / Optionen; keine bestätigte Einzelvariante",
+      "issues": [
+        "Ausführung, technische Eignung, Lieferbarkeit und Lieferlos separat bestätigen."
+      ],
+      "producer_role": "Eigenproduktion laut Produktseite",
+      "media_id": "roth-floor",
+      "reviewed_component_ids": [
+        "geschossdecke"
+      ],
+      "reviewed_layer_ids": [
+        "gd-tragwerk"
+      ],
+      "visual_profile": "glulam_floor"
+    },
+    {
+      "id": "reviewed:huesser-bsh",
+      "producer": "Hüsser Holzleimbau",
+      "family": "Gerades und gebogenes Brettschichtholz",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "bsh"
+      ],
+      "reviewed_kind": "laminated_beam",
+      "source_id": "reviewed-source:huesser",
+      "source_url": "https://www.huesserholzleimbau.com/leistungen",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Öffentliche Produkt-/Sortimentsseite, geprüft 25.10.2026",
+      "source_row": [],
+      "product_description": "Eigenproduktion in Bremgarten und heimische Rohstoffe beschrieben. Labelverzeichnis gilt für einzelne Objekte; CH-Lieferausführung gezielt nachweisen.",
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "origin_region": null,
+      "origin_status": "Nicht angegeben",
+      "origin_context": "Eigenproduktion in Bremgarten und heimische Rohstoffe beschrieben. Labelverzeichnis gilt für einzelne Objekte; CH-Lieferausführung gezielt nachweisen.",
+      "origin_claims": [],
+      "dimension_options": {},
+      "geometry_status": "Produktfamilie / Optionen; keine bestätigte Einzelvariante",
+      "issues": [
+        "Ausführung, technische Eignung, Lieferbarkeit und Lieferlos separat bestätigen."
+      ],
+      "producer_role": "Eigenproduktion laut Produktseite",
+      "media_id": "huesser-bsh"
+    },
+    {
+      "id": "reviewed:lignatherm-110",
+      "producer": "Lignatherm",
+      "family": "LIGNATHERM 110 · Holzfaserdämmplatte",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "holzfaserdammplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "source_id": "reviewed-source:lignatherm-110",
+      "source_url": "https://www.lignatherm.ch/produkt/lignatherm-110/",
+      "additional_source_ids": [
+        "reviewed-source:lignatherm"
+      ],
+      "source_locator": "Öffentliche Produkt-/Sortimentsseite, geprüft 25.10.2026",
+      "source_row": [],
+      "product_description": "LIGNATHERM-Holzfaserdämmplatten werden ausdrücklich mit Nadelrestholz aus Schweizer Wäldern und Label Schweizer Holz beschrieben. Die Zahl im Namen ist keine Plattendicke. Rohdichte laut technischem Datenblatt: 110 kg/m³. 40–120 mm stumpf; 140–240 mm mit Stufenfalz.",
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "origin_region": "CH",
+      "origin_status": "Herstellerdeklaration",
+      "origin_context": "LIGNATHERM-Holzfaserdämmplatten werden ausdrücklich mit Nadelrestholz aus Schweizer Wäldern und Label Schweizer Holz beschrieben. Die Zahl im Namen ist keine Plattendicke.",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "evidence": "LIGNATHERM-Holzfaserdämmplatten werden ausdrücklich mit Nadelrestholz aus Schweizer Wäldern und Label Schweizer Holz beschrieben. Die Zahl im Namen ist keine Plattendicke.",
+          "scope": "Genannte Produktfamilie / Eigenproduktion; konkretes Lieferlos bestätigen",
+          "locator": "Produktseite; ergänzende Quellen in Details",
+          "source_id": "reviewed-source:lignatherm"
+        }
+      ],
+      "dimension_options": {},
+      "geometry_status": "Produktfamilie / Optionen; keine bestätigte Einzelvariante",
+      "issues": [
+        "Ausführung, technische Eignung, Lieferbarkeit und Lieferlos separat bestätigen."
+      ],
+      "producer_role": "Eigenproduktion laut Produktseite",
+      "media_id": "lignatherm-110-square",
+      "density_kg_m3": 110,
+      "media_alternatives": [
+        "lignatherm-110-rebate"
+      ],
+      "edge_profiles": [
+        "stumpf",
+        "Stufenfalz"
+      ]
+    },
+    {
+      "id": "reviewed:lignatherm-140",
+      "producer": "Lignatherm",
+      "family": "LIGNATHERM 140 · Holzfaserdämmplatte",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "holzfaserdammplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "source_id": "reviewed-source:lignatherm-140",
+      "source_url": "https://www.lignatherm.ch/produkt/lignatherm-140/",
+      "additional_source_ids": [
+        "reviewed-source:lignatherm"
+      ],
+      "source_locator": "Öffentliche Produkt-/Sortimentsseite, geprüft 25.10.2026",
+      "source_row": [],
+      "product_description": "LIGNATHERM-Holzfaserdämmplatten werden ausdrücklich mit Nadelrestholz aus Schweizer Wäldern und Label Schweizer Holz beschrieben. Die Zahl im Namen ist keine Plattendicke. Rohdichte laut technischem Datenblatt: 140 kg/m³. Kantenausführung: Nut und Kamm. Die Herstellerzeichnung ist kein Vergleichsmassstab für Plattenformate.",
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "origin_region": "CH",
+      "origin_status": "Herstellerdeklaration",
+      "origin_context": "LIGNATHERM-Holzfaserdämmplatten werden ausdrücklich mit Nadelrestholz aus Schweizer Wäldern und Label Schweizer Holz beschrieben. Die Zahl im Namen ist keine Plattendicke.",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "evidence": "LIGNATHERM-Holzfaserdämmplatten werden ausdrücklich mit Nadelrestholz aus Schweizer Wäldern und Label Schweizer Holz beschrieben. Die Zahl im Namen ist keine Plattendicke.",
+          "scope": "Genannte Produktfamilie / Eigenproduktion; konkretes Lieferlos bestätigen",
+          "locator": "Produktseite; ergänzende Quellen in Details",
+          "source_id": "reviewed-source:lignatherm"
+        }
+      ],
+      "dimension_options": {},
+      "geometry_status": "Produktfamilie / Optionen; keine bestätigte Einzelvariante",
+      "issues": [
+        "Ausführung, technische Eignung, Lieferbarkeit und Lieferlos separat bestätigen."
+      ],
+      "producer_role": "Eigenproduktion laut Produktseite",
+      "media_id": "lignatherm-140-edge",
+      "density_kg_m3": 140,
+      "media_alternatives": [],
+      "edge_profiles": [
+        "Nut und Kamm"
+      ]
+    },
+    {
+      "id": "reviewed:lignatherm-180",
+      "producer": "Lignatherm",
+      "family": "LIGNATHERM 180 · Holzfaserdämmplatte",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "holzfaserdammplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "source_id": "reviewed-source:lignatherm-180",
+      "source_url": "https://www.lignatherm.ch/produkt/lignatherm-180/",
+      "additional_source_ids": [
+        "reviewed-source:lignatherm"
+      ],
+      "source_locator": "Öffentliche Produkt-/Sortimentsseite, geprüft 25.10.2026",
+      "source_row": [],
+      "product_description": "LIGNATHERM-Holzfaserdämmplatten werden ausdrücklich mit Nadelrestholz aus Schweizer Wäldern und Label Schweizer Holz beschrieben. Die Zahl im Namen ist keine Plattendicke. Rohdichte laut technischem Datenblatt: 180 kg/m³. Kantenausführung: Nut und Kamm. Die Herstellerzeichnung ist kein Vergleichsmassstab für Plattenformate.",
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "origin_region": "CH",
+      "origin_status": "Herstellerdeklaration",
+      "origin_context": "LIGNATHERM-Holzfaserdämmplatten werden ausdrücklich mit Nadelrestholz aus Schweizer Wäldern und Label Schweizer Holz beschrieben. Die Zahl im Namen ist keine Plattendicke.",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "evidence": "LIGNATHERM-Holzfaserdämmplatten werden ausdrücklich mit Nadelrestholz aus Schweizer Wäldern und Label Schweizer Holz beschrieben. Die Zahl im Namen ist keine Plattendicke.",
+          "scope": "Genannte Produktfamilie / Eigenproduktion; konkretes Lieferlos bestätigen",
+          "locator": "Produktseite; ergänzende Quellen in Details",
+          "source_id": "reviewed-source:lignatherm"
+        }
+      ],
+      "dimension_options": {},
+      "geometry_status": "Produktfamilie / Optionen; keine bestätigte Einzelvariante",
+      "issues": [
+        "Ausführung, technische Eignung, Lieferbarkeit und Lieferlos separat bestätigen."
+      ],
+      "producer_role": "Eigenproduktion laut Produktseite",
+      "media_id": "lignatherm-180-edge",
+      "density_kg_m3": 180,
+      "media_alternatives": [],
+      "edge_profiles": [
+        "Nut und Kamm"
+      ]
+    },
+    {
+      "id": "reviewed:swisskrono-osb",
+      "producer": "SWISS KRONO",
+      "family": "MAGNUMBOARD OSB · Bausystem",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "osb"
+      ],
+      "reviewed_kind": "wood_panel",
+      "source_id": "reviewed-source:swisskrono",
+      "source_url": "https://www.swisskrono.com/de-de/produkte/holzwerkstoffe/swiss-krono-magnumboardr-osb-bausysteme/",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Öffentliche Produkt-/Sortimentsseite, geprüft 25.10.2026",
+      "source_row": [],
+      "product_description": "OSB-System auf der angegebenen Produktseite. Das Schweizer Firmenlabel gilt laut Verzeichnis für den Standort Schweiz; daraus wird hier keine CH-Herkunft dieses OSB-Produkts abgeleitet.",
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "origin_region": null,
+      "origin_status": "Nicht angegeben",
+      "origin_context": "OSB-System auf der angegebenen Produktseite. Das Schweizer Firmenlabel gilt laut Verzeichnis für den Standort Schweiz; daraus wird hier keine CH-Herkunft dieses OSB-Produkts abgeleitet.",
+      "origin_claims": [],
+      "dimension_options": {},
+      "geometry_status": "Produktfamilie / Optionen; keine bestätigte Einzelvariante",
+      "issues": [
+        "Ausführung, technische Eignung, Lieferbarkeit und Lieferlos separat bestätigen."
+      ],
+      "producer_role": "Produkt-/Systemanbieter; Produktionsstandort dieser Ausführung nicht zugeordnet"
+    },
+    {
+      "id": "reviewed:schmidiger-bauholz",
+      "producer": "Sägerei Schmidiger",
+      "family": "Bauholz / Kantholz",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "vollholz_konstruktionsholz"
+      ],
+      "reviewed_kind": "beam",
+      "source_id": "reviewed-source:schmidiger",
+      "source_url": "https://www.schmidigerholz.ch/saegewerk/",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Öffentliche Produkt-/Sortimentsseite, geprüft 25.10.2026",
+      "source_row": [],
+      "product_description": "Sortimentsseite nennt Fichte/Tanne. Labelverzeichnis führt die Gesamtproduktion der Sägerei Schmidiger; Ausführung und Lieferlos bestätigen.",
+      "species": [
+        "Fichte",
+        "Tanne"
+      ],
+      "grade": null,
+      "surface": null,
+      "origin_region": "CH",
+      "origin_status": "Herstellerdeklaration",
+      "origin_context": "Sortimentsseite nennt Fichte/Tanne. Labelverzeichnis führt die Gesamtproduktion der Sägerei Schmidiger; Ausführung und Lieferlos bestätigen.",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "evidence": "Sortimentsseite nennt Fichte/Tanne. Labelverzeichnis führt die Gesamtproduktion der Sägerei Schmidiger; Ausführung und Lieferlos bestätigen.",
+          "scope": "Genannte Produktfamilie / Eigenproduktion; konkretes Lieferlos bestätigen",
+          "locator": "Produktseite; ergänzende Quellen in Details",
+          "source_id": "reviewed-source:schmidiger"
+        }
+      ],
+      "dimension_options": {},
+      "geometry_status": "Produktfamilie / Optionen; keine bestätigte Einzelvariante",
+      "issues": [
+        "Ausführung, technische Eignung, Lieferbarkeit und Lieferlos separat bestätigen."
+      ],
+      "producer_role": "Eigenproduktion laut Produktseite"
+    },
+    {
+      "id": "reviewed:schmidiger-latten",
+      "producer": "Sägerei Schmidiger",
+      "family": "Latten / Unterkonstruktionsholz",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "konterlatte"
+      ],
+      "reviewed_kind": "batten",
+      "source_id": "reviewed-source:schmidiger",
+      "source_url": "https://www.schmidigerholz.ch/saegewerk/",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Öffentliche Produkt-/Sortimentsseite, geprüft 25.10.2026",
+      "source_row": [],
+      "product_description": "Sortimentsseite nennt Fichte/Tanne. Labelverzeichnis führt die Gesamtproduktion der Sägerei Schmidiger; Ausführung und Lieferlos bestätigen.",
+      "species": [
+        "Fichte",
+        "Tanne"
+      ],
+      "grade": null,
+      "surface": null,
+      "origin_region": "CH",
+      "origin_status": "Herstellerdeklaration",
+      "origin_context": "Sortimentsseite nennt Fichte/Tanne. Labelverzeichnis führt die Gesamtproduktion der Sägerei Schmidiger; Ausführung und Lieferlos bestätigen.",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "evidence": "Sortimentsseite nennt Fichte/Tanne. Labelverzeichnis führt die Gesamtproduktion der Sägerei Schmidiger; Ausführung und Lieferlos bestätigen.",
+          "scope": "Genannte Produktfamilie / Eigenproduktion; konkretes Lieferlos bestätigen",
+          "locator": "Produktseite; ergänzende Quellen in Details",
+          "source_id": "reviewed-source:schmidiger"
+        }
+      ],
+      "dimension_options": {},
+      "geometry_status": "Produktfamilie / Optionen; keine bestätigte Einzelvariante",
+      "issues": [
+        "Ausführung, technische Eignung, Lieferbarkeit und Lieferlos separat bestätigen."
+      ],
+      "producer_role": "Eigenproduktion laut Produktseite"
+    },
+    {
+      "id": "reviewed:schmidiger-bretter",
+      "producer": "Sägerei Schmidiger",
+      "family": "Rohbretter / Fixbreiten",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "schalungsbrett"
+      ],
+      "reviewed_kind": "board",
+      "source_id": "reviewed-source:schmidiger",
+      "source_url": "https://www.schmidigerholz.ch/saegewerk/",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Öffentliche Produkt-/Sortimentsseite, geprüft 25.10.2026",
+      "source_row": [],
+      "product_description": "Sortimentsseite nennt Fichte/Tanne. Labelverzeichnis führt die Gesamtproduktion der Sägerei Schmidiger; Ausführung und Lieferlos bestätigen.",
+      "species": [
+        "Fichte",
+        "Tanne"
+      ],
+      "grade": null,
+      "surface": null,
+      "origin_region": "CH",
+      "origin_status": "Herstellerdeklaration",
+      "origin_context": "Sortimentsseite nennt Fichte/Tanne. Labelverzeichnis führt die Gesamtproduktion der Sägerei Schmidiger; Ausführung und Lieferlos bestätigen.",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "evidence": "Sortimentsseite nennt Fichte/Tanne. Labelverzeichnis führt die Gesamtproduktion der Sägerei Schmidiger; Ausführung und Lieferlos bestätigen.",
+          "scope": "Genannte Produktfamilie / Eigenproduktion; konkretes Lieferlos bestätigen",
+          "locator": "Produktseite; ergänzende Quellen in Details",
+          "source_id": "reviewed-source:schmidiger"
+        }
+      ],
+      "dimension_options": {},
+      "geometry_status": "Produktfamilie / Optionen; keine bestätigte Einzelvariante",
+      "issues": [
+        "Ausführung, technische Eignung, Lieferbarkeit und Lieferlos separat bestätigen."
+      ],
+      "producer_role": "Eigenproduktion laut Produktseite"
+    }
+  ],
+  "sources": [
+    {
+      "id": "reviewed-source:blumer-clt",
+      "url": "https://www.blumer-lehmann.com/produkte-kaufen/leimholzprodukte/clt-solid.html",
+      "producer": "Blumer Lehmann",
+      "retrieved_at": "2026-10-25",
+      "sha256": "",
+      "is_pdf": false
+    },
+    {
+      "id": "reviewed-source:https://www.blumer-lehmann.com/produkte-kaufen/leimholzprodukte/brettschichtholz.html",
+      "url": "https://www.blumer-lehmann.com/produkte-kaufen/leimholzprodukte/brettschichtholz.html",
+      "producer": "Blumer Lehmann",
+      "retrieved_at": "2026-10-25",
+      "sha256": "",
+      "is_pdf": false
+    },
+    {
+      "id": "reviewed-source:https://www.blumer-lehmann.com/dam/Holzindustrie/Dokumente/Produktekatalog/brettschichtholz-katalog-blumer-lehmann.pdf",
+      "url": "https://www.blumer-lehmann.com/dam/Holzindustrie/Dokumente/Produktekatalog/brettschichtholz-katalog-blumer-lehmann.pdf",
+      "producer": "Blumer Lehmann",
+      "retrieved_at": "2026-10-25",
+      "sha256": "",
+      "is_pdf": true
+    },
+    {
+      "id": "reviewed-source:blumer-leimholz",
+      "url": "https://www.blumer-lehmann.com/produkte-kaufen/leimholzprodukte.html",
+      "producer": "Blumer Lehmann",
+      "retrieved_at": "2026-10-25",
+      "sha256": "",
+      "is_pdf": false
+    },
+    {
+      "id": "reviewed-source:clt-product",
+      "url": "https://www.clt-suisse.ch/de/Produkt",
+      "producer": "CLT Suisse",
+      "retrieved_at": "2026-10-25",
+      "sha256": "",
+      "is_pdf": false
+    },
+    {
+      "id": "reviewed-source:clt-suisse",
+      "url": "https://www.clt-suisse.ch/de/Home",
+      "producer": "CLT Suisse",
+      "retrieved_at": "2026-10-25",
+      "sha256": "",
+      "is_pdf": false
+    },
+    {
+      "id": "reviewed-source:schilliger-clt",
+      "url": "https://www.schilliger.ch/produkte/platten/",
+      "producer": "Schilliger Holz",
+      "retrieved_at": "2026-10-25",
+      "sha256": "",
+      "is_pdf": false
+    },
+    {
+      "id": "reviewed-source:strattura",
+      "url": "https://www.strattura.ch/was/geduebelter-brettstapel/",
+      "producer": "STRATTURA / Strüby",
+      "retrieved_at": "2026-10-25",
+      "sha256": "",
+      "is_pdf": false
+    },
+    {
+      "id": "reviewed-source:strattura-origin",
+      "url": "https://www.strattura.ch/warum/umweltschutz-und-nachhaltigkeit/",
+      "producer": "STRATTURA / Strüby",
+      "retrieved_at": "2026-10-25",
+      "sha256": "",
+      "is_pdf": false
+    },
+    {
+      "id": "reviewed-source:isenring",
+      "url": "https://www.isenringholzbau.ch/vollholz",
+      "producer": "Isenring Holzbau",
+      "retrieved_at": "2026-10-25",
+      "sha256": "",
+      "is_pdf": false
+    },
+    {
+      "id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+      "url": "https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+      "producer": "Label Schweizer Holz / Lignum",
+      "retrieved_at": "2026-10-25",
+      "sha256": "",
+      "is_pdf": true,
+      "document_version": "Anbieterliste v2026-09; Geltungsbereiche je Unternehmen"
+    },
+    {
+      "id": "reviewed-source:roth-bsh",
+      "url": "https://rothburgdorf.ch/de/produkte-dienstleistungen/gerades-brettschichtholz",
+      "producer": "Roth Burgdorf",
+      "retrieved_at": "2026-10-25",
+      "sha256": "",
+      "is_pdf": false
+    },
+    {
+      "id": "reviewed-source:roth-duo",
+      "url": "https://rothburgdorf.ch/de/produkte-dienstleistungen/duo-triobalken-kvh-bauholz",
+      "producer": "Roth Burgdorf",
+      "retrieved_at": "2026-10-25",
+      "sha256": "",
+      "is_pdf": false
+    },
+    {
+      "id": "reviewed-source:roth-boden",
+      "url": "https://rothburgdorf.ch/de/produkte-dienstleistungen/bodendielen",
+      "producer": "Roth Burgdorf",
+      "retrieved_at": "2026-10-25",
+      "sha256": "",
+      "is_pdf": false
+    },
+    {
+      "id": "reviewed-source:huesser",
+      "url": "https://www.huesserholzleimbau.com/leistungen",
+      "producer": "Hüsser Holzleimbau",
+      "retrieved_at": "2026-10-25",
+      "sha256": "",
+      "is_pdf": false
+    },
+    {
+      "id": "reviewed-source:lignatherm",
+      "url": "https://www.lignatherm.ch/",
+      "producer": "Lignatherm",
+      "retrieved_at": "2026-10-25",
+      "sha256": "",
+      "is_pdf": false
+    },
+    {
+      "id": "reviewed-source:swisskrono",
+      "url": "https://www.swisskrono.com/de-de/produkte/holzwerkstoffe/swiss-krono-magnumboardr-osb-bausysteme/",
+      "producer": "SWISS KRONO",
+      "retrieved_at": "2026-10-25",
+      "sha256": "",
+      "is_pdf": false
+    },
+    {
+      "id": "reviewed-source:schmidiger",
+      "url": "https://www.schmidigerholz.ch/saegewerk/",
+      "producer": "Sägerei Schmidiger",
+      "retrieved_at": "2026-10-25",
+      "sha256": "",
+      "is_pdf": false
+    },
+    {
+      "id": "reviewed-source:lignatherm-110",
+      "url": "https://www.lignatherm.ch/produkt/lignatherm-110/",
+      "producer": "Lignatherm",
+      "retrieved_at": "2026-10-25",
+      "sha256": "",
+      "is_pdf": false
+    },
+    {
+      "id": "reviewed-source:lignatherm-140",
+      "url": "https://www.lignatherm.ch/produkt/lignatherm-140/",
+      "producer": "Lignatherm",
+      "retrieved_at": "2026-10-25",
+      "sha256": "",
+      "is_pdf": false
+    },
+    {
+      "id": "reviewed-source:lignatherm-180",
+      "url": "https://www.lignatherm.ch/produkt/lignatherm-180/",
+      "producer": "Lignatherm",
+      "retrieved_at": "2026-10-25",
+      "sha256": "",
+      "is_pdf": false
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "method": "KBOB/ecobau-Ökobilanzdaten im Baubereich",
+  "version": "KBOB/ecobau-Liste 2022, Version 9.0 (Download 14.07.2026)",
+  "boundary": "Treibhausgasemissionen, Total: Herstellung + Entsorgung",
+  "source_url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+  "records": [
+    {
+      "id": "kbob-v9-07.001",
+      "label": "3- und 5-Schicht Massivholzplatte",
+      "value": 0.469,
+      "unit": "kg",
+      "indicator": "kg CO2-eq",
+      "boundary": "Treibhausgasemissionen, Total: Herstellung + Entsorgung",
+      "source_url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+      "source_cell": "Baumaterialien Matériaux!Z200",
+      "source_version": "KBOB/ecobau-Liste 2022, Version 9.0",
+      "allowed_type_ids": [
+        "dreischichtplatte",
+        "massivholzplatte_mehrschicht"
+      ],
+      "assignment_scope": "Generischer Materialkontext; Holzart, Trocknung, Bindemittel, Feuchtbereich und technische Leistung müssen zur Position passen. Keine Artikeldatenverknüpfung."
+    },
+    {
+      "id": "kbob-v9-07.021",
+      "label": "Balkenschichtholz",
+      "value": 0.342,
+      "unit": "kg",
+      "indicator": "kg CO2-eq",
+      "boundary": "Treibhausgasemissionen, Total: Herstellung + Entsorgung",
+      "source_url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+      "source_cell": "Baumaterialien Matériaux!Z201",
+      "source_version": "KBOB/ecobau-Liste 2022, Version 9.0",
+      "allowed_type_ids": [],
+      "assignment_scope": "Generischer Materialkontext; Holzart, Trocknung, Bindemittel, Feuchtbereich und technische Leistung müssen zur Position passen. Keine Artikeldatenverknüpfung."
+    },
+    {
+      "id": "kbob-v9-07.003",
+      "label": "Brettschichtholz",
+      "value": 0.335,
+      "unit": "kg",
+      "indicator": "kg CO2-eq",
+      "boundary": "Treibhausgasemissionen, Total: Herstellung + Entsorgung",
+      "source_url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+      "source_cell": "Baumaterialien Matériaux!Z202",
+      "source_version": "KBOB/ecobau-Liste 2022, Version 9.0",
+      "allowed_type_ids": [
+        "bsh"
+      ],
+      "assignment_scope": "Generischer Materialkontext; Holzart, Trocknung, Bindemittel, Feuchtbereich und technische Leistung müssen zur Position passen. Keine Artikeldatenverknüpfung."
+    },
+    {
+      "id": "kbob-v9-07.020",
+      "label": "Brettsperrholz",
+      "value": 0.365,
+      "unit": "kg",
+      "indicator": "kg CO2-eq",
+      "boundary": "Treibhausgasemissionen, Total: Herstellung + Entsorgung",
+      "source_url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+      "source_cell": "Baumaterialien Matériaux!Z207",
+      "source_version": "KBOB/ecobau-Liste 2022, Version 9.0",
+      "allowed_type_ids": [
+        "clt_bsp"
+      ],
+      "assignment_scope": "Generischer Materialkontext; Holzart, Trocknung, Bindemittel, Feuchtbereich und technische Leistung müssen zur Position passen. Keine Artikeldatenverknüpfung."
+    },
+    {
+      "id": "kbob-v9-07.022",
+      "label": "Furniersperrholz",
+      "value": 1.02,
+      "unit": "kg",
+      "indicator": "kg CO2-eq",
+      "boundary": "Treibhausgasemissionen, Total: Herstellung + Entsorgung",
+      "source_url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+      "source_cell": "Baumaterialien Matériaux!Z209",
+      "source_version": "KBOB/ecobau-Liste 2022, Version 9.0",
+      "allowed_type_ids": [
+        "sperrholz"
+      ],
+      "assignment_scope": "Generischer Materialkontext; Holzart, Trocknung, Bindemittel, Feuchtbereich und technische Leistung müssen zur Position passen. Keine Artikeldatenverknüpfung."
+    },
+    {
+      "id": "kbob-v9-07.023",
+      "label": "Konstruktionsvollholz",
+      "value": 0.283,
+      "unit": "kg",
+      "indicator": "kg CO2-eq",
+      "boundary": "Treibhausgasemissionen, Total: Herstellung + Entsorgung",
+      "source_url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+      "source_cell": "Baumaterialien Matériaux!Z214",
+      "source_version": "KBOB/ecobau-Liste 2022, Version 9.0",
+      "allowed_type_ids": [
+        "kvh"
+      ],
+      "assignment_scope": "Generischer Materialkontext; Holzart, Trocknung, Bindemittel, Feuchtbereich und technische Leistung müssen zur Position passen. Keine Artikeldatenverknüpfung."
+    },
+    {
+      "id": "kbob-v9-07.011",
+      "label": "Massivholz Fichte / Tanne / Lärche, kammergetrocknet, gehobelt",
+      "value": 0.173,
+      "unit": "kg",
+      "indicator": "kg CO2-eq",
+      "boundary": "Treibhausgasemissionen, Total: Herstellung + Entsorgung",
+      "source_url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+      "source_cell": "Baumaterialien Matériaux!Z221",
+      "source_version": "KBOB/ecobau-Liste 2022, Version 9.0",
+      "allowed_type_ids": [
+        "vollholz_konstruktionsholz",
+        "dachlatte",
+        "konterlatte",
+        "schalungsbrett"
+      ],
+      "assignment_scope": "Generischer Materialkontext; Holzart, Trocknung, Bindemittel, Feuchtbereich und technische Leistung müssen zur Position passen. Keine Artikeldatenverknüpfung."
+    },
+    {
+      "id": "kbob-v9-07.010",
+      "label": "Massivholz Fichte / Tanne / Lärche, luftgetrocknet, gehobelt",
+      "value": 0.156,
+      "unit": "kg",
+      "indicator": "kg CO2-eq",
+      "boundary": "Treibhausgasemissionen, Total: Herstellung + Entsorgung",
+      "source_url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+      "source_cell": "Baumaterialien Matériaux!Z224",
+      "source_version": "KBOB/ecobau-Liste 2022, Version 9.0",
+      "allowed_type_ids": [
+        "vollholz_konstruktionsholz",
+        "dachlatte",
+        "konterlatte",
+        "schalungsbrett"
+      ],
+      "assignment_scope": "Generischer Materialkontext; Holzart, Trocknung, Bindemittel, Feuchtbereich und technische Leistung müssen zur Position passen. Keine Artikeldatenverknüpfung."
+    },
+    {
+      "id": "kbob-v9-07.009",
+      "label": "Massivholz Fichte / Tanne / Lärche, luftgetrocknet, rau",
+      "value": 0.129,
+      "unit": "kg",
+      "indicator": "kg CO2-eq",
+      "boundary": "Treibhausgasemissionen, Total: Herstellung + Entsorgung",
+      "source_url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+      "source_cell": "Baumaterialien Matériaux!Z226",
+      "source_version": "KBOB/ecobau-Liste 2022, Version 9.0",
+      "allowed_type_ids": [
+        "vollholz_konstruktionsholz",
+        "dachlatte",
+        "konterlatte",
+        "schalungsbrett"
+      ],
+      "assignment_scope": "Generischer Materialkontext; Holzart, Trocknung, Bindemittel, Feuchtbereich und technische Leistung müssen zur Position passen. Keine Artikeldatenverknüpfung."
+    },
+    {
+      "id": "kbob-v9-07.013",
+      "label": "OSB Platte, PF-gebunden, Feuchtbereich",
+      "value": 0.563,
+      "unit": "kg",
+      "indicator": "kg CO2-eq",
+      "boundary": "Treibhausgasemissionen, Total: Herstellung + Entsorgung",
+      "source_url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+      "source_cell": "Baumaterialien Matériaux!Z229",
+      "source_version": "KBOB/ecobau-Liste 2022, Version 9.0",
+      "allowed_type_ids": [
+        "osb"
+      ],
+      "assignment_scope": "Generischer Materialkontext; Holzart, Trocknung, Bindemittel, Feuchtbereich und technische Leistung müssen zur Position passen. Keine Artikeldatenverknüpfung."
+    },
+    {
+      "id": "kbob-v9-07.018",
+      "label": "Sperrholz/Multiplex, PF-gebunden, Feuchtbereich",
+      "value": 1.43,
+      "unit": "kg",
+      "indicator": "kg CO2-eq",
+      "boundary": "Treibhausgasemissionen, Total: Herstellung + Entsorgung",
+      "source_url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+      "source_cell": "Baumaterialien Matériaux!Z234",
+      "source_version": "KBOB/ecobau-Liste 2022, Version 9.0",
+      "allowed_type_ids": [
+        "sperrholz"
+      ],
+      "assignment_scope": "Generischer Materialkontext; Holzart, Trocknung, Bindemittel, Feuchtbereich und technische Leistung müssen zur Position passen. Keine Artikeldatenverknüpfung."
+    },
+    {
+      "id": "kbob-v9-07.017",
+      "label": "Sperrholz/Multiplex, UF-gebunden, Trockenbereich",
+      "value": 0.948,
+      "unit": "kg",
+      "indicator": "kg CO2-eq",
+      "boundary": "Treibhausgasemissionen, Total: Herstellung + Entsorgung",
+      "source_url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+      "source_cell": "Baumaterialien Matériaux!Z235",
+      "source_version": "KBOB/ecobau-Liste 2022, Version 9.0",
+      "allowed_type_ids": [
+        "sperrholz"
+      ],
+      "assignment_scope": "Generischer Materialkontext; Holzart, Trocknung, Bindemittel, Feuchtbereich und technische Leistung müssen zur Position passen. Keine Artikeldatenverknüpfung."
+    },
+    {
+      "id": "kbob-v9-10.009",
+      "label": "Weichfaserplatte",
+      "value": 0.725,
+      "unit": "kg",
+      "indicator": "kg CO2-eq",
+      "boundary": "Treibhausgasemissionen, Total: Herstellung + Entsorgung",
+      "source_url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+      "source_cell": "Baumaterialien Matériaux!Z305",
+      "source_version": "KBOB/ecobau-Liste 2022, Version 9.0",
+      "allowed_type_ids": [],
+      "assignment_scope": "Generischer Materialkontext; Holzart, Trocknung, Bindemittel, Feuchtbereich und technische Leistung müssen zur Position passen. Keine Artikeldatenverknüpfung."
+    }
+  ],
+  "assignment_rule": "Fachliche Referenzbereiche zur benannten Produktart. Zuordnung ist kein Nachweis technischer Gleichwertigkeit. Bei Latten nur Massivholz-Materialkontext; keine geprüfte Dachlattenkonstruktion. Nicht zuordenbare Balkenschichtholz- und Weichfaserwerte bleiben ohne Typverbindung."
+}

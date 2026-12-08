@@ -1,0 +1,51 @@
+{
+  "checked_on": "2026-09-16",
+  "sources": [
+    {
+      "id": "wsl_lfi5_2315011",
+      "publisher": "WSL / Schweizerisches Landesforstinventar",
+      "title": "LFI5 Vorrat (Schaftholz) nach Hauptbaumart und Kanton, Ergebnistabelle 2315011",
+      "page_url": "https://www.lfi.ch/de/ergebnisabfrage/tabellen?prodNr=95&prodItNr=2315011",
+      "download_url": "https://www.lfi.ch/api/result/downloads/95/2315011/jsonstat?modified=1",
+      "citation_doi": "https://doi.org/10.21258/1947240",
+      "source_as_of": "2024-09-02",
+      "reference_period": "LFI5 2018/26; verwendete Unternetze 1–5, Feldjahre 2018–2022",
+      "unit": "1000 m3",
+      "uncertainty": "Relativer Standardfehler in Prozent; bei Nullwert ohne Messung nicht berechenbar",
+      "scope": "Zugänglicher Wald ohne Gebüschwald; Schaftholz in Rinde lebender Bäume und Sträucher, stehende und liegende, ab 12 cm BHD",
+      "coverage": "24 Kantone einzeln, BL/BS gemeinsam, Schweiz; 12 Baumarten/-gruppen und Total",
+      "use_note": "LFI-Rechtliches untersagt anderweitige Veröffentlichung der Website-Daten ohne Einwilligung. Dieser Stand bleibt lokal; vor öffentlicher Übernahme Zustimmung klären. Kein Herkunftsnachweis für Produkte.",
+      "terms_url": "https://www.lfi.ch/de/rechtliches",
+      "raw_sha256": "6e9d1c49f7cf3611337ee799ac41ff8595dc84f64f0c51e67d396ffa17982bef"
+    },
+    {
+      "id": "bfs_fs_0703010000_102",
+      "publisher": "BFS / Schweizerische Forststatistik",
+      "title": "Holzernte der Schweiz nach Jahr, Kanton und Holzartengruppe",
+      "page_url": "https://www.pxweb.bfs.admin.ch/pxweb/de/px-x-0703010000_102/px-x-0703010000_102/px-x-0703010000_102.px",
+      "download_url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-0703010000_102/px-x-0703010000_102.px",
+      "source_as_of": "2026-07-22",
+      "reference_period": "Kalenderjahr 2025",
+      "unit": "m3",
+      "uncertainty": "Keine Stichprobenunsicherheit ausgewiesen; Vollerhebung mit teilweisen Schätzungen für Kleinprivatwald",
+      "coverage": "Alle 26 Kantone und Schweiz; Total, Nadelholz, Laubholz",
+      "use_note": "BFS STAT-TAB: freie Nutzung mit Quellenangabe. Ernte ist weder stehender Vorrat noch Holzabgabe und belegt keine Produktherkunft.",
+      "raw_sha256": "8ab321fc5a3047040b5937eb75217dfaf953fff1ccaaae423d67c2ba4d36601d"
+    },
+    {
+      "id": "bl_holzabgabe_7_2_2",
+      "publisher": "Statistisches Amt Basel-Landschaft / Amt für Wald und Wild beider Basel",
+      "title": "Holzabgabe nach Sortiment in m3",
+      "page_url": "https://statistik.bl.ch/web_portal/7_2_2",
+      "download_url": "https://statistik.bl.ch/web_portal/export/19303",
+      "source_as_of": "2026-07-15",
+      "reference_period": "Waldwirtschaftsjahre 2020/21–2024/25, je 1. Oktober bis 30. September",
+      "unit": "m3",
+      "uncertainty": "Kein Stichprobenfehler ausgewiesen",
+      "coverage": "Kanton Basel-Landschaft; Total, Stammholz, Industrieholz, Brennholz",
+      "use_note": "Andere Periode und Kennzahl als BFS-Holzernte; nur als separater Kontext darstellen.",
+      "raw_sha256": "0fc2d3a017704892905f051115d5d451360e0f42b856932ae943cbcc7b707b74"
+    }
+  ],
+  "interpretation": "Waldvorrat, Holzernte und Holzabgabe sind verschiedene Messgrössen. Keine Quelle weist die Rohholzherkunft eines konkreten Produkts nach."
+}

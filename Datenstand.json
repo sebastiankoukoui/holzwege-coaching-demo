@@ -1,0 +1,10 @@
+{
+  "stand": "2026-12-08",
+  "quellenpruefung": "2026-10-28",
+  "grundbestand_zeilen": 3543,
+  "erganzte_angebotsfamilien": 19,
+  "sqlite_sha256": "c6daea5c7e4382296bcf290bd912739a5f8096f3f7fd0c6856badebf01cda17c",
+  "basis": "Lokaler Produzentenbestand im Projekt, ergänzt um belegte Angebote und Ausführungen.",
+  "mitgeliefert": "Suchdaten, stabile IDs, Originalverweise, Korrekturen, Geodaten und eigene Produktschemata.",
+  "separate_quellen": "Originale beim Anbieter. ecobau-Lokalbestand und Lignumdata-API sind nicht im Anhang enthalten."
+}

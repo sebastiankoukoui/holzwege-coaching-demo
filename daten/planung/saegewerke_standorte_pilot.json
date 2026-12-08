@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-09-17",
+  "purpose": "Quellenbelegte Werkstandorte als mögliche Knoten einer später zu belegenden Transportkette",
+  "selection": "Kuratiertes Pilot-Sample mit Schwerpunkt auf öffentlich dokumentierten Werken und Holzbauprodukten; keine Rangliste der grössten Schweizer Sägewerke",
+  "limitations": [
+    "Ein Werkstandort belegt weder die Herkunft eines konkreten Rundholzloses noch den Produktionsort eines konkreten Artikels.",
+    "Beschaffungsradien sind Einzugsgebiete, keine Durchschnittsdistanzen oder gefahrenen Routen.",
+    "Adressen und Werkfunktionen müssen vor einer konkreten Routenberechnung je Lieferfall bestätigt werden."
+  ],
+  "sites": [
+    {
+      "site_id": "blumer-lehmann-gossau-erlenhof",
+      "organisation": "Blumer Lehmann / Lehmann Holzwerk AG",
+      "site": "Holzindustrie Gossau",
+      "address": "Erlenhof, 9200 Gossau SG",
+      "canton": "SG",
+      "roles": ["Rundholzplatz", "Sägewerk", "Hobelwerk", "Trocknung", "Keilzinkwerk", "Leimholz", "Brettsperrholz"],
+      "site_sources": ["https://www.blumer-lehmann.com/ueber-uns/standorte/gossau-holzindustrie.html", "https://www.blumer-lehmann.com/ueber-uns.html"],
+      "register_research_link": {"licence_id": "Lignum-30-0056", "match_level": "Organisationsname Lehmann Holzwerk AG und Registerort Gossau; keine artikel- oder lieferlosbezogene Werksbestätigung", "source_url": "https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"},
+      "sourcing_claim": {"radius_km": 100, "scope": "ungefährer Beschaffungsradius der Holzindustrie laut Unternehmensdarstellung, keine mittlere Fahrdistanz und keine Chargengarantie", "source_url": "https://www.blumer-lehmann.com/ueber-uns.html"},
+      "historical_roundwood_origin": {"year": 2023, "switzerland_percent": 83, "south_germany_percent": 16, "austria_percent": 1, "scope": "Unternehmensweiter Rohholzeinkauf 2023, keine Aussage über ein bestimmtes Produkt", "source_url": "https://www.blumer-lehmann.com/dam/jcr%3A7e4b7d1e-3a4f-4b6d-a468-5d9bcae716e6/blumer-lehmann-nachhaltigkeitsbericht-2023.pdf"}
+    },
+    {
+      "site_id": "schilliger-haltikon",
+      "organisation": "Schilliger Holz AG",
+      "site": "Haltikon",
+      "address": "Haltikon 33, 6403 Küssnacht SZ",
+      "canton": "SZ",
+      "roles": ["Sägewerk", "Hobelwerk", "Leimholzwerk", "Brettsperrholzwerk", "Abbund"],
+      "site_sources": ["https://www.schilliger.ch/kontakt/", "https://www.schilliger.ch/unternehmen/geschichte/"]
+    },
+    {
+      "site_id": "schilliger-perlen",
+      "organisation": "Schilliger Sägewerk AG",
+      "site": "Perlen",
+      "address": "Holzplatz 2, 6037 Root LU",
+      "canton": "LU",
+      "roles": ["Sägewerk", "Hackschnitzel als möglicher Eingang für Holzfaserdämmung"],
+      "site_sources": ["https://www.schilliger.ch/kontakt/", "https://www.schilliger.ch/lignatherm/"]
+    },
+    {
+      "site_id": "schilliger-lignatherm-kuessnacht",
+      "organisation": "Schilliger Holz AG",
+      "site": "LIGNATHERM",
+      "address": "Zugerstrasse 69, 6403 Küssnacht SZ",
+      "canton": "SZ",
+      "roles": ["Holzfaserdämmplattenwerk"],
+      "site_sources": ["https://www.schilliger.ch/lignatherm/", "https://www.schilliger.ch/wp-content/uploads/2026/03/Schilliger-Holz-Lignatherm-DE-25_12-WEB-Small.pdf"]
+    },
+    {
+      "site_id": "olwo-worb",
+      "organisation": "OLWO AG",
+      "site": "Worb",
+      "address": "Bollstrasse 68, 3076 Worb BE",
+      "canton": "BE",
+      "roles": ["Sägewerk", "Trocknung", "Handel", "Logistik"],
+      "site_sources": ["https://www.olwo.ch/de/saegewerke/standorte-kontakte.html"],
+      "sourcing_claim": {"region": "Kanton Bern und angrenzende Gebiete angestrebt", "scope": "allgemeine Rundholzbeschaffung, kein belegter Ursprung eines Artikels", "source_url": "https://www.olwo.ch/de/rundholzbeschaffung-_content---1--1255.html"}
+    },
+    {
+      "site_id": "olwo-erlenbach",
+      "organisation": "OLWO ERLENBACH AG",
+      "site": "Erlenbach im Simmental",
+      "address": "Bahnhofstrasse 179b, 3762 Erlenbach im Simmental BE",
+      "canton": "BE",
+      "roles": ["Sägewerk", "Trocknung"],
+      "site_sources": ["https://www.olwo.ch/de/saegewerke/standorte-kontakte.html"]
+    },
+    {
+      "site_id": "olwo-stalden",
+      "organisation": "OLWO AG",
+      "site": "Stalden",
+      "address": "Thunstrasse 55, 3510 Konolfingen BE",
+      "address_status": "Unternehmens-Kontaktseite nennt 55, ISO-Zertifikat nennt 61; vor Routing bestätigen",
+      "canton": "BE",
+      "roles": ["Hobelwerk", "Veredelung"],
+      "site_sources": ["https://www.olwo.ch/de/contactform.html", "https://www.olwo.ch/de/handel/hobelwerk-und-veredelung.html", "https://www.olwo.ch/api/rm/2CRQ555549537A9/iso-9001-olwo-de.pdf"],
+      "sourcing_claim": {"region": "einheimisches Holz und ausgewählte europäische Zukäufe", "scope": "Werkbeschreibung, keine artikelbezogene Herkunft", "source_url": "https://www.olwo.ch/de/handel/hobelwerk-und-veredelung.html"}
+    },
+    {
+      "site_id": "tschopp-buttisholz",
+      "organisation": "Tschopp Holzindustrie AG",
+      "site": "Buttisholz",
+      "address": "Gewerbezone 24, 6018 Buttisholz LU",
+      "canton": "LU",
+      "roles": ["Sägewerk", "Schalungsplattenwerk", "Pelletwerk", "Holzkraftwerk"],
+      "site_sources": ["https://www.tschopp.swiss/home", "https://www.tschopp.swiss/rohstoff/uebersicht"],
+      "sourcing_claim": {"region": "Schweizer Rundholz laut Unternehmen", "scope": "allgemeine Werkangabe, keine Lieferlosherkunft", "source_url": "https://www.tschopp.swiss/rohstoff/uebersicht"}
+    },
+    {
+      "site_id": "zahnd-rueyres",
+      "organisation": "Scierie Zahnd SA",
+      "site": "Rueyres",
+      "address": "Chemin de Forchy 10, 1046 Rueyres VD",
+      "canton": "VD",
+      "roles": ["Rundholzplatz", "Sägewerk", "Trocknung", "Lattenlinie", "Lager"],
+      "site_sources": ["https://www.scierie-zahnd.ch/de/kontakt", "https://www.scierie-zahnd.ch/de/das-saegewerk/infrastruktur"],
+      "sourcing_claim": {"region": "Romandie laut Unternehmensdarstellung", "scope": "allgemeine Rundholzherkunft, keine Lieferlosherkunft", "source_url": "https://www.scierie-zahnd.ch/de/produkte-und-dienstleistungen"}
+    },
+    {
+      "site_id": "bruehwiler-wiezikon",
+      "organisation": "Brühwiler Sägewerk AG",
+      "site": "Wiezikon",
+      "address": "Fischingerstrasse 2, 8372 Wiezikon TG",
+      "canton": "TG",
+      "roles": ["Sägewerk"],
+      "site_sources": ["https://www.fensterholzag.ch/de/rohstoff/einkauf_rundholz"],
+      "sourcing_claim": {"radius_km": 50, "scope": "Einkaufsgebiet laut Unternehmen, keine mittlere Fahrdistanz und keine Chargengarantie", "source_url": "https://www.fensterholzag.ch/de/rohstoff/einkauf_rundholz"}
+    }
+  ]
+}

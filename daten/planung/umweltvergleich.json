@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "status": "Kleiner, quellengebundener Methodendemonstrator. Keine Herstellerartikel, keine Produktbewertung und kein Herkunftsnachweis.",
+  "comparison": {
+    "title": "Generische Innentüren: Klimawirkung je Normtüre",
+    "functional_unit": "1 Normtüre mit Mauerlichtmass 1'000 × 2'000 mm",
+    "use_case_id": "622.02",
+    "use_case_name": "Innentüren",
+    "indicator": "Treibhausgasemissionen in kg CO₂-eq",
+    "boundary": "Herstellung + Entsorgung; ohne Transport zur Baustelle, Montage, Nutzung, Unterhalt und Austausch",
+    "display_method": "Absolute kg CO2-eq je Normtür primär; zwei veröffentlichte THG-Zielwerte ergänzen drei Textbereiche. Keine Symbole, keine eco1/eco2/ecoBasis-Bewertung.",
+    "area_assumption": "Für die Demonstration werden 2 m² KBOB-Türfläche einer Normtür mit 1 000 × 2 000 mm Mauerlicht zugeordnet. Flächenbezug und technische Gleichwertigkeit sind am konkreten Artikel noch nachzuweisen."
+  },
+  "benchmark": {
+    "use_case_id": "622.02",
+    "indicator_id": "THG_kg_CO2eq",
+    "boundary_id": "Herstellung+Entsorgung",
+    "method_id": "KBOB_ecobau_2022_THG",
+    "reference_unit": "Normtüre 1x2 m",
+    "low": 77.6,
+    "medium": 155.0,
+    "source_url": "https://www.ecobau.ch/resources/uploads/Methodik_ecobau/Methodik_2025_4/Methodik_ecobau_04_2026_Anhang%202_V1_D.pdf",
+    "source_version": "Methodik Baumaterialien ecobau V2025.4, Anhang 2 Version 1, 2026, VZ 622.02"
+  },
+  "records": [
+    {
+      "record_id": "kbob-v9-12.003",
+      "kbob_id": "12.003",
+      "name": "Innentüre, Zimmertüre, Holz, Holzrahmen",
+      "use_case_id": "622.02",
+      "indicator_id": "THG_kg_CO2eq",
+      "boundary_id": "Herstellung+Entsorgung",
+      "method_id": "KBOB_ecobau_2022_THG",
+      "source_unit": "m2",
+      "quantity_unit": "m2",
+      "reference_unit": "Normtüre 1x2 m",
+      "value": 32.3,
+      "quantity_per_reference": 2.0,
+      "fits_use_case": true,
+      "source_url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+      "source_version": "KBOB/ecobau-Liste 2009/1:2022, Version 9.0, 14.07.2026",
+      "source_cell_thg": "Baumaterialien Matériaux!Z350",
+      "transport": {
+        "included": false,
+        "reason": "Keine belegte Transportdistanz und kein passender Faktor für diese Türtypen im Demonstrationsfall."
+      }
+    },
+    {
+      "record_id": "kbob-v9-12.004",
+      "kbob_id": "12.004",
+      "name": "Innentüre, Zimmertüre, Holz, Glaseinsatz, Holzrahmen",
+      "use_case_id": "622.02",
+      "indicator_id": "THG_kg_CO2eq",
+      "boundary_id": "Herstellung+Entsorgung",
+      "method_id": "KBOB_ecobau_2022_THG",
+      "source_unit": "m2",
+      "quantity_unit": "m2",
+      "reference_unit": "Normtüre 1x2 m",
+      "value": 59.7,
+      "quantity_per_reference": 2.0,
+      "fits_use_case": true,
+      "source_url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+      "source_version": "KBOB/ecobau-Liste 2009/1:2022, Version 9.0, 14.07.2026",
+      "source_cell_thg": "Baumaterialien Matériaux!Z348",
+      "transport": {
+        "included": false,
+        "reason": "Keine belegte Transportdistanz und kein passender Faktor für diese Türtypen im Demonstrationsfall."
+      }
+    },
+    {
+      "record_id": "kbob-v9-12.010",
+      "kbob_id": "12.010",
+      "name": "Innentüre, Zimmertüre, Holz, Stahlzarge",
+      "use_case_id": "622.02",
+      "indicator_id": "THG_kg_CO2eq",
+      "boundary_id": "Herstellung+Entsorgung",
+      "method_id": "KBOB_ecobau_2022_THG",
+      "source_unit": "m2",
+      "quantity_unit": "m2",
+      "reference_unit": "Normtüre 1x2 m",
+      "value": 84.8,
+      "quantity_per_reference": 2.0,
+      "fits_use_case": true,
+      "source_url": "https://www.kbob.admin.ch/dam/de/sd-web/GUOl1trUNEVH/%C3%96kobilanzdaten_im_Baubereich_V9.0.xlsx",
+      "source_version": "KBOB/ecobau-Liste 2009/1:2022, Version 9.0, 14.07.2026",
+      "source_cell_thg": "Baumaterialien Matériaux!Z351",
+      "transport": {
+        "included": false,
+        "reason": "Keine belegte Transportdistanz und kein passender Faktor für diese Türtypen im Demonstrationsfall."
+      }
+    }
+  ],
+  "limitations": [
+    "Die drei KBOB-Zeilen sind generische Bauproduktwerte, keine Hersteller- oder Lieferantenartikel.",
+    "Die funktionale Vergleichbarkeit gilt nur für die dokumentierte Normtür und muss für konkrete Anforderungen wie Brand-, Schall-, Sicherheits- oder Barrierefreiheitsanforderungen geprüft werden.",
+    "Biogener Kohlenstoff, UBP und Primärenergie sind nicht in die Symbolstufe eingerechnet.",
+    "Regionale Herkunft, Holzherkunft und Bauteilzustand sind separate Angaben. Sie verändern den THG-Wert nicht automatisch.",
+    "Transport zur Baustelle bleibt ohne belegte Route, Verkehrsmittel und Faktorquelle offen."
+  ]
+}

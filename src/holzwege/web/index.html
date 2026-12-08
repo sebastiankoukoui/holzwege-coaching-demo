@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#293c31">
+  <meta name="description" content="Regionale Holzprodukte im frühen Entwurf erkunden. Produkte, Verarbeitung und Herkunft mit nachvollziehbaren Quellen prüfen.">
+  <title>holzwege — Vom Wald in den Entwurf</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23293c31'/%3E%3Cpath d='M10 28V12m7 16V8m7 20V12m7 16V16' stroke='%23e7dfc9' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="project-v2.css">
+  <link rel="stylesheet" href="region-v2.css">
+  <link rel="stylesheet" href="results-v2.css">
+  <link rel="stylesheet" href="transport-v2.css">
+  <link rel="stylesheet" href="building-estimate.css">
+  <link rel="stylesheet" href="hausschnitt.css">
+  <link rel="stylesheet" href="sortimente.css">
+  <link rel="stylesheet" href="material-products.css">
+  <link rel="stylesheet" href="product-visuals.css">
+  <link rel="stylesheet" href="house-products.css">
+  <link rel="stylesheet" href="refinement.css">
+  <link rel="stylesheet" href="search-shell.css">
+  <link rel="stylesheet" href="search-controls.css">
+  <script type="module" src="house-model.js"></script>
+  <script src="app.js" defer></script>
+  <script src="sources.js" defer></script>
+  <script src="region-v2.js" defer></script>
+  <script src="building-estimate.js" defer></script>
+  <script src="hausschnitt.js" defer></script>
+  <script src="project-v2.js" defer></script>
+  <script src="results-v2.js" defer></script>
+  <script src="transport-v2.js" defer></script>
+  <script src="product-geometry.js" defer></script>
+  <script src="product-visuals.js" defer></script>
+  <script src="origin-tooltip.js" defer></script>
+  <script src="sortimente.js" defer></script>
+  <script src="material-products.js" defer></script>
+  <script src="house-products.js" defer></script>
+  <script src="search-shell.js" defer></script>
+</head>
+<body>
+  <a href="#workspace" class="skip-link">Zum Inhalt</a>
+  <header class="site-header">
+    <a class="brand" href="#planen" aria-label="holzwege Startseite"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M5 29V13M13 29V5M21 29V9M29 29V17"/></svg><span>holzwege<span class="brand-dot">.</span></span></a>
+    <nav aria-label="Hauptnavigation"><a href="#planen" data-nav="planen">Am Haus</a><a href="#produkte" data-nav="produkte">Produkte</a><a href="#karte" data-nav="karte">Karte</a><a href="#vorhaben" data-nav="vorhaben">Mein Vorhaben <span id="saved-count">0</span></a></nav>
+  </header>
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-copy"><p class="eyebrow">REGIONALE HOLZPRODUKTE · SCHWEIZ</p><h1>Vom Wald<br>in den <em>Entwurf.</em></h1><p class="hero-description">Was die Region bietet, gehört früh in die Planung.<br>Erkunde Holz, Produkte und die Menschen, die es verarbeiten.</p></div>
+      <div class="hero-map"><div class="map-heading"><span class="eyebrow">26 KANTONE. VIELE MÖGLICHKEITEN.</span><span class="map-cross">+</span></div><div id="hero-map-art" aria-label="Kantone der Schweiz"></div><div class="map-footer"><span>Dein Entwurf beginnt mit einem Ort.</span><button class="text-button" data-action="tab" data-tab="region">Region erkunden <span>↗</span></button></div></div>
+    </section>
+    <section id="workspace" tabindex="-1" aria-label="Planungswerkzeug"><div class="loading"><span class="spinner"></span>Daten werden geladen …</div></section>
+  </main>
+  <footer class="site-footer"><a class="footer-brand" href="#planen">holzwege.</a><p>Ein Arbeitswerkzeug für frühe Entwurfsentscheide.<br>Lokaler akademischer Prototyp · Datenstand und Grenzen je Quelle.</p><div class="hw-footer-links"><a href="#hilfe">Hilfe & Anleitung</a><a href="#informationen">Über die Daten</a></div></footer>
+  <dialog id="detail-dialog" aria-labelledby="dialog-title"><button class="dialog-close icon-button" aria-label="Detailansicht schliessen" data-action="close-dialog">×</button><div id="dialog-body"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript><p>Für Suche, Karte und Vorhaben wird JavaScript benötigt. Die Originalquellen stehen in der Projektdokumentation.</p></noscript>
+</body>
+</html>

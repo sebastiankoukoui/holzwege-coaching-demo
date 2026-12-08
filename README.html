@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="de-CH">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Holzwege – Digitaler Anhang</title>
+<style>
+  :root{font:17px/1.6 system-ui,sans-serif;color:#273b32;background:#f3f5f3}
+  body{margin:0 auto;padding:clamp(18px,5vw,52px);max-width:810px}
+  main{background:white;border:1px solid #dde6dd;border-radius:18px;padding:clamp(18px,5vw,40px)}
+  h1{line-height:1.15;margin:.1em 0 .5em;letter-spacing:-.035em}
+  h2{font-size:21px;margin:1.3em 0 .3em}p{margin:.45em 0}li+li{margin-top:.4em}
+  a{color:#2f684b}code{font-size:.86em;background:#edf1ee;padding:0 .25em;border-radius:4px}
+</style>
+<main>
+  <h1>Holzwege – Digitaler Anhang</h1>
+  <p>Begleitstand 8. Dezember 2026 zur Arbeit «Regionale Holzprodukte in der frühen Planung».</p>
+  <h2>Anwendung starten</h2>
+  <p>Den gesamten Ordner entpacken oder kopieren. Unter Windows <code>Start-Holzwege.cmd</code> doppelklicken. Python ab Version 3.10 ist erforderlich. Unter macOS oder Linux im Repo-Ordner den Befehl <code>python3 src/holzwege/server.py --port 8778</code> ausführen und dann <code>http://127.0.0.1:8778/</code> öffnen. Die Anwendung läuft lokal auf dem eigenen Rechner. Der Start über den Server lädt die Daten für die HTML-Oberfläche.</p>
+  <h2>Was im Ordner liegt</h2>
+  <ul>
+    <li><strong>Holzwege</strong> enthält die HTML-, JavaScript- und Python-Dateien, den Startbefehl, den SQLite-Suchbestand und die Korrekturen je Datensatz.</li>
+    <li><strong>Datenstand</strong> dokumentiert Umfang, Prüfdatum und SHA-256 des mitgelieferten SQLite-Bestands. <a href="Datenstand.json">Datenstand öffnen</a></li>
+    <li><strong>Quellen</strong> ordnet IDs und Abrufdaten den Originaladressen zu. Vollständige Fremdkataloge, Herstellerbilder und CAD-Originale sind über ihre Anbieter zu beziehen. Diese Fassung zeigt eigene Produktschemata. Für die Ortssuche und beim Öffnen externer Quellen ist eine Internetverbindung nötig. <a href="Quellen/Quellenregister.csv">Quellenregister</a> · <a href="Quellen/Bildquellen_nur_Verweise.csv">Bildquellen</a></li>
+    <li><strong>Pflege</strong> erklärt, wie ein neuer Datenstand geprüft, dokumentiert und aktiviert wird. <a href="Pflege.md">Pflegehinweise öffnen</a></li>
+  </ul>
+  <h2>Prüfbeispiel</h2>
+  <p>In «Produkte» die Gruppe «Latten», den Hersteller «Blumer Lehmann» und das Profil «Doppellatten» wählen. Unter «Querschnitt» Breite 60 mm und Stärke 30 mm setzen. Es bleibt die 5-m-Variante. Die Produktdetails öffnen den offiziellen Katalog. Die sechs Ort- und Stirnbretter derselben Firma sind unter der Herkunftsauswahl «Alle» auffindbar.</p>
+  <p>Die Karte verwendet aufbereitete Kantonsgrenzen. Kartengrundlage © swisstopo, Abruf 16. September 2026. <a href="https://www.swisstopo.admin.ch/de/nutzungsbedingungen-kostenlose-geodaten-und-geodienste">Quellen- und Nutzungsangaben von swisstopo</a></p>
+</main>
+</html>

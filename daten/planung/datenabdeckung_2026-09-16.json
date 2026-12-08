@@ -1,0 +1,392 @@
+{
+  "generated_at_utc": "2026-09-16T16:22:17+00:00",
+  "scope": "Aggregate des lokalen akademischen Quellenstands; keine Markt-Vollständigkeit oder Lieferzusage.",
+  "catalogue": {
+    "products": 1627,
+    "businesses": 3,
+    "curated_products": 7,
+    "imported_products": 1620,
+    "olwo_listing_hits": 662,
+    "verified_merchant_articles": 1619,
+    "merchant_sources": {
+      "hgc": 66,
+      "holzplatten-ag": 174,
+      "holzstuerm": 1,
+      "hz-rohrbach": 419,
+      "josias-gasser": 124,
+      "kueng-platten": 27,
+      "sabag": 616,
+      "spa-aarau": 192
+    },
+    "verified_olwo_details": 2,
+    "article_products": 1622,
+    "family_products": 5,
+    "planning_products": 1608,
+    "nonwood_accessory_products": 19,
+    "business_register": 754,
+    "processing_businesses": 537,
+    "forest_observations": 439
+  },
+  "trade": {
+    "source": "https://www.olwo.ch/",
+    "evidence_level": "Die /de/r/-Routen sind Listen-/Familienseiten. 662 Kennungen sind Listentreffer, keine verifizierten Artikeldetails.",
+    "listing_hits_not_articles": 662,
+    "observed_on": "2026-09-16",
+    "coverage": {
+      "sitemap_urls_discovered": 18394,
+      "route_url_candidates": 735,
+      "selected_route_urls": 735,
+      "pages_checked_this_run": 595,
+      "cached_pages_reused": 140,
+      "route_index_or_no_article_id": 22,
+      "article_records_before_deduplication": 713,
+      "article_records_after_deduplication": 662,
+      "selected_category_urls": {
+        "Hobelwaren / Verkleidung": 429,
+        "Holzwerkstoffe / Platten": 201,
+        "Konstruktionsholz / Schnittholz": 105
+      },
+      "normalized_category_products": {
+        "Hobelwaren / Verkleidung": 376,
+        "Holzwerkstoffe / Platten": 193,
+        "Konstruktionsholz / Schnittholz": 93
+      },
+      "failures": [],
+      "excluded": [
+        "Alle nicht in den drei definierten Holzrouten liegenden Sitemap-URLs.",
+        "Login-, Warenkorb-, Preis-, Bild- und ComNorm-/ERP-Funktionen.",
+        "Kein vollständiger OLWO-Katalog oder aktueller Lagerbestand."
+      ]
+    },
+    "list_title_origin_terms_not_article_proof": {
+      "unknown": 651,
+      "Schweiz": 11
+    },
+    "verified_detail_rows": 2
+  },
+  "merchants": {
+    "article_rows": 1619,
+    "by_source": {
+      "hz-rohrbach": 419,
+      "sabag": 616,
+      "holzstuerm": 1,
+      "spa-aarau": 192,
+      "holzplatten-ag": 174,
+      "hgc": 66,
+      "josias-gasser": 124,
+      "kueng-platten": 27
+    },
+    "fields_present": {
+      "article_id": 1619,
+      "species": 1038,
+      "dimensions": 1214,
+      "origin_country": 878,
+      "origin_canton": 0,
+      "availability": 192
+    }
+  },
+  "businesses": {
+    "register_rows": 754,
+    "processing_rows": 537,
+    "with_canton": 738,
+    "processing_with_canton": 531,
+    "unparsed_company": 36,
+    "wood_species_present": 0,
+    "raw_wood_origin_present": 0
+  },
+  "ecobau": {
+    "list_observed_on": "2026-09-16",
+    "ratings": 3189,
+    "external_rows": 4,
+    "source_sha256": "27624809ebc53db73223a2a9edf4b090a7bb62a3846581e1b3f186f09a576d4a",
+    "detail_coverage": {
+      "total_ratings": 3189,
+      "attempted": 3189,
+      "parsed": 3187,
+      "matched": 2989,
+      "ever_matched": 2989,
+      "missing": 0,
+      "errors": 200,
+      "last_checked": "2026-09-16T14:10:31Z",
+      "scopes": [
+        {
+          "scope": "all-listed-batch-001",
+          "attempted": 200,
+          "errors": 13,
+          "matched": 187
+        },
+        {
+          "scope": "all-listed-batch-002",
+          "attempted": 200,
+          "matched": 196,
+          "errors": 4
+        },
+        {
+          "scope": "all-listed-continuation-batch-001",
+          "attempted": 200,
+          "matched": 170,
+          "errors": 30
+        },
+        {
+          "scope": "all-listed-continuation-batch-002",
+          "attempted": 200,
+          "matched": 195,
+          "errors": 5
+        },
+        {
+          "scope": "all-listed-continuation-batch-003",
+          "attempted": 200,
+          "matched": 173,
+          "errors": 27
+        },
+        {
+          "scope": "all-listed-continuation-batch-004",
+          "attempted": 200,
+          "matched": 184,
+          "errors": 16
+        },
+        {
+          "scope": "all-listed-continuation-batch-005",
+          "attempted": 107,
+          "matched": 102,
+          "errors": 5
+        },
+        {
+          "scope": "all-listed-resume-1539-batch-001",
+          "attempted": 200,
+          "matched": 196,
+          "errors": 4
+        },
+        {
+          "scope": "all-listed-resume-1539-batch-002",
+          "attempted": 200,
+          "matched": 187,
+          "errors": 13
+        },
+        {
+          "scope": "all-listed-resume-1539-batch-003",
+          "attempted": 200,
+          "matched": 193,
+          "errors": 7
+        },
+        {
+          "scope": "all-listed-resume-1539-batch-004",
+          "attempted": 200,
+          "matched": 186,
+          "errors": 14
+        },
+        {
+          "scope": "all-listed-resume-1539-batch-005",
+          "attempted": 200,
+          "matched": 186,
+          "errors": 14
+        },
+        {
+          "scope": "all-listed-resume-1539-batch-006",
+          "attempted": 200,
+          "matched": 183,
+          "errors": 17
+        },
+        {
+          "scope": "all-listed-resume-1539-batch-007",
+          "attempted": 200,
+          "matched": 190,
+          "errors": 10
+        },
+        {
+          "scope": "all-listed-resume-1539-batch-008",
+          "attempted": 200,
+          "matched": 186,
+          "errors": 14
+        },
+        {
+          "scope": "all-listed-resume-1539-batch-009",
+          "attempted": 200,
+          "matched": 200
+        },
+        {
+          "scope": "all-listed-resume-1539-batch-010",
+          "attempted": 38,
+          "matched": 38
+        },
+        {
+          "scope": "existing-nine-detail-fixtures",
+          "attempted": 2,
+          "matched": 2
+        },
+        {
+          "scope": "wood-product-group-1005-pilot",
+          "attempted": 35,
+          "matched": 28,
+          "errors": 7
+        },
+        {
+          "scope": "wood-product-group-1005-pilot-cached-seven",
+          "attempted": 7,
+          "matched": 7
+        }
+      ],
+      "fields_count": {
+        "raw_fields_present": {
+          "Ablauf Bewertung": 1123,
+          "Abspaltprodukte": 2005,
+          "Ansprechperson": 2978,
+          "Anteil Betongranulat C": 58,
+          "Anteil Mischgranulat M": 58,
+          "Anteil recyclierter Gesteinskörnung": 43,
+          "Anwendung in beheizten Innenräumen": 1719,
+          "Anwendung in unbeheizten Innenräumen": 1717,
+          "Anwendung raumseitig der Luftdichtigkeitsschicht": 379,
+          "Art der Verglasung": 25,
+          "Aussenanwendung": 2321,
+          "Aussendurchmesser": 37,
+          "Aussenreflexionsgrad Glas max. 15%": 25,
+          "Bemerkungen": 780,
+          "Bewertungsmethodik Version 01.2025.V01": 1034,
+          "Bewertungsmethodik Version 2025.4": 832,
+          "Bewertungszertifikat": 1866,
+          "Biozide": 1855,
+          "Biozide zur Filmkonservierung": 381,
+          "Bleihaltiges Material": 56,
+          "Breite": 4,
+          "CO2-eq. für Produkt": 2056,
+          "CO2-eq. gem. Quelle": 1932,
+          "Chemische Holzschutzmittel": 45,
+          "Deponie Typ B": 901,
+          "Dicke": 2126,
+          "Einfluss auf Betriebsenergie": 29,
+          "Einschränkung": 322,
+          "Elemente": 9,
+          "Emissionen von Schwermetallen": 1862,
+          "Emissionsstandard": 2221,
+          "Emittierbare Schwermetalle": 226,
+          "Ergebnis Simulation Gewässerbelastung": 704,
+          "Firma/Händler": 2989,
+          "Formaldehydemissionen": 2517,
+          "Gesundheitsrelevante Bestandteile": 134,
+          "Glasstärke": 21,
+          "Graue Energie für Produkt": 2059,
+          "Graue Energie gem. Quelle": 1931,
+          "Halogenfrei": 22,
+          "Halogengehalt": 1848,
+          "Halogenhaltige Rezepturbestandteile": 88,
+          "Holzart": 1043,
+          "Holzherkunft": 1066,
+          "Höhe": 4,
+          "Innenanwendung": 589,
+          "Innendurchmesser": 11,
+          "Kübelware": 468,
+          "Lambda-Wert": 951,
+          "Lebensdauer": 232,
+          "Lösemittelgehalt": 2617,
+          "Masse": 288,
+          "Masse pro Fläche": 1799,
+          "Masse/Fläche": 7,
+          "Masse/Laufmeter": 61,
+          "Materialvariante": 2989,
+          "Methodik": 1123,
+          "Minergie-Modul": 25,
+          "Minergie-Modul (für Aussentüren)": 31,
+          "NPK": 1006,
+          "Nennweite DN": 15,
+          "Nr. aus Quelle Zielwert": 1484,
+          "PRD Produkteintrag": 170,
+          "Produktgruppe": 2989,
+          "Produktname": 2989,
+          "Profil geeignet für Minergie-Modul": 21,
+          "Quelle": 742,
+          "Quelle / ID Quelle": 1320,
+          "Quelle Zielwerte": 1484,
+          "R-Wert": 10,
+          "R-Wert (Vergleichsbasis)": 252,
+          "Recycling": 2352,
+          "Recyclingbetonklasse": 98,
+          "Reg. Nr.": 1123,
+          "Reg. Nr. / Ablauf Bewertung": 1866,
+          "Rohdichte": 1845,
+          "Sackware": 469,
+          "Schalldämmmass": 40,
+          "Scheiteldruckfestigkeit": 2,
+          "Thermische Verwertung": 806,
+          "Trittschalldämmung": 740,
+          "U-w Wert": 24,
+          "Ug-Wert": 21,
+          "Umwelt- und gesundheitsrelevante Bestandteile": 2524,
+          "Unerwünschte Inhaltsstoffe": 1420,
+          "Verbrennung": 901,
+          "Vergleichsbasis": 687,
+          "Verwendungszweck": 2989,
+          "Verwendungszweck Zielwert": 713,
+          "Wandstärken": 36,
+          "Wert": 687,
+          "Wiederverwendung": 1172,
+          "Wurzelschutz (Biozid)": 316,
+          "Zementtyp": 159,
+          "Zertifikat Holz": 1110,
+          "Zielwert für eco1": 1479,
+          "Zielwert für eco2": 1479,
+          "eco1": 431,
+          "eco2": 684,
+          "ecoBKP": 1123,
+          "ecoBKP / NPK": 1866,
+          "ecoBasis": 751,
+          "gültig für": 23,
+          "max. Wert CO2-eq. für eco1": 4,
+          "max. Wert CO2-eq. für eco2": 4,
+          "max. Wert für eco1": 825,
+          "max. Wert für eco2": 825,
+          "sd-Wert": 164
+        },
+        "normalized_present": {
+          "registration_number": 2989,
+          "expiry_month": 2978,
+          "methodology_version": 2989,
+          "certificate_url": 2989,
+          "wood_origin": 1053,
+          "wood_species": 1030
+        }
+      }
+    },
+    "cache_audit": {
+      "cached_observations_checked": 3194,
+      "missing": 0,
+      "hash_mismatches": 0
+    }
+  },
+  "planning": {
+    "schema": "holzwege.project.v2",
+    "groups": 6,
+    "product_types": 24,
+    "maximum_positions": 80,
+    "outputs": [
+      "source_comparison",
+      "regional_procurement",
+      "environment_scenarios",
+      "readable_html_report"
+    ],
+    "tender_optional": true,
+    "json_purpose": "editable_project_exchange"
+  },
+  "lignumdata": {
+    "original_areas": 4,
+    "list_coverage_rechecked": {
+      "bauholz": 181,
+      "holzwerkstoff": 301,
+      "bekleidung": 80,
+      "daemmung": 86
+    },
+    "observed_on": "2026-09-16",
+    "locally_stored_product_rows": 0,
+    "implemented": "Geführte Originalsuche und vom Nutzer gespeicherte Produktverweise; kein API-Zugriff."
+  },
+  "environment": {
+    "generic_references": 13,
+    "with_type_context": 11,
+    "unit": "kg CO2-eq / kg",
+    "boundary": "Treibhausgasemissionen, Total: Herstellung + Entsorgung",
+    "mass_source": "Explicit user entry with evidence/assumption note; no density inferred",
+    "article_matches": 0,
+    "origin_bonus": false,
+    "project_aggregation": false
+  }
+}

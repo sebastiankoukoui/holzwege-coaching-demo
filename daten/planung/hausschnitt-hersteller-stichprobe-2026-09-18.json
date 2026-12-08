@@ -1,0 +1,770 @@
+{
+  "dataset": "Erste quellenbelegte Stichprobe von Herstellern mit Produktion in der Schweiz",
+  "checked_on": "2026-09-18",
+  "purpose": "Den Hausschnitt-Prototyp mit realen Produzenten füllen und zeigen, welche Angaben öffentlich belegbar sind und welche fehlen.",
+  "scope": {
+    "record_count": 13,
+    "auswahl": "Gezielte Einzelrecherche entlang der Bauteile des Hausschnitts. Ausgewählt wurden Betriebe, die in der Schweiz selbst produzieren. Reiner Holzhandel wurde bewusst ausgeschlossen.",
+    "kein_verzeichnis": "Dies ist keine vollständige Branchenliste und kein Ranking. Fehlen eines Betriebs bedeutet nicht, dass er nicht produziert.",
+    "nicht_enthalten": "Preise, Lieferfähigkeit, Kapazitäten, Artikelnummern, Chargen, Rohholz-Kanton, Ansprechpersonen.",
+    "methodik": "Je Betrieb wurde mindestens eine öffentlich zugängliche Herstellerseite gelesen. Aussagen zu Schweizer Holz sind wörtliche oder sinngemässe Herstellerangaben, kein geprüfter Herkunftsnachweis und kein Nachweis für ein konkretes Lieferlos."
+  },
+  "koordinaten_hinweis": "Die Koordinaten sind gerundete Näherungen auf Gemeindeebene und nicht amtlich geprüft. Sie dienen allein dem Umkreisfilter im Prototyp. Distanzen sind Luftlinie und keine Transportkilometer.",
+  "hersteller": [
+    {
+      "id": "her-schilliger-kuessnacht",
+      "company": "Schilliger Holz AG",
+      "rolle": "Hersteller",
+      "rolle_beleg": "Eigene Produktseiten mit Leimholz, CLT-Grossformatplatten, Hobelware und Faserdämmplatten.",
+      "site": {
+        "street": "Haltikon 33",
+        "postal_code": "6403",
+        "locality": "Küssnacht",
+        "canton": "SZ",
+        "country": "CH",
+        "lat": 47.085,
+        "lon": 8.442,
+        "coordinate_status": "Näherung Gemeindeebene, nicht amtlich",
+        "weitere_werke": "Ein weiterer Standort Perlen LU wird in älteren Projektunterlagen erwähnt, wurde hier aber nicht geprüft."
+      },
+      "produktgruppen": [
+        "pg-brettschichtholz",
+        "pg-brettsperrholz",
+        "pg-fassadenschalung",
+        "pg-innenschalung",
+        "pg-konstruktionsvollholz",
+        "pg-holzfaserdaemmplatte"
+      ],
+      "produkte_beleg": "Produktnavigation nennt Leimholz, Deckensysteme Leimholz, Grossformatplatten CLT, Vollholz/Bauholz, Hobelware, Schnittholz und Faserdämmplatten Lignatherm.",
+      "schweizer_holz": {
+        "aussage": "Für die Produktlinie Lignatherm ist eine Schweizer-Holz-Aussage belegt; die allgemeine Firmenseite «Schweizer Holz» war beim Abruf am 18.09.2026 nicht als Text lesbar.",
+        "geltung": "Produktlinie Lignatherm, nicht Gesamtsortiment",
+        "quelle": "daten/beispiele_schweizer_holz_2026-09-16.csv, Datensatz SH-2026-002"
+      },
+      "quellen": [
+        {
+          "url": "https://www.schilliger.ch/produkte/",
+          "geprueft_am": "2026-09-18",
+          "beobachtet": [
+            "Produktgruppen",
+            "Adresse Haltikon 33, 6403 Küssnacht"
+          ]
+        }
+      ],
+      "unbekannt": [
+        "Rohholz-Kanton",
+        "Anteil Schweizer Holz am Gesamtsortiment",
+        "Lieferlos"
+      ],
+      "typen_v2": [
+        "bsh",
+        "clt_bsp",
+        "fassadenbekleidung_holz",
+        "innenbekleidung_holz",
+        "vollholz_konstruktionsholz",
+        "kvh",
+        "dachlatte",
+        "konterlatte",
+        "schalungsbrett",
+        "holzfaserdammplatte"
+      ],
+      "herkunft_stufe": "schweiz",
+      "verarbeitung": [
+        "saegen",
+        "hobeln",
+        "verleimen",
+        "pressen"
+      ],
+      "verarbeitung_beleg": "Werkstandort-Pilot: Sägewerk, Hobelwerk, Leimholzwerk, Brettsperrholzwerk Küssnacht, Faserdämmplattenwerk"
+    },
+    {
+      "id": "her-blumer-lehmann-gossau",
+      "company": "Blumer Lehmann AG",
+      "rolle": "Hersteller",
+      "rolle_beleg": "Eigene Meldung zum Aufbau einer BSH- und CLT-Produktion am Standort Erlenhof.",
+      "site": {
+        "street": "Erlenhof",
+        "postal_code": "9200",
+        "locality": "Gossau",
+        "canton": "SG",
+        "country": "CH",
+        "lat": 47.415,
+        "lon": 9.255,
+        "coordinate_status": "Näherung Gemeindeebene, nicht amtlich"
+      },
+      "produktgruppen": [
+        "pg-brettschichtholz",
+        "pg-brettsperrholz"
+      ],
+      "produkte_beleg": "BSH-Produktionslinie laut Meldung ab September 2025, CLT-Platten ab circa Juni 2026.",
+      "schweizer_holz": {
+        "aussage": "Nachhaltigkeitsbericht 2023: 83 Prozent des Rohholzeinkaufs aus der Schweiz, 16 Prozent Süddeutschland, 1 Prozent Österreich.",
+        "geltung": "Unternehmensweiter Rohholzeinkauf im Jahr 2023, keine Aussage zu einem Produkt oder Lieferlos",
+        "quelle": "daten/planung/saegewerke_standorte_pilot.json, Standort blumer-lehmann-gossau-erlenhof"
+      },
+      "quellen": [
+        {
+          "url": "https://www.blumer-lehmann.com/news-und-medien/news/clt-und-bsh-produktion-news.html",
+          "geprueft_am": "2026-09-18",
+          "beobachtet": [
+            "Standort Erlenhof Gossau",
+            "BSH ab September 2025",
+            "CLT ab circa Juni 2026"
+          ]
+        },
+        {
+          "url": "https://www.blumer-lehmann.com/dam/jcr%3A7e4b7d1e-3a4f-4b6d-a468-5d9bcae716e6/blumer-lehmann-nachhaltigkeitsbericht-2023.pdf",
+          "geprueft_am": "2026-09-17",
+          "beobachtet": [
+            "Rohholzherkunft 2023 nach Ländern"
+          ],
+          "uebernommen_aus": "Werkstandort-Pilot von holzwege (17.09.2026), dort geprüft"
+        }
+      ],
+      "unbekannt": [
+        "Herkunft des Rundholzes",
+        "aktueller Produktionsstand",
+        "Label"
+      ],
+      "typen_v2": [
+        "bsh",
+        "clt_bsp"
+      ],
+      "korrektur": "Am 18.09.2026 war auf den geprüften Webseiten keine Herkunftsangabe sichtbar. Der Werkstandort-Pilot von holzwege führt jedoch den Nachhaltigkeitsbericht 2023 mit einer Herkunftsangabe. Der Eintrag wurde entsprechend korrigiert.",
+      "herkunft_stufe": "schweiz_und_europa",
+      "verarbeitung": [
+        "saegen",
+        "trocknen",
+        "hobeln",
+        "verleimen"
+      ],
+      "verarbeitung_beleg": "Werkstandort-Pilot: Rundholzplatz, Sägewerk, Hobelwerk, Trocknung, Keilzinkwerk, Leimholz, Brettsperrholz"
+    },
+    {
+      "id": "her-huesser-bremgarten",
+      "company": "Hüsser Holzleimbau AG",
+      "rolle": "Hersteller",
+      "rolle_beleg": "Eigene Brettschichtholzproduktion in Bremgarten seit 1988, eigene Abbundhallen.",
+      "site": {
+        "street": "Oberebenestrasse 22",
+        "postal_code": "5620",
+        "locality": "Bremgarten",
+        "canton": "AG",
+        "country": "CH",
+        "lat": 47.351,
+        "lon": 8.343,
+        "coordinate_status": "Näherung Gemeindeebene, nicht amtlich"
+      },
+      "produktgruppen": [
+        "pg-brettschichtholz"
+      ],
+      "produkte_beleg": "Brettschichtholz gerade und gebogen; Bearbeitung grosser Werkstücke auf CNC.",
+      "schweizer_holz": {
+        "aussage": "Die Firmenseite nennt keine Holzherkunft. Sie verweist auf ein Lignum-Zertifikat mit der Nummer lignum-50-0011 und auf das Label Schweizer Holz.",
+        "geltung": "Zertifikatsumfang nicht geprüft; das Label kann für ein Objekt, eine Produktlinie oder die Gesamtproduktion gelten",
+        "quelle": "https://www.huesserholzleimbau.com/uber-uns"
+      },
+      "quellen": [
+        {
+          "url": "https://www.huesserholzleimbau.com/uber-uns",
+          "geprueft_am": "2026-09-18",
+          "beobachtet": [
+            "Brettschichtholzproduktion",
+            "Zertifikatsnummer lignum-50-0011"
+          ]
+        },
+        {
+          "url": "https://www.holz-bois-legno.ch/de/leben-mit-holz/betriebe-anbieter/huesser-holzleimbau-ag",
+          "geprueft_am": "2026-09-18",
+          "beobachtet": [
+            "Adresse",
+            "Kategorie Zimmereien, Holzbau, Abbund",
+            "Zertifikat-PDF verlinkt"
+          ]
+        }
+      ],
+      "unbekannt": [
+        "Nutzungsbereich des Labels",
+        "Gültigkeit",
+        "Rohholz-Kanton"
+      ],
+      "typen_v2": [
+        "bsh"
+      ],
+      "herkunft_stufe": "unklar",
+      "verarbeitung": [
+        "verleimen"
+      ],
+      "verarbeitung_beleg": "Herstellerseite: eigene Brettschichtholzproduktion seit 1988"
+    },
+    {
+      "id": "her-balteschwiler-laufenburg",
+      "company": "Balteschwiler AG",
+      "rolle": "Hersteller",
+      "rolle_beleg": "Eigenes Hobelwerk und Sägerei; Schalungen werden laut Herstellerseite direkt in Laufenburg hergestellt.",
+      "site": {
+        "street": "Kaisterstrasse 3",
+        "postal_code": "5080",
+        "locality": "Laufenburg",
+        "canton": "AG",
+        "country": "CH",
+        "lat": 47.564,
+        "lon": 8.062,
+        "coordinate_status": "Näherung Gemeindeebene, nicht amtlich"
+      },
+      "produktgruppen": [
+        "pg-fassadenschalung",
+        "pg-innenschalung",
+        "pg-dreischichtplatte"
+      ],
+      "produkte_beleg": "Fassadenschalungen und Fassadenplatten in Profilen wie Rhombo, Sichtnut, Stülpschalung, Wechselfalz, Breitfalz; Oberflächen von sägerau bis strukturfein; zusätzlich Plattenwerkstoffe inklusive Dreischichtplatten.",
+      "schweizer_holz": {
+        "aussage": "Für naturbelassene Fassaden werden heimische Holzarten genannt: Tanne, Fichte, Lärche und Douglasie mit dem Label Schweizer Holz.",
+        "geltung": "Holzarten- und projektbezogen, nicht das gesamte Sortiment",
+        "quelle": "https://balteschwiler.ch/holzbau-produkte/holzfassaden/"
+      },
+      "quellen": [
+        {
+          "url": "https://balteschwiler.ch/holzbau-produkte/holzfassaden/",
+          "geprueft_am": "2026-09-18",
+          "beobachtet": [
+            "Holzarten mit Label",
+            "Herstellung in Laufenburg",
+            "Adresse"
+          ]
+        }
+      ],
+      "unbekannt": [
+        "Rohholz-Kanton",
+        "welche Lagerware gelabelt ist",
+        "Lieferlos"
+      ],
+      "typen_v2": [
+        "fassadenbekleidung_holz",
+        "innenbekleidung_holz",
+        "dreischichtplatte",
+        "massivholzplatte_mehrschicht",
+        "einschicht_massivholzplatte"
+      ],
+      "herkunft_stufe": "schweiz",
+      "verarbeitung": [
+        "saegen",
+        "hobeln"
+      ],
+      "verarbeitung_beleg": "Herstellerseite: eigenes Hobelwerk und eigene Sägerei"
+    },
+    {
+      "id": "her-olwo-worb",
+      "company": "OLWO AG",
+      "rolle": "Hersteller",
+      "rolle_beleg": "Produktbeschreibung nennt Herstellung aus Schweizer Holz und Holz aus eigener Produktion.",
+      "site": {
+        "street": null,
+        "postal_code": "3076",
+        "locality": "Worb",
+        "canton": "BE",
+        "country": "CH",
+        "lat": 46.93,
+        "lon": 7.563,
+        "coordinate_status": "Näherung Gemeindeebene, nicht amtlich",
+        "hinweis": "Die geprüfte Produktseite nennt nur den Firmensitz Worb, keinen Produktionsstandort der Platte."
+      },
+      "produktgruppen": [
+        "pg-dreischichtplatte",
+        "pg-fassadenschalung",
+        "pg-konstruktionsvollholz"
+      ],
+      "produkte_beleg": "OLWO CH-Holz Dreischicht-Ausbau- und Konstruktionsplatte Fichte.",
+      "schweizer_holz": {
+        "aussage": "«hergestellt aus Schweizer Holz»; «Das Holz stammt aus eigener Produktion».",
+        "geltung": "diese Produktlinie",
+        "quelle": "https://www.olwo.ch/de/r/platten/massivholzplatten/olwo-ch-holz-dreischichtplatten-1703.html"
+      },
+      "quellen": [
+        {
+          "url": "https://www.olwo.ch/de/r/platten/massivholzplatten/olwo-ch-holz-dreischichtplatten-1703.html",
+          "geprueft_am": "2026-09-18",
+          "beobachtet": [
+            "Produktbezeichnung",
+            "Herkunftsaussage"
+          ]
+        }
+      ],
+      "unbekannt": [
+        "Produktionsstandort der Platte",
+        "Rohholz-Kanton",
+        "weitere Sortimente mit CH-Holz"
+      ],
+      "typen_v2": [
+        "dreischichtplatte",
+        "massivholzplatte_mehrschicht",
+        "einschicht_massivholzplatte",
+        "fassadenbekleidung_holz",
+        "vollholz_konstruktionsholz",
+        "kvh",
+        "dachlatte",
+        "konterlatte",
+        "schalungsbrett"
+      ],
+      "herkunft_stufe": "schweiz",
+      "verarbeitung": [
+        "saegen",
+        "trocknen",
+        "hobeln"
+      ],
+      "verarbeitung_beleg": "Werkstandort-Pilot: Sägewerk und Trocknung Worb und Erlenbach, Hobelwerk Konolfingen"
+    },
+    {
+      "id": "her-tschopp-buttisholz",
+      "company": "Tschopp Holzindustrie AG",
+      "rolle": "Hersteller",
+      "rolle_beleg": "Eigener Rundholzeinschnitt und Plattenproduktion am Standort.",
+      "site": {
+        "street": "Gewerbezone 24",
+        "postal_code": "6018",
+        "locality": "Buttisholz",
+        "canton": "LU",
+        "country": "CH",
+        "lat": 47.106,
+        "lon": 8.108,
+        "coordinate_status": "Näherung Gemeindeebene, nicht amtlich"
+      },
+      "produktgruppen": [
+        "pg-schalungsplatte-beton"
+      ],
+      "produkte_beleg": "Buttholz Schalungsplatten rund 1,6 Mio. m² pro Jahr, Schalungsträger (Handel), Holzpellets; Rundholzeinschnitt 115'000 m³ pro Jahr.",
+      "schweizer_holz": {
+        "aussage": "«Schweizer Rundholz wird zu Schalungsplatten verarbeitet, sämtliche anfallende Resthölzer zu Pellets, Wärme und Ökostrom.» Auf der Seite sind Zertifikate für Swissmade und Schweizer Holz abgebildet.",
+        "geltung": "Rundholz für die Plattenproduktion",
+        "quelle": "https://www.tschopp.swiss/unternehmen/ueber-uns"
+      },
+      "quellen": [
+        {
+          "url": "https://www.tschopp.swiss/unternehmen/ueber-uns",
+          "geprueft_am": "2026-09-18",
+          "beobachtet": [
+            "Produkte und Mengen",
+            "Schweizer Rundholz",
+            "Adresse"
+          ]
+        }
+      ],
+      "unbekannt": [
+        "Nutzungsbereich der Zertifikate",
+        "Rohholz-Kanton"
+      ],
+      "hinweis": "Schalungsplatten für Beton sind kein Bauteil des Hausschnitts. Der Betrieb ist hier als Beispiel für belegte Schweizer Rohstoffbindung erfasst. Eine in der Fachpresse verbreitete Angabe zu einem Beschaffungsradius von rund 100 km liess sich auf der Herstellerseite nicht bestätigen.",
+      "typen_v2": [],
+      "herkunft_stufe": "schweiz",
+      "verarbeitung": [
+        "saegen",
+        "pressen"
+      ],
+      "verarbeitung_beleg": "Werkstandort-Pilot: Sägewerk und Schalungsplattenwerk am Standort"
+    },
+    {
+      "id": "her-swisskrono-menznau",
+      "company": "SWISS KRONO AG",
+      "rolle": "Hersteller",
+      "rolle_beleg": "Eigener Produktionsstandort Menznau mit Jahresmengen je Produktlinie.",
+      "site": {
+        "street": null,
+        "postal_code": "6122",
+        "locality": "Menznau",
+        "canton": "LU",
+        "country": "CH",
+        "lat": 47.083,
+        "lon": 8.035,
+        "coordinate_status": "Näherung Gemeindeebene, nicht amtlich"
+      },
+      "produktgruppen": [
+        "pg-spanplatte-osb-mdf"
+      ],
+      "produkte_beleg": "400'000 m³ Spanplatten, 225'000 m³ MDF/HDF, 17,5 Mio. m² Laminatboden, imprägniertes Papier und lackierte Platten pro Jahr. Laminatboden ist kein Parkett und wird hier bewusst nicht zur Produktgruppe Parkett gezählt.",
+      "schweizer_holz": {
+        "aussage": "«Mit einem Anteil von über 95 % Schweizer Holz, das am Produktionsstandort Menznau LU verarbeitet wird, verwendet die SWISS KRONO AG mit Stolz das Gütesiegel ‹SWISS MADE›».",
+        "geltung": "Anteil am verarbeiteten Holz des Standorts, keine Aussage je Artikel",
+        "quelle": "https://www.swisskrono.com/ch-de/ueber-uns/swiss-krono-schweiz/standort-menznau/"
+      },
+      "quellen": [
+        {
+          "url": "https://www.swisskrono.com/ch-de/ueber-uns/swiss-krono-schweiz/standort-menznau/",
+          "geprueft_am": "2026-09-18",
+          "beobachtet": [
+            "Produktlinien und Mengen",
+            "Anteil über 95 % Schweizer Holz"
+          ]
+        }
+      ],
+      "unbekannt": [
+        "Anteil je Artikel",
+        "Rohholz-Kanton",
+        "Label Schweizer Holz für einzelne Platten"
+      ],
+      "hinweis": "Im Gespräch vom 18.09.2026 wurde gefragt, woher die Spanplatte einer Schweizer Küche stammt. Dieser Betrieb ist ein Beispiel dafür, dass die Herstellerangabe existiert, im Verkauf aber selten weitergegeben wird.",
+      "typen_v2": [
+        "spanplatte",
+        "osb",
+        "faserplatte"
+      ],
+      "herkunft_stufe": "schweiz",
+      "verarbeitung": [
+        "pressen"
+      ],
+      "verarbeitung_beleg": "Herstellerseite: Plattenproduktion am Standort Menznau"
+    },
+    {
+      "id": "her-lignatur-waldstatt",
+      "company": "Lignatur AG",
+      "rolle": "Hersteller",
+      "rolle_beleg": "Eigene Produktion von Decken- und Dachelementen am Sitz in Waldstatt.",
+      "site": {
+        "street": "Herisauerstrasse 30",
+        "postal_code": "9104",
+        "locality": "Waldstatt",
+        "canton": "AR",
+        "country": "CH",
+        "lat": 47.36,
+        "lon": 9.283,
+        "coordinate_status": "Näherung Gemeindeebene, nicht amtlich"
+      },
+      "produktgruppen": [
+        "pg-deckenelement"
+      ],
+      "produkte_beleg": "Flächenelement LFE, Kastenelement LKE, LIGNATUR easy, Akustikvarianten; Angaben zu Feuerwiderstand REI60/REI90.",
+      "schweizer_holz": {
+        "aussage": "Auf der geprüften Startseite steht keine Herkunftsangabe zum Holz.",
+        "geltung": "keine Aussage",
+        "quelle": "https://www.lignatur.ch"
+      },
+      "quellen": [
+        {
+          "url": "https://www.lignatur.ch",
+          "geprueft_am": "2026-09-18",
+          "beobachtet": [
+            "Produkte",
+            "Adresse",
+            "Konfigurator"
+          ]
+        }
+      ],
+      "unbekannt": [
+        "Holzherkunft",
+        "Label",
+        "Holzart je Element"
+      ],
+      "typen_v2": [
+        "brettstapel_element"
+      ],
+      "herkunft_stufe": "keine_aussage",
+      "verarbeitung": [
+        "verleimen"
+      ],
+      "verarbeitung_beleg": "Herstellerseite: eigene Produktion verleimter Decken- und Dachelemente"
+    },
+    {
+      "id": "her-fagus-lesbreuleux",
+      "company": "Fagus Suisse SA",
+      "rolle": "Hersteller",
+      "rolle_beleg": "Produktion von Stabschichtholz aus Buche am Firmensitz.",
+      "site": {
+        "street": "Grand'Rue 21",
+        "postal_code": "2345",
+        "locality": "Les Breuleux",
+        "canton": "JU",
+        "country": "CH",
+        "lat": 47.218,
+        "lon": 6.994,
+        "coordinate_status": "Näherung Gemeindeebene, nicht amtlich"
+      },
+      "produktgruppen": [
+        "pg-stabschichtholz-buche"
+      ],
+      "produkte_beleg": "Fagus StabBuche, Stabschichtholzträger und -stützen.",
+      "schweizer_holz": {
+        "aussage": "Ausschreibungstext nennt Herstellung aus Schweizer Buchenholz mit Label Schweizer Holz; das Anbieterverzeichnis führt den Betrieb mit Gesamtproduktion.",
+        "geltung": "Produktlinie und Betrieb; kein Nachweis für ein Lieferlos",
+        "quelle": "daten/beispiele_schweizer_holz_2026-09-16.csv, Datensatz SH-2026-001"
+      },
+      "quellen": [
+        {
+          "url": "https://fagussuisse.ch/kontakt/",
+          "geprueft_am": "2026-09-18",
+          "beobachtet": [
+            "Adresse Grand'Rue 21, 2345 Les Breuleux",
+            "Firmensitz als Produktionsort genannt"
+          ]
+        },
+        {
+          "url": "https://fagussuisse.ch/service/faq/",
+          "geprueft_am": "2026-09-16",
+          "beobachtet": [
+            "100 % Schweizer Holz als Einkaufspraxis"
+          ]
+        }
+      ],
+      "unbekannt": [
+        "Rohholz-Kanton",
+        "Charge"
+      ],
+      "typen_v2": [
+        "stabschichtholz"
+      ],
+      "herkunft_stufe": "schweiz",
+      "verarbeitung": [
+        "verleimen"
+      ],
+      "verarbeitung_beleg": "Herstellerseite: Produktion von Stabschichtholz am Firmensitz"
+    },
+    {
+      "id": "her-lindner-wattwil",
+      "company": "Lindner Suisse GmbH",
+      "rolle": "Hersteller",
+      "rolle_beleg": "Produktspezifikation zur Schweizer Holzwolle mit Herkunftsdeklaration.",
+      "site": {
+        "street": null,
+        "postal_code": "9630",
+        "locality": "Wattwil",
+        "canton": "SG",
+        "country": "CH",
+        "lat": 47.298,
+        "lon": 9.086,
+        "coordinate_status": "Näherung Gemeindeebene, nicht amtlich"
+      },
+      "produktgruppen": [
+        "pg-holzwolle-leichtbauplatte"
+      ],
+      "produkte_beleg": "Schweizer Holzwolle Standard.",
+      "schweizer_holz": {
+        "aussage": "Produktspezifikation nennt Rohholz aus Schweizer Wäldern und eine Herkunftsdeklaration nach Label Schweizer Holz.",
+        "geltung": "Produktlinie; Verzeichnis führt den Betrieb mit Gesamtproduktion",
+        "quelle": "daten/beispiele_schweizer_holz_2026-09-16.csv, Datensatz SH-2026-003"
+      },
+      "quellen": [
+        {
+          "url": "https://www.lignum.ch/files/images/Downloads_deutsch/Schweizer_Holzwolle_Standard.pdf",
+          "geprueft_am": "2026-09-16",
+          "beobachtet": [
+            "Herkunftsdeklaration",
+            "Produktspezifikation"
+          ]
+        }
+      ],
+      "unbekannt": [
+        "Produktionsort des Artikels",
+        "Rohholz-Kanton",
+        "Charge"
+      ],
+      "typen_v2": [
+        "holzwolleplatte"
+      ],
+      "herkunft_stufe": "schweiz",
+      "verarbeitung": [],
+      "verarbeitung_beleg": "Produktion in der Schweiz ist belegt, die einzelnen Verarbeitungsstufen sind auf der geprüften Seite nicht ausgewiesen"
+    },
+    {
+      "id": "her-lignatherm",
+      "company": "Lignatherm AG",
+      "rolle": "Hersteller",
+      "rolle_beleg": "Eigene Produktlinie druckfester Holzfaserdämmplatten; Vertrieb und Produktseite über Schilliger Holz.",
+      "site": {
+        "street": null,
+        "postal_code": null,
+        "locality": null,
+        "canton": null,
+        "country": "CH",
+        "lat": null,
+        "lon": null,
+        "coordinate_status": "kein geprüfter Standort; Herstellerangabe nennt nur Zentralschweiz",
+        "hinweis": "Ohne geprüften Standort erscheint dieser Eintrag im Umkreisfilter nicht."
+      },
+      "produktgruppen": [
+        "pg-holzfaserdaemmplatte"
+      ],
+      "produkte_beleg": "Lignatherm 140/180, druckfeste Holzfaserdämmplatte.",
+      "schweizer_holz": {
+        "aussage": "Herstellerseite beschreibt Schweizer Holz aus Schweizer Produktion; Anbieterverzeichnis führt Lignatherm AG mit Gesamtproduktion, gültig bis 12.05.2031.",
+        "geltung": "Produktlinie und Betrieb",
+        "quelle": "daten/beispiele_schweizer_holz_2026-09-16.csv, Datensatz SH-2026-002"
+      },
+      "quellen": [
+        {
+          "url": "https://www.schilliger.ch/lignatherm/",
+          "geprueft_am": "2026-09-16",
+          "beobachtet": [
+            "Produktlinie",
+            "Aussage zu Schweizer Holz"
+          ]
+        }
+      ],
+      "unbekannt": [
+        "Werkstandort",
+        "Rohholz-Kanton",
+        "Charge"
+      ],
+      "typen_v2": [
+        "holzfaserdammplatte"
+      ],
+      "herkunft_stufe": "schweiz",
+      "verarbeitung": [
+        "pressen"
+      ],
+      "verarbeitung_beleg": "Herstellerseite: eigene Produktlinie druckfester Holzfaserdämmplatten"
+    },
+    {
+      "id": "her-bauwerk-stmargrethen",
+      "company": "Bauwerk Parkett AG",
+      "rolle": "Hersteller",
+      "rolle_beleg": "Eigene Produktionsseite: über 60 % des Sortiments werden am Schweizer Hauptsitz gefertigt.",
+      "site": {
+        "street": null,
+        "postal_code": "9430",
+        "locality": "St. Margrethen",
+        "canton": "SG",
+        "country": "CH",
+        "lat": 47.453,
+        "lon": 9.637,
+        "coordinate_status": "Näherung Gemeindeebene, nicht amtlich",
+        "hinweis": "Der Ort St. Margrethen stammt aus Drittquellen; die geprüfte Herstellerseite nennt nur «Schweiz». Adresse deshalb nicht bestätigt."
+      },
+      "produktgruppen": [
+        "pg-parkett"
+      ],
+      "produkte_beleg": "Mehrschichtparkett in verschiedenen Holzarten; weitere Werke laut Drittquellen in Litauen und Kroatien.",
+      "schweizer_holz": {
+        "aussage": "Die geprüfte Produktionsseite macht keine Angabe zur Herkunft des Holzes.",
+        "geltung": "keine Aussage",
+        "quelle": "https://www.bauwerk-parkett.com/en/production"
+      },
+      "quellen": [
+        {
+          "url": "https://www.bauwerk-parkett.com/en/production",
+          "geprueft_am": "2026-09-18",
+          "beobachtet": [
+            "über 60 % Fertigung am Schweizer Hauptsitz",
+            "keine Herkunftsangabe zum Holz"
+          ]
+        }
+      ],
+      "unbekannt": [
+        "Adresse",
+        "Holzherkunft",
+        "welche Artikel in der Schweiz gefertigt werden"
+      ],
+      "hinweis": "Gutes Beispiel für die Kernfrage des Projekts: Der Produktionsanteil ist publiziert, die Holzherkunft nicht.",
+      "typen_v2": [],
+      "herkunft_stufe": "keine_aussage",
+      "verarbeitung": [],
+      "verarbeitung_beleg": "Fertigung am Schweizer Hauptsitz ist belegt, die einzelnen Verarbeitungsstufen nicht"
+    },
+    {
+      "id": "her-kueng-alpnach",
+      "company": "Küng Holzbau AG",
+      "rolle": "Hersteller",
+      "rolle_beleg": "Eigenes Sägewerk und eigene Produktion. Die Herstellerseite führt Sägewerk, Wertschöpfungskette, Holzbau und Schreinerei als eigene Bereiche.",
+      "site": {
+        "street": "Chilcherlistrasse 4",
+        "postal_code": "6055",
+        "locality": "Alpnach Dorf",
+        "canton": "OW",
+        "country": "CH",
+        "lat": 46.9422,
+        "lon": 8.279,
+        "coordinate_status": "Amtliche Adresskoordinate aus der Ortssuche von swisstopo, geprüft am 21.09.2026"
+      },
+      "produktgruppen": [
+        "pg-unterlagsboden-trocken",
+        "pg-massivholzdiele",
+        "pg-deckenelement"
+      ],
+      "produkte_beleg": "Lignotherm, nach Herstellerangabe «der erste pure Holz-Unterlagsboden für Bodenheizungen» aus reinem Buchenholz, gehobelt und gefräst, zwischen Fichtenleisten eingeschoben, Trockenbau-Montage ohne Trocknungszeiten. Dazu Massivholzböden, Holzpur-Deckenelemente als verdübelte Brettstapel ohne Klebstoff und Holzpur-Wandelemente.",
+      "schweizer_holz": {
+        "aussage": "Für die Wandelemente nennt die Herstellerseite Weisstannen und Fichten aus der Region, für die Massivholzböden Bretter zu 100 Prozent aus ausgewählten Bäumen der Region. Für Lignotherm steht keine Herkunftsangabe zum Buchenholz.",
+        "geltung": "Wandelemente und Massivholzböden, nicht das gesamte Sortiment und ausdrücklich nicht Lignotherm",
+        "quelle": "https://www.kueng-holz.ch/holzpur/unsere-produkte/"
+      },
+      "herkunft_stufe": "schweiz",
+      "verarbeitung": [
+        "saegen",
+        "hobeln"
+      ],
+      "verarbeitung_beleg": "Herstellerseite: eigenes Sägewerk; Lignotherm wird passgenau gehobelt und gefräst. Verleimen ist ausdrücklich nicht Teil des Verfahrens, die Elemente sind verdübelt und klebstofffrei.",
+      "quellen": [
+        {
+          "url": "https://www.kueng-holz.ch/holzpur/unsere-produkte/",
+          "geprueft_am": "2026-09-21",
+          "beobachtet": [
+            "Lignotherm als Holz-Unterlagsboden aus Buchenholz mit Trockenbau-Montage",
+            "Massivholzböden aus Holz der Region",
+            "Holzpur-Wand- und Deckenelemente",
+            "Adresse Chilcherlistrasse 4, 6055 Alpnach Dorf"
+          ]
+        },
+        {
+          "url": "https://www.kueng-holz.ch/wp-content/uploads/2025/09/Kueng_Lignotherm_A4_WEB-1.pdf",
+          "geprueft_am": "2026-09-21",
+          "beobachtet": [
+            "Broschüre mit dem Titel «LIGNOTHERM Holzboden Heizsystem»"
+          ]
+        }
+      ],
+      "unbekannt": [
+        "Herkunft des Buchenholzes für Lignotherm",
+        "Rohholz-Kanton",
+        "Lieferfähigkeit und Kapazität"
+      ],
+      "korrektur": "Aufgenommen am 21.09.2026 auf Hinweis von Sebastian, der den Betrieb kennt. Dieser Eintrag widerlegt die zuvor dokumentierte Lücke, für den Trockenunterlagsboden gebe es keinen Schweizer Hersteller. Die Lücke war ein Fehler der Recherche vom 18.09.2026, nicht ein Befund über den Markt.",
+      "nicht_verwechseln": "Küng Holzbau AG in Alpnach OW ist nicht die Küng Platten AG, deren Shopartikel im Handelsbestand dieses Projekts liegen."
+    }
+  ],
+  "luecken": [
+    {
+      "produktgruppe": "pg-holzfaserdaemmplatte",
+      "befund": "Das frühere Pavatex-Werk in Cham wurde laut Lignum-Meldung 2019 geschlossen. In dieser Stichprobe bleibt Lignatherm die einzige belegte Schweizer Produktlinie.",
+      "bedeutung": "Die Auswahl an in der Schweiz produzierter Holzfaserdämmung ist klein; das ist eine Entwurfsinformation.",
+      "quelle": "https://www.lignum.ch/auf_einen_klick/news/lignum_journal_holz_news_schweiz/news_detail/pavatex-will-werk-in-cham-schliessen"
+    },
+    {
+      "produktgruppe": "pg-fenster-holz",
+      "befund": "Fenster- und Türenhersteller wurden in dieser ersten Stichprobe nicht recherchiert.",
+      "bedeutung": "Die Bauteile Fenster und Tür bleiben im Prototyp bewusst ohne Produkte, statt sie mit ungeprüften Angaben zu füllen."
+    },
+    {
+      "produktgruppe": "pg-innentuer",
+      "befund": "Nicht recherchiert; siehe oben."
+    },
+    {
+      "produktgruppe": "pg-dreischichtplatte",
+      "befund": "Eine dritte Quelle nannte einen weiteren Hersteller von Dreischichtplatten aus 100 % Schweizer Holz. Die Website liess sich am 18.09.2026 wegen eines fehlerhaften TLS-Zertifikats nicht prüfen und wurde deshalb nicht aufgenommen.",
+      "bedeutung": "Auch technische Mängel der Herstellerseiten sind ein Befund zur Datenlage."
+    }
+  ],
+  "klassierung": {
+    "herkunft_stufe": {
+      "schweiz": "Schweizer Holz ist ausdrücklich ausgewiesen; die Geltung steht je Betrieb dabei und ist oft auf eine Produktlinie beschränkt.",
+      "schweiz_und_europa": "Mehrere Herkunftsländer sind ausgewiesen, zum Beispiel Schweiz und angrenzendes Ausland.",
+      "unklar": "Es gibt eine Aussage oder ein Zertifikat, der Geltungsbereich ist aber nicht sichtbar.",
+      "keine_aussage": "Auf den geprüften Seiten steht keine Angabe zur Holzherkunft.",
+      "regel": "Abgeleitet aus der bereits erfassten Aussage und ihrer Geltung. Keine eigene Prüfung der Herkunft, keine Aussage über ein Lieferlos."
+    },
+    "verarbeitung": {
+      "saegen": "Rundholzeinschnitt oder Sägewerk am Standort",
+      "trocknen": "Technische Trocknung am Standort",
+      "hobeln": "Hobelwerk oder Oberflächenbearbeitung am Standort",
+      "verleimen": "Verleimte Produkte wie Brettschichtholz, Brettsperrholz, Stabschichtholz oder Elemente",
+      "pressen": "Platten- und Faserwerkstoffe aus Spänen, Fasern oder Furnieren",
+      "regel": "Nur öffentlich belegte Stufen. Eine leere Liste heisst «nicht ausgewiesen», nicht «findet nicht statt». Die Angabe beschreibt den Betrieb, nicht ein einzelnes Produkt.",
+      "hintergrund": "Pius Renggli im Gespräch vom 18.09.2026: «Ich möchte Wertschöpfung da haben oder nicht.» Rundholz weit zu fahren sei uninteressant, weil darauf keine Wertschöpfung liege; eine Schalung aus Österreich könne dagegen Wertschöpfung tragen."
+    }
+  },
+  "korrekturen": [
+    {
+      "datum": "2026-09-21",
+      "betrifft": "pg-unterlagsboden-trocken",
+      "vorher": "In der Stichprobe wurde kein Schweizer Hersteller eines Trockenunterlagsbodens gefunden, die Schicht blieb im Hausschnitt leer.",
+      "nachher": "Küng Holzbau AG in Alpnach OW stellt mit Lignotherm einen Holz-Unterlagsboden aus Buchenholz für Bodenheizungen her, in Trockenbau-Montage.",
+      "anlass": "Hinweis von Sebastian am 21.09.2026, danach an der Herstellerseite geprüft.",
+      "lehre": "Eine Lücke aus einer kleinen Stichprobe ist eine Aussage über die Stichprobe und über die eigene Suche, nicht über den Markt. Sie gehört entsprechend vorsichtig formuliert."
+    }
+  ]
+}

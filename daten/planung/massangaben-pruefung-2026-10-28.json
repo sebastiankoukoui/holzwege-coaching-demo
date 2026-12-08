@@ -1,0 +1,14 @@
+{
+  "checked_on": "2026-10-28",
+  "scope": "Strukturprüfung des gesamten gespeicherten Bestands; keine Behauptung einer vollständigen Quellen-Nachrecherche.",
+  "products": 3562,
+  "statuses": {
+    "cover_width_documented": 383,
+    "documented": 2214,
+    "profile_dimensions": 4,
+    "custom_section": 1,
+    "unassigned_form": 406,
+    "needs_source_review": 448,
+    "family_requires_execution": 106
+  }
+}

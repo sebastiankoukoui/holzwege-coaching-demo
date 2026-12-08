@@ -1,0 +1,552 @@
+{
+  "version": 1,
+  "checked_on": "2026-10-28",
+  "note": "Einzelne Tabellenzeilen, keine Übertragung einer Webseiten-/Dokumentherkunft auf andere Abschnitte. Stabile bestehende IDs bleiben erhalten.",
+  "sources": {
+    "blumer-katalog": {
+      "url": "https://www.blumer-lehmann.com/dam/Holzindustrie/Dokumente/Produktekatalog/traufbretter-katalog-blumer-lehmann.pdf",
+      "sha256": "68419d5f1809a93b0f1be01c0c4ec6ad3975cee5e27a8bc8c21437eee001f000",
+      "pdf_page": 1,
+      "printed_pages": [
+        20,
+        21
+      ]
+    }
+  },
+  "products": {
+    "blumer-katalog:05008e6107d25dd9": {
+      "source_id": "blumer-katalog",
+      "expected_source_row": "40 mm 60 mm C24 kalibriert gefräst 5.00 m 288 lagerhaltig",
+      "patch": {
+        "source_header": "DOPPELLATTEN FICHTE (CH), C24, KALIBRIERT GEFRÄST",
+        "catalogue_section": "Doppellatte",
+        "facts_checked_on": "2026-10-28",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "section_form": "rectangular",
+        "width_mm": 60.0,
+        "dimension_evidence": {
+          "width_mm": {
+            "source_field": "Deckbreite",
+            "value_mm": 60.0,
+            "interpretation": "Querschnittsbreite der ungefalzten, kalibrierten Doppellatte; nur für diese einzeln geprüfte Zeile übernommen"
+          }
+        },
+        "product_description": "Fichte (CH), C24, technisch getrocknet (KD), kalibriert gefräst und gekappt. Eigene Querschnittsausführung; die Suchgruppe Latten ist keine Zusicherung für eine konkrete Bauanwendung.",
+        "reviewed_basis": "Einzeln geprüfte Katalogzeile im Abschnitt DOPPELLATTEN FICHTE (CH), C24, KALIBRIERT GEFRÄST"
+      }
+    },
+    "blumer-katalog:1175bbe5ec78517f": {
+      "source_id": "blumer-katalog",
+      "expected_source_row": "22 mm 200 mm B/C geschliffen 5.00 m – innert 1–2 Woche",
+      "patch": {
+        "source_header": "ORT- UND STIRNBRETTER FICHTE (EU), B/C",
+        "catalogue_section": "Ort- und Stirnbrett",
+        "facts_checked_on": "2026-10-28",
+        "family": "Ort- und Stirnbrett aus Massivholzplatte",
+        "origin_region": "EU",
+        "origin_countries": [],
+        "origin_status": "Produktbezogene Anbieterangabe (Region)",
+        "origin_context": "Diese sechs Katalogausführungen sind im Abschnitt Ort-/Stirnbretter als EU deklariert. EU benennt eine Region, kein einzelnes Herkunftsland. Die allgemeinere Webseitenangabe CH wird nicht als Artikelbeleg auf diese Zeile übertragen.",
+        "origin_claims": [
+          {
+            "region": "EU",
+            "evidence": "Abschnittsüberschrift ORT- UND STIRNBRETTER FICHTE (EU), B/C",
+            "scope": "Die konkrete Tabellenzeile im Katalogabschnitt, nicht das gesamte Dokument oder Websortiment",
+            "source_id": "blumer-katalog",
+            "locator": "Druckseite 20, Zeile 20"
+          }
+        ],
+        "context_origin_claims": [
+          {
+            "evidence": "Stirn- und Ortbretter aus Schweizer Fichte",
+            "locator": "Absatz Stirn-/Ortbretter",
+            "region": "CH",
+            "scope": "Produktgruppe",
+            "source_id": "blumer-web"
+          }
+        ],
+        "material_construction": "Aus Massivholzplatten zugeschnitten; AW100 verleimt",
+        "execution_options": [
+          "Angeschrägt inkl. Nut auf Wunsch"
+        ],
+        "product_description": "Aus Massivholzplatten, geschliffen, AW100 verleimt und gekappt. Angeschrägt inkl. Nut auf Wunsch erhältlich; keine standardmässige Neigung oder Nut erfasst.",
+        "reviewed_type_ids": [
+          "schalungsbrett"
+        ],
+        "reviewed_kind": "board",
+        "additional_source_ids": [
+          "blumer-web"
+        ],
+        "reviewed_basis": "Einzeln geprüfte Katalogzeile im Abschnitt ORT- UND STIRNBRETTER FICHTE (EU), B/C"
+      }
+    },
+    "blumer-katalog:24adaf3797de5f04": {
+      "source_id": "blumer-katalog",
+      "expected_source_row": "27 mm 200 mm B/C geschliffen 5.00 m – innert 1–2 Woche",
+      "patch": {
+        "source_header": "ORT- UND STIRNBRETTER FICHTE (EU), B/C",
+        "catalogue_section": "Ort- und Stirnbrett",
+        "facts_checked_on": "2026-10-28",
+        "family": "Ort- und Stirnbrett aus Massivholzplatte",
+        "origin_region": "EU",
+        "origin_countries": [],
+        "origin_status": "Produktbezogene Anbieterangabe (Region)",
+        "origin_context": "Diese sechs Katalogausführungen sind im Abschnitt Ort-/Stirnbretter als EU deklariert. EU benennt eine Region, kein einzelnes Herkunftsland. Die allgemeinere Webseitenangabe CH wird nicht als Artikelbeleg auf diese Zeile übertragen.",
+        "origin_claims": [
+          {
+            "region": "EU",
+            "evidence": "Abschnittsüberschrift ORT- UND STIRNBRETTER FICHTE (EU), B/C",
+            "scope": "Die konkrete Tabellenzeile im Katalogabschnitt, nicht das gesamte Dokument oder Websortiment",
+            "source_id": "blumer-katalog",
+            "locator": "Druckseite 20, Zeile 22"
+          }
+        ],
+        "context_origin_claims": [
+          {
+            "evidence": "Stirn- und Ortbretter aus Schweizer Fichte",
+            "locator": "Absatz Stirn-/Ortbretter",
+            "region": "CH",
+            "scope": "Produktgruppe",
+            "source_id": "blumer-web"
+          }
+        ],
+        "material_construction": "Aus Massivholzplatten zugeschnitten; AW100 verleimt",
+        "execution_options": [
+          "Angeschrägt inkl. Nut auf Wunsch"
+        ],
+        "product_description": "Aus Massivholzplatten, geschliffen, AW100 verleimt und gekappt. Angeschrägt inkl. Nut auf Wunsch erhältlich; keine standardmässige Neigung oder Nut erfasst.",
+        "reviewed_type_ids": [
+          "schalungsbrett"
+        ],
+        "reviewed_kind": "board",
+        "additional_source_ids": [
+          "blumer-web"
+        ],
+        "reviewed_basis": "Einzeln geprüfte Katalogzeile im Abschnitt ORT- UND STIRNBRETTER FICHTE (EU), B/C"
+      }
+    },
+    "blumer-katalog:26a2b939300ecf93": {
+      "source_id": "blumer-katalog",
+      "expected_source_row": "27 mm 240 mm B/C geschliffen 5.00 m – innert 1–2 Woche",
+      "patch": {
+        "source_header": "ORT- UND STIRNBRETTER FICHTE (EU), B/C",
+        "catalogue_section": "Ort- und Stirnbrett",
+        "facts_checked_on": "2026-10-28",
+        "family": "Ort- und Stirnbrett aus Massivholzplatte",
+        "origin_region": "EU",
+        "origin_countries": [],
+        "origin_status": "Produktbezogene Anbieterangabe (Region)",
+        "origin_context": "Diese sechs Katalogausführungen sind im Abschnitt Ort-/Stirnbretter als EU deklariert. EU benennt eine Region, kein einzelnes Herkunftsland. Die allgemeinere Webseitenangabe CH wird nicht als Artikelbeleg auf diese Zeile übertragen.",
+        "origin_claims": [
+          {
+            "region": "EU",
+            "evidence": "Abschnittsüberschrift ORT- UND STIRNBRETTER FICHTE (EU), B/C",
+            "scope": "Die konkrete Tabellenzeile im Katalogabschnitt, nicht das gesamte Dokument oder Websortiment",
+            "source_id": "blumer-katalog",
+            "locator": "Druckseite 20, Zeile 23"
+          }
+        ],
+        "context_origin_claims": [
+          {
+            "evidence": "Stirn- und Ortbretter aus Schweizer Fichte",
+            "locator": "Absatz Stirn-/Ortbretter",
+            "region": "CH",
+            "scope": "Produktgruppe",
+            "source_id": "blumer-web"
+          }
+        ],
+        "material_construction": "Aus Massivholzplatten zugeschnitten; AW100 verleimt",
+        "execution_options": [
+          "Angeschrägt inkl. Nut auf Wunsch"
+        ],
+        "product_description": "Aus Massivholzplatten, geschliffen, AW100 verleimt und gekappt. Angeschrägt inkl. Nut auf Wunsch erhältlich; keine standardmässige Neigung oder Nut erfasst.",
+        "reviewed_type_ids": [
+          "schalungsbrett"
+        ],
+        "reviewed_kind": "board",
+        "additional_source_ids": [
+          "blumer-web"
+        ],
+        "reviewed_basis": "Einzeln geprüfte Katalogzeile im Abschnitt ORT- UND STIRNBRETTER FICHTE (EU), B/C"
+      }
+    },
+    "blumer-katalog:2b3e0acc9fd25368": {
+      "source_id": "blumer-katalog",
+      "expected_source_row": "22 mm 180 mm B/C geschliffen 5.00 m – innert 1–2 Woche",
+      "patch": {
+        "source_header": "ORT- UND STIRNBRETTER FICHTE (EU), B/C",
+        "catalogue_section": "Ort- und Stirnbrett",
+        "facts_checked_on": "2026-10-28",
+        "family": "Ort- und Stirnbrett aus Massivholzplatte",
+        "origin_region": "EU",
+        "origin_countries": [],
+        "origin_status": "Produktbezogene Anbieterangabe (Region)",
+        "origin_context": "Diese sechs Katalogausführungen sind im Abschnitt Ort-/Stirnbretter als EU deklariert. EU benennt eine Region, kein einzelnes Herkunftsland. Die allgemeinere Webseitenangabe CH wird nicht als Artikelbeleg auf diese Zeile übertragen.",
+        "origin_claims": [
+          {
+            "region": "EU",
+            "evidence": "Abschnittsüberschrift ORT- UND STIRNBRETTER FICHTE (EU), B/C",
+            "scope": "Die konkrete Tabellenzeile im Katalogabschnitt, nicht das gesamte Dokument oder Websortiment",
+            "source_id": "blumer-katalog",
+            "locator": "Druckseite 20, Zeile 19"
+          }
+        ],
+        "context_origin_claims": [
+          {
+            "evidence": "Stirn- und Ortbretter aus Schweizer Fichte",
+            "locator": "Absatz Stirn-/Ortbretter",
+            "region": "CH",
+            "scope": "Produktgruppe",
+            "source_id": "blumer-web"
+          }
+        ],
+        "material_construction": "Aus Massivholzplatten zugeschnitten; AW100 verleimt",
+        "execution_options": [
+          "Angeschrägt inkl. Nut auf Wunsch"
+        ],
+        "product_description": "Aus Massivholzplatten, geschliffen, AW100 verleimt und gekappt. Angeschrägt inkl. Nut auf Wunsch erhältlich; keine standardmässige Neigung oder Nut erfasst.",
+        "reviewed_type_ids": [
+          "schalungsbrett"
+        ],
+        "reviewed_kind": "board",
+        "additional_source_ids": [
+          "blumer-web"
+        ],
+        "reviewed_basis": "Einzeln geprüfte Katalogzeile im Abschnitt ORT- UND STIRNBRETTER FICHTE (EU), B/C"
+      }
+    },
+    "blumer-katalog:44a43f6ff77c82a1": {
+      "source_id": "blumer-katalog",
+      "expected_source_row": "30 mm 60 mm C24 kalibriert gefräst 5.00 m 384 lagerhaltig",
+      "patch": {
+        "source_header": "DOPPELLATTEN FICHTE (CH), C24, KALIBRIERT GEFRÄST",
+        "catalogue_section": "Doppellatte",
+        "facts_checked_on": "2026-10-28",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "section_form": "rectangular",
+        "width_mm": 60.0,
+        "dimension_evidence": {
+          "width_mm": {
+            "source_field": "Deckbreite",
+            "value_mm": 60.0,
+            "interpretation": "Querschnittsbreite der ungefalzten, kalibrierten Doppellatte; nur für diese einzeln geprüfte Zeile übernommen"
+          }
+        },
+        "product_description": "Fichte (CH), C24, technisch getrocknet (KD), kalibriert gefräst und gekappt. Eigene Querschnittsausführung; die Suchgruppe Latten ist keine Zusicherung für eine konkrete Bauanwendung.",
+        "reviewed_basis": "Einzeln geprüfte Katalogzeile im Abschnitt DOPPELLATTEN FICHTE (CH), C24, KALIBRIERT GEFRÄST"
+      }
+    },
+    "blumer-katalog:52fd94385c04c3ef": {
+      "source_id": "blumer-katalog",
+      "expected_source_row": "30–50 mm 140 mm C24 sägeroh 5.00 m 98 lagerhaltig",
+      "patch": {
+        "source_header": "TRAUFBRETTER FICHTE/TANNE (CH), C24, SÄGEROH",
+        "catalogue_section": "Traufbrett",
+        "facts_checked_on": "2026-10-28",
+        "reviewed_type_ids": [
+          "schalungsbrett"
+        ],
+        "reviewed_kind": "board",
+        "section_form": "tapered",
+        "product_description": "Fichte/Tanne (CH), C24, sägeroh, technisch getrocknet (KD), konisch und gekappt. 30 und 50 mm sind die beiden Kantenstärken desselben Bretts, kein Bereich frei wählbarer konstanter Dicken.",
+        "reviewed_basis": "Einzeln geprüfte Katalogzeile im Abschnitt TRAUFBRETTER FICHTE/TANNE (CH), C24, SÄGEROH"
+      }
+    },
+    "blumer-katalog:533b8f7650528b45": {
+      "source_id": "blumer-katalog",
+      "expected_source_row": "50 mm 60 mm C24 kalibriert gefräst 5.00 m 224 lagerhaltig",
+      "patch": {
+        "source_header": "DOPPELLATTEN FICHTE (CH), C24, KALIBRIERT GEFRÄST",
+        "catalogue_section": "Doppellatte",
+        "facts_checked_on": "2026-10-28",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "section_form": "rectangular",
+        "width_mm": 60.0,
+        "dimension_evidence": {
+          "width_mm": {
+            "source_field": "Deckbreite",
+            "value_mm": 60.0,
+            "interpretation": "Querschnittsbreite der ungefalzten, kalibrierten Doppellatte; nur für diese einzeln geprüfte Zeile übernommen"
+          }
+        },
+        "product_description": "Fichte (CH), C24, technisch getrocknet (KD), kalibriert gefräst und gekappt. Eigene Querschnittsausführung; die Suchgruppe Latten ist keine Zusicherung für eine konkrete Bauanwendung.",
+        "reviewed_basis": "Einzeln geprüfte Katalogzeile im Abschnitt DOPPELLATTEN FICHTE (CH), C24, KALIBRIERT GEFRÄST"
+      }
+    },
+    "blumer-katalog:6eda9e43bc9d0dcb": {
+      "source_id": "blumer-katalog",
+      "expected_source_row": "60 mm 80 mm C24 kalibriert gefräst 5.00 m 144 lagerhaltig",
+      "patch": {
+        "source_header": "DOPPELLATTEN FICHTE (CH), C24, KALIBRIERT GEFRÄST",
+        "catalogue_section": "Doppellatte",
+        "facts_checked_on": "2026-10-28",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "section_form": "rectangular",
+        "width_mm": 80.0,
+        "dimension_evidence": {
+          "width_mm": {
+            "source_field": "Deckbreite",
+            "value_mm": 80.0,
+            "interpretation": "Querschnittsbreite der ungefalzten, kalibrierten Doppellatte; nur für diese einzeln geprüfte Zeile übernommen"
+          }
+        },
+        "product_description": "Fichte (CH), C24, technisch getrocknet (KD), kalibriert gefräst und gekappt. Eigene Querschnittsausführung; die Suchgruppe Latten ist keine Zusicherung für eine konkrete Bauanwendung.",
+        "reviewed_basis": "Einzeln geprüfte Katalogzeile im Abschnitt DOPPELLATTEN FICHTE (CH), C24, KALIBRIERT GEFRÄST"
+      }
+    },
+    "blumer-katalog:78bd604d397f835c": {
+      "source_id": "blumer-katalog",
+      "expected_source_row": "45 mm 50 mm C24 kalibriert gefräst 5.00 m 320 lagerhaltig",
+      "patch": {
+        "source_header": "DOPPELLATTEN FICHTE (CH), C24, KALIBRIERT GEFRÄST",
+        "catalogue_section": "Doppellatte",
+        "facts_checked_on": "2026-10-28",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "section_form": "rectangular",
+        "width_mm": 50.0,
+        "dimension_evidence": {
+          "width_mm": {
+            "source_field": "Deckbreite",
+            "value_mm": 50.0,
+            "interpretation": "Querschnittsbreite der ungefalzten, kalibrierten Doppellatte; nur für diese einzeln geprüfte Zeile übernommen"
+          }
+        },
+        "product_description": "Fichte (CH), C24, technisch getrocknet (KD), kalibriert gefräst und gekappt. Eigene Querschnittsausführung; die Suchgruppe Latten ist keine Zusicherung für eine konkrete Bauanwendung.",
+        "reviewed_basis": "Einzeln geprüfte Katalogzeile im Abschnitt DOPPELLATTEN FICHTE (CH), C24, KALIBRIERT GEFRÄST"
+      }
+    },
+    "blumer-katalog:8b88b2a43e636cb2": {
+      "source_id": "blumer-katalog",
+      "expected_source_row": "27 mm 160 mm B/C geschliffen 5.00 m – innert 1–2 Woche",
+      "patch": {
+        "source_header": "ORT- UND STIRNBRETTER FICHTE (EU), B/C",
+        "catalogue_section": "Ort- und Stirnbrett",
+        "facts_checked_on": "2026-10-28",
+        "family": "Ort- und Stirnbrett aus Massivholzplatte",
+        "origin_region": "EU",
+        "origin_countries": [],
+        "origin_status": "Produktbezogene Anbieterangabe (Region)",
+        "origin_context": "Diese sechs Katalogausführungen sind im Abschnitt Ort-/Stirnbretter als EU deklariert. EU benennt eine Region, kein einzelnes Herkunftsland. Die allgemeinere Webseitenangabe CH wird nicht als Artikelbeleg auf diese Zeile übertragen.",
+        "origin_claims": [
+          {
+            "region": "EU",
+            "evidence": "Abschnittsüberschrift ORT- UND STIRNBRETTER FICHTE (EU), B/C",
+            "scope": "Die konkrete Tabellenzeile im Katalogabschnitt, nicht das gesamte Dokument oder Websortiment",
+            "source_id": "blumer-katalog",
+            "locator": "Druckseite 20, Zeile 21"
+          }
+        ],
+        "context_origin_claims": [
+          {
+            "evidence": "Stirn- und Ortbretter aus Schweizer Fichte",
+            "locator": "Absatz Stirn-/Ortbretter",
+            "region": "CH",
+            "scope": "Produktgruppe",
+            "source_id": "blumer-web"
+          }
+        ],
+        "material_construction": "Aus Massivholzplatten zugeschnitten; AW100 verleimt",
+        "execution_options": [
+          "Angeschrägt inkl. Nut auf Wunsch"
+        ],
+        "product_description": "Aus Massivholzplatten, geschliffen, AW100 verleimt und gekappt. Angeschrägt inkl. Nut auf Wunsch erhältlich; keine standardmässige Neigung oder Nut erfasst.",
+        "reviewed_type_ids": [
+          "schalungsbrett"
+        ],
+        "reviewed_kind": "board",
+        "additional_source_ids": [
+          "blumer-web"
+        ],
+        "reviewed_basis": "Einzeln geprüfte Katalogzeile im Abschnitt ORT- UND STIRNBRETTER FICHTE (EU), B/C"
+      }
+    },
+    "blumer-katalog:ca18cd36abca2836": {
+      "source_id": "blumer-katalog",
+      "expected_source_row": "60 mm 100 mm C24 kalibriert gefräst 5.00 m 120 lagerhaltig 6a",
+      "patch": {
+        "source_header": "DOPPELLATTEN FICHTE (CH), C24, KALIBRIERT GEFRÄST",
+        "catalogue_section": "Doppellatte",
+        "facts_checked_on": "2026-10-28",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "section_form": "rectangular",
+        "width_mm": 100.0,
+        "dimension_evidence": {
+          "width_mm": {
+            "source_field": "Deckbreite",
+            "value_mm": 100.0,
+            "interpretation": "Querschnittsbreite der ungefalzten, kalibrierten Doppellatte; nur für diese einzeln geprüfte Zeile übernommen"
+          }
+        },
+        "product_description": "Fichte (CH), C24, technisch getrocknet (KD), kalibriert gefräst und gekappt. Eigene Querschnittsausführung; die Suchgruppe Latten ist keine Zusicherung für eine konkrete Bauanwendung.",
+        "reviewed_basis": "Einzeln geprüfte Katalogzeile im Abschnitt DOPPELLATTEN FICHTE (CH), C24, KALIBRIERT GEFRÄST"
+      }
+    },
+    "blumer-katalog:d635217e2692146b": {
+      "source_id": "blumer-katalog",
+      "expected_source_row": "30–50 mm 120 mm C24 sägeroh 5.00 m 112 lagerhaltig",
+      "patch": {
+        "source_header": "TRAUFBRETTER FICHTE/TANNE (CH), C24, SÄGEROH",
+        "catalogue_section": "Traufbrett",
+        "facts_checked_on": "2026-10-28",
+        "reviewed_type_ids": [
+          "schalungsbrett"
+        ],
+        "reviewed_kind": "board",
+        "section_form": "tapered",
+        "product_description": "Fichte/Tanne (CH), C24, sägeroh, technisch getrocknet (KD), konisch und gekappt. 30 und 50 mm sind die beiden Kantenstärken desselben Bretts, kein Bereich frei wählbarer konstanter Dicken.",
+        "reviewed_basis": "Einzeln geprüfte Katalogzeile im Abschnitt TRAUFBRETTER FICHTE/TANNE (CH), C24, SÄGEROH"
+      }
+    },
+    "blumer-katalog:d6ac98b454fde929": {
+      "source_id": "blumer-katalog",
+      "expected_source_row": "60 mm 60 mm C24 kalibriert gefräst 5.00 m 192 lagerhaltig",
+      "patch": {
+        "source_header": "DOPPELLATTEN FICHTE (CH), C24, KALIBRIERT GEFRÄST",
+        "catalogue_section": "Doppellatte",
+        "facts_checked_on": "2026-10-28",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "section_form": "rectangular",
+        "width_mm": 60.0,
+        "dimension_evidence": {
+          "width_mm": {
+            "source_field": "Deckbreite",
+            "value_mm": 60.0,
+            "interpretation": "Querschnittsbreite der ungefalzten, kalibrierten Doppellatte; nur für diese einzeln geprüfte Zeile übernommen"
+          }
+        },
+        "product_description": "Fichte (CH), C24, technisch getrocknet (KD), kalibriert gefräst und gekappt. Eigene Querschnittsausführung; die Suchgruppe Latten ist keine Zusicherung für eine konkrete Bauanwendung.",
+        "reviewed_basis": "Einzeln geprüfte Katalogzeile im Abschnitt DOPPELLATTEN FICHTE (CH), C24, KALIBRIERT GEFRÄST"
+      }
+    },
+    "blumer-katalog:f22baad3622b2e5b": {
+      "source_id": "blumer-katalog",
+      "expected_source_row": "nach Wunsch C24 sägeroh 5.00 m – auf Anfrage",
+      "patch": {
+        "source_header": "TRAUFBALKEN FICHTE/TANNE (CH), C24, SÄGEROH",
+        "catalogue_section": "Traufbalken nach Mass",
+        "facts_checked_on": "2026-10-28",
+        "reviewed_type_ids": [
+          "vollholz_konstruktionsholz"
+        ],
+        "reviewed_kind": "beam",
+        "product_description": "Fichte/Tanne (CH), C24, sägeroh und frisch. Eine Seite in Dachneigung angeschrägt. Querschnitt nach Wunsch; die Länge 5.00 m ist dokumentiert, kein fixer Querschnitt.",
+        "section_form": "custom_bevel",
+        "reviewed_basis": "Einzeln geprüfte Katalogzeile im Abschnitt TRAUFBALKEN FICHTE/TANNE (CH), C24, SÄGEROH"
+      }
+    },
+    "blumer-katalog:fbef434d97f4ef66": {
+      "source_id": "blumer-katalog",
+      "expected_source_row": "22 mm 160 mm B/C geschliffen 5.00 m – innert 1–2 Woche",
+      "patch": {
+        "source_header": "ORT- UND STIRNBRETTER FICHTE (EU), B/C",
+        "catalogue_section": "Ort- und Stirnbrett",
+        "facts_checked_on": "2026-10-28",
+        "family": "Ort- und Stirnbrett aus Massivholzplatte",
+        "origin_region": "EU",
+        "origin_countries": [],
+        "origin_status": "Produktbezogene Anbieterangabe (Region)",
+        "origin_context": "Diese sechs Katalogausführungen sind im Abschnitt Ort-/Stirnbretter als EU deklariert. EU benennt eine Region, kein einzelnes Herkunftsland. Die allgemeinere Webseitenangabe CH wird nicht als Artikelbeleg auf diese Zeile übertragen.",
+        "origin_claims": [
+          {
+            "region": "EU",
+            "evidence": "Abschnittsüberschrift ORT- UND STIRNBRETTER FICHTE (EU), B/C",
+            "scope": "Die konkrete Tabellenzeile im Katalogabschnitt, nicht das gesamte Dokument oder Websortiment",
+            "source_id": "blumer-katalog",
+            "locator": "Druckseite 20, Zeile 18"
+          }
+        ],
+        "context_origin_claims": [
+          {
+            "evidence": "Stirn- und Ortbretter aus Schweizer Fichte",
+            "locator": "Absatz Stirn-/Ortbretter",
+            "region": "CH",
+            "scope": "Produktgruppe",
+            "source_id": "blumer-web"
+          }
+        ],
+        "material_construction": "Aus Massivholzplatten zugeschnitten; AW100 verleimt",
+        "execution_options": [
+          "Angeschrägt inkl. Nut auf Wunsch"
+        ],
+        "product_description": "Aus Massivholzplatten, geschliffen, AW100 verleimt und gekappt. Angeschrägt inkl. Nut auf Wunsch erhältlich; keine standardmässige Neigung oder Nut erfasst.",
+        "reviewed_type_ids": [
+          "schalungsbrett"
+        ],
+        "reviewed_kind": "board",
+        "additional_source_ids": [
+          "blumer-web"
+        ],
+        "reviewed_basis": "Einzeln geprüfte Katalogzeile im Abschnitt ORT- UND STIRNBRETTER FICHTE (EU), B/C"
+      }
+    },
+    "blumer-katalog:fd071999010ef568": {
+      "source_id": "blumer-katalog",
+      "expected_source_row": "60 mm 120 mm C24 kalibriert gefräst 5.00 m 96 lagerhaltig",
+      "patch": {
+        "source_header": "DOPPELLATTEN FICHTE (CH), C24, KALIBRIERT GEFRÄST",
+        "catalogue_section": "Doppellatte",
+        "facts_checked_on": "2026-10-28",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "section_form": "rectangular",
+        "width_mm": 120.0,
+        "dimension_evidence": {
+          "width_mm": {
+            "source_field": "Deckbreite",
+            "value_mm": 120.0,
+            "interpretation": "Querschnittsbreite der ungefalzten, kalibrierten Doppellatte; nur für diese einzeln geprüfte Zeile übernommen"
+          }
+        },
+        "product_description": "Fichte (CH), C24, technisch getrocknet (KD), kalibriert gefräst und gekappt. Eigene Querschnittsausführung; die Suchgruppe Latten ist keine Zusicherung für eine konkrete Bauanwendung.",
+        "reviewed_basis": "Einzeln geprüfte Katalogzeile im Abschnitt DOPPELLATTEN FICHTE (CH), C24, KALIBRIERT GEFRÄST"
+      }
+    },
+    "blumer-katalog:fe98de2b836bb895": {
+      "source_id": "blumer-katalog",
+      "expected_source_row": "50 mm 50 mm C24 kalibriert gefräst 5.00 m 200 lagerhaltig",
+      "patch": {
+        "source_header": "DOPPELLATTEN FICHTE (CH), C24, KALIBRIERT GEFRÄST",
+        "catalogue_section": "Doppellatte",
+        "facts_checked_on": "2026-10-28",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "section_form": "rectangular",
+        "width_mm": 50.0,
+        "dimension_evidence": {
+          "width_mm": {
+            "source_field": "Deckbreite",
+            "value_mm": 50.0,
+            "interpretation": "Querschnittsbreite der ungefalzten, kalibrierten Doppellatte; nur für diese einzeln geprüfte Zeile übernommen"
+          }
+        },
+        "product_description": "Fichte (CH), C24, technisch getrocknet (KD), kalibriert gefräst und gekappt. Eigene Querschnittsausführung; die Suchgruppe Latten ist keine Zusicherung für eine konkrete Bauanwendung.",
+        "reviewed_basis": "Einzeln geprüfte Katalogzeile im Abschnitt DOPPELLATTEN FICHTE (CH), C24, KALIBRIERT GEFRÄST"
+      }
+    }
+  }
+}

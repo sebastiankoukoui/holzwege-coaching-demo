@@ -1,0 +1,1064 @@
+{
+  "dataset": "Hausschnitt: Bauteile, Schichten und Produktgruppen",
+  "version": "1.3",
+  "purpose": "Einstiegsstruktur für die visuelle Ansicht: Welche Bauteile hat ein Haus, aus welchen Schichten bestehen sie grob, und welche Holz-Produktgruppen kommen je Schicht in Frage.",
+  "scope": {
+    "phase": "SIA 31/32 Vorprojekt und Entwurf; ausdrücklich nicht Ausschreibung",
+    "was_dies_ist": "Eine eigene, bewusst grobe Gliederung für die Navigation. Sie ordnet Produktgruppen einer Schicht zu.",
+    "was_dies_nicht_ist": "Kein geprüfter Bauteilaufbau, keine Bauphysik, kein Brandschutznachweis, keine Verlege- oder Systemfreigabe. Schichtdicken, Reihenfolgen und Verträglichkeiten sind hier nicht nachgewiesen.",
+    "offene_quelle": "Geprüfte Aufbauten liegen bei Lignumdata (Bauteile, Schalungsprofile des Hobelverbands). Ob die zugesagte API Bauteilaufbauten liefert und wie sie angezeigt werden dürfen, ist offen; siehe docs/LIGNUMDATA_NUTZUNG.md."
+  },
+  "produktgruppen": [
+    {
+      "id": "pg-fassadenschalung",
+      "name": "Fassadenschalung",
+      "materialgruppe": "Vollholz gehobelt",
+      "beschreibung": "Sichtbare Aussenbekleidung aus gehobelten Profilen, hinterlüftet.",
+      "typen_v2": [
+        "fassadenbekleidung_holz"
+      ],
+      "typen_v2_luecke": null
+    },
+    {
+      "id": "pg-innenschalung",
+      "name": "Innenschalung / Innenbekleidung Vollholz",
+      "materialgruppe": "Vollholz gehobelt",
+      "beschreibung": "Sichtbare Innenbekleidung, oft Weisstanne oder Fichte.",
+      "typen_v2": [
+        "innenbekleidung_holz"
+      ],
+      "typen_v2_luecke": null
+    },
+    {
+      "id": "pg-dreischichtplatte",
+      "name": "Dreischicht- und Massivholzplatte",
+      "materialgruppe": "Holzwerkstoff Massivholz",
+      "beschreibung": "Mehrschichtig verleimte Massivholzplatte für Beplankung, Ausbau und Sichtflächen.",
+      "typen_v2": [
+        "dreischichtplatte",
+        "massivholzplatte_mehrschicht",
+        "einschicht_massivholzplatte"
+      ],
+      "typen_v2_luecke": null
+    },
+    {
+      "id": "pg-brettschichtholz",
+      "name": "Brettschichtholz (BSH)",
+      "materialgruppe": "Leimholz",
+      "beschreibung": "Träger und Stützen, gerade oder gebogen.",
+      "typen_v2": [
+        "bsh"
+      ],
+      "typen_v2_luecke": null
+    },
+    {
+      "id": "pg-brettsperrholz",
+      "name": "Brettsperrholz (CLT)",
+      "materialgruppe": "Leimholz",
+      "beschreibung": "Flächige Massivholzplatte für Wand und Decke.",
+      "typen_v2": [
+        "clt_bsp"
+      ],
+      "typen_v2_luecke": null
+    },
+    {
+      "id": "pg-konstruktionsvollholz",
+      "name": "Konstruktionsvollholz und Bauholz",
+      "materialgruppe": "Vollholz",
+      "beschreibung": "Ständer, Rippen, Lattung, Konterlattung.",
+      "typen_v2": [
+        "vollholz_konstruktionsholz",
+        "kvh",
+        "dachlatte",
+        "konterlatte",
+        "schalungsbrett"
+      ],
+      "typen_v2_luecke": null
+    },
+    {
+      "id": "pg-deckenelement",
+      "name": "Decken- und Dachelement (Kasten-/Flächenelement)",
+      "materialgruppe": "Systemelement",
+      "beschreibung": "Vorgefertigtes Element, das Tragwerk, Raumabschluss und Akustik verbindet.",
+      "typen_v2": [
+        "brettstapel_element"
+      ],
+      "typen_v2_luecke": "Hohlkasten- und Rippenelemente haben in Taxonomie v2 keinen eigenen Typ; abgebildet ist nur das Brettstapelelement."
+    },
+    {
+      "id": "pg-stabschichtholz-buche",
+      "name": "Stabschichtholz Buche",
+      "materialgruppe": "Laubholz-Leimholz",
+      "beschreibung": "Hochbelastbare Stützen und Träger aus Buche.",
+      "typen_v2": [
+        "stabschichtholz"
+      ],
+      "typen_v2_luecke": null
+    },
+    {
+      "id": "pg-holzfaserdaemmplatte",
+      "name": "Holzfaserdämmplatte",
+      "materialgruppe": "Dämmstoff aus Holz",
+      "beschreibung": "Dämmung und Unterdach-/Windschutzebene.",
+      "typen_v2": [
+        "holzfaserdammplatte"
+      ],
+      "typen_v2_luecke": null
+    },
+    {
+      "id": "pg-holzwolle-leichtbauplatte",
+      "name": "Holzwolle und Holzwolleplatte",
+      "materialgruppe": "Dämm-/Akustikstoff aus Holz",
+      "beschreibung": "Akustik- und Putzträgerplatten, loses Holzwollematerial.",
+      "typen_v2": [
+        "holzwolleplatte"
+      ],
+      "typen_v2_luecke": null
+    },
+    {
+      "id": "pg-spanplatte-osb-mdf",
+      "name": "Spanplatte, OSB, MDF/HDF, Hartfaser",
+      "materialgruppe": "Holzwerkstoff Späne/Fasern",
+      "beschreibung": "Beplankung, Aussteifung, Möbel- und Ausbauplatten.",
+      "typen_v2": [
+        "spanplatte",
+        "osb",
+        "faserplatte",
+        "hartfaserplatte"
+      ],
+      "typen_v2_luecke": null
+    },
+    {
+      "id": "pg-parkett",
+      "name": "Parkett",
+      "materialgruppe": "Bodenbelag Holz",
+      "beschreibung": "Mehrschicht- oder Massivparkett als Oberbelag.",
+      "typen_v2": [],
+      "typen_v2_luecke": "Parkett und Fertigparkett fehlen in Taxonomie v2."
+    },
+    {
+      "id": "pg-massivholzdiele",
+      "name": "Massivholzdiele",
+      "materialgruppe": "Bodenbelag Holz",
+      "beschreibung": "Massive Diele, meist genagelt oder geschraubt auf Lagerhölzer.",
+      "typen_v2": [],
+      "typen_v2_luecke": "Massivholzdielen fehlen in Taxonomie v2."
+    },
+    {
+      "id": "pg-unterlagsboden-trocken",
+      "name": "Trockenunterlagsboden",
+      "materialgruppe": "Bodenaufbau",
+      "beschreibung": "Lastverteilschicht in Trockenbauweise, zum Beispiel Holzfaser-, Gipsfaser- oder Lehmplatten.",
+      "typen_v2": [],
+      "typen_v2_luecke": "Trockenunterlagsboden fehlt in Taxonomie v2; das Produkt ist zudem oft kein Holzprodukt."
+    },
+    {
+      "id": "pg-schuettung",
+      "name": "Schüttung und Beschwerung",
+      "materialgruppe": "Bodenaufbau",
+      "beschreibung": "Masse für Schall- und Schwingungsverhalten.",
+      "typen_v2": [],
+      "typen_v2_luecke": "Schüttungen fehlen in Taxonomie v2."
+    },
+    {
+      "id": "pg-fenster-holz",
+      "name": "Fenster Holz und Holz-Metall",
+      "materialgruppe": "Bauelement",
+      "beschreibung": "Rahmen aus Holz, aussen teilweise mit Metallschale.",
+      "typen_v2": [],
+      "typen_v2_luecke": "Fenster fehlen in Taxonomie v2."
+    },
+    {
+      "id": "pg-innentuer",
+      "name": "Innentüren und Zargen",
+      "materialgruppe": "Bauelement",
+      "beschreibung": "Türblatt und Zarge, meist Holzwerkstoff mit Beschichtung oder Furnier.",
+      "typen_v2": [],
+      "typen_v2_luecke": "Innentüren und Zargen fehlen in Taxonomie v2."
+    },
+    {
+      "id": "pg-schalungsplatte-beton",
+      "name": "Schalungsplatte für Beton",
+      "materialgruppe": "Baustellenmaterial",
+      "beschreibung": "Kein Bauteil im Schnitt; als Schweizer Holzprodukt trotzdem erfasst.",
+      "im_schnitt": false,
+      "typen_v2": [],
+      "typen_v2_luecke": "Schalungsplatten für Beton fehlen in Taxonomie v2; je nach Bauart wären sperrholz oder dreischichtplatte nur teilweise zutreffend."
+    },
+    {
+      "id": "pg-holzfaserdammmatte",
+      "name": "Flexible Holzfaserdämmmatte",
+      "materialgruppe": "Dämmstoff aus Holz",
+      "beschreibung": "Klemmfähige Gefachdämmung; keine Unterdeck-/Windschutzplatte.",
+      "typen_v2": [
+        "holzfaserdammmatte"
+      ],
+      "typen_v2_luecke": null
+    }
+  ],
+  "bauteile": [
+    {
+      "id": "dach",
+      "name": "Dach",
+      "kurzbeschrieb": "Geneigtes Dach in Holzbauweise, von aussen nach innen.",
+      "schichten": [
+        {
+          "id": "dach-eindeckung",
+          "name": "Eindeckung",
+          "funktion": "Wetterschutz",
+          "holz": false,
+          "produktgruppen": [],
+          "typen_v2": []
+        },
+        {
+          "id": "dach-lattung",
+          "name": "Lattung und Konterlattung",
+          "funktion": "Hinterlüftung und Befestigung",
+          "holz": true,
+          "produktgruppen": [
+            "pg-konstruktionsvollholz"
+          ],
+          "typen_v2": [
+            "vollholz_konstruktionsholz",
+            "kvh",
+            "dachlatte",
+            "konterlatte",
+            "schalungsbrett"
+          ]
+        },
+        {
+          "id": "dach-schalung",
+          "name": "Dachschalung / Dachbeplankung",
+          "funktion": "Flächiger Untergrund im Dach",
+          "holz": true,
+          "produktgruppen": [
+            "pg-dreischichtplatte",
+            "pg-konstruktionsvollholz",
+            "pg-spanplatte-osb-mdf"
+          ],
+          "typen_v2": [
+            "schalungsbrett",
+            "dreischichtplatte",
+            "massivholzplatte_mehrschicht",
+            "osb"
+          ],
+          "search_types": [
+            "schalungsbrett",
+            "dreischichtplatte",
+            "massivholzplatte_mehrschicht",
+            "osb"
+          ],
+          "note": "Bretterschalung und Platten sind zu prüfende Ausführungen. Lasten, Scheibenwirkung, Feuchte und Befestigung werden je Aufbau geklärt.",
+          "unmapped_options": []
+        },
+        {
+          "id": "dach-unterdach",
+          "name": "Unterdach",
+          "funktion": "zweite wasserführende Ebene",
+          "holz": true,
+          "produktgruppen": [
+            "pg-holzfaserdaemmplatte"
+          ],
+          "typen_v2": [
+            "holzfaserdammplatte"
+          ]
+        },
+        {
+          "id": "dach-daemmung",
+          "name": "Dämmebene",
+          "funktion": "Wärmeschutz",
+          "holz": true,
+          "produktgruppen": [
+            "pg-holzfaserdaemmplatte",
+            "pg-holzwolle-leichtbauplatte",
+            "pg-holzfaserdammmatte"
+          ],
+          "typen_v2": [
+            "holzfaserdammplatte",
+            "holzwolleplatte"
+          ]
+        },
+        {
+          "id": "dach-tragwerk",
+          "name": "Tragwerk Sparren oder Element",
+          "funktion": "Lastabtrag",
+          "holz": true,
+          "produktgruppen": [
+            "pg-konstruktionsvollholz",
+            "pg-brettschichtholz",
+            "pg-deckenelement"
+          ],
+          "typen_v2": [
+            "vollholz_konstruktionsholz",
+            "kvh",
+            "dachlatte",
+            "konterlatte",
+            "schalungsbrett",
+            "bsh",
+            "brettstapel_element"
+          ]
+        },
+        {
+          "id": "dach-innenbekleidung",
+          "name": "Innenbekleidung",
+          "funktion": "Raumabschluss und Sichtfläche",
+          "holz": true,
+          "produktgruppen": [
+            "pg-innenschalung",
+            "pg-dreischichtplatte",
+            "pg-deckenelement"
+          ],
+          "typen_v2": [
+            "innenbekleidung_holz",
+            "dreischichtplatte",
+            "massivholzplatte_mehrschicht",
+            "einschicht_massivholzplatte",
+            "brettstapel_element"
+          ]
+        },
+        {
+          "id": "dach-vordach",
+          "name": "Vordach / sichtbare Untersicht",
+          "funktion": "Sichtbarer Abschluss unter dem Dachüberstand",
+          "holz": true,
+          "produktgruppen": [
+            "pg-dreischichtplatte",
+            "pg-konstruktionsvollholz"
+          ],
+          "typen_v2": [
+            "schalungsbrett",
+            "dreischichtplatte",
+            "einschicht_massivholzplatte",
+            "massivholzplatte_mehrschicht"
+          ],
+          "search_types": [
+            "schalungsbrett",
+            "dreischichtplatte",
+            "einschicht_massivholzplatte",
+            "massivholzplatte_mehrschicht"
+          ],
+          "note": "Bretterschalung oder eine geeignete Massivholzplatte vergleichen. Eine Produktart oder CH-Angabe beweist keine Eignung für bewitterte Kanten und Aussenanwendung.",
+          "unmapped_options": []
+        },
+        {
+          "id": "dach-rand",
+          "name": "Dachrand / Stirn- und Traufbretter",
+          "funktion": "Abschluss an Traufe und Ortgang",
+          "holz": true,
+          "produktgruppen": [
+            "pg-konstruktionsvollholz",
+            "pg-dreischichtplatte"
+          ],
+          "typen_v2": [
+            "schalungsbrett",
+            "dreischichtplatte",
+            "einschicht_massivholzplatte",
+            "vollholz_konstruktionsholz"
+          ],
+          "search_types": [
+            "schalungsbrett",
+            "dreischichtplatte",
+            "einschicht_massivholzplatte",
+            "vollholz_konstruktionsholz"
+          ],
+          "note": "Stirnladen, Ortgangbrett und Traufbrett sind Anwendungen bzw. Profile. Holzart, Exposition, Kanten und Oberflächen getrennt prüfen. Traufbalken sind als eigene Vollholz-Produktfamilie erfasst; Querschnitt nach Quelle bzw. Anfrage.",
+          "unmapped_options": []
+        }
+      ]
+    },
+    {
+      "id": "aussenwand",
+      "name": "Aussenwand",
+      "kurzbeschrieb": "Hinterlüftete Holzrahmenwand, von aussen nach innen.",
+      "schichten": [
+        {
+          "id": "aw-schalung",
+          "name": "Fassade aus Holz",
+          "funktion": "Witterungsschutz und Gestaltung",
+          "holz": true,
+          "produktgruppen": [
+            "pg-fassadenschalung"
+          ],
+          "typen_v2": [
+            "fassadenbekleidung_holz"
+          ]
+        },
+        {
+          "id": "aw-lattung",
+          "name": "Hinterlüftung, Traglattung, Kreuzrost",
+          "funktion": "Belüftung und Befestigung",
+          "holz": true,
+          "produktgruppen": [
+            "pg-konstruktionsvollholz"
+          ],
+          "typen_v2": [
+            "vollholz_konstruktionsholz",
+            "kvh",
+            "dachlatte",
+            "konterlatte",
+            "schalungsbrett"
+          ]
+        },
+        {
+          "id": "aw-windschutz",
+          "name": "Windschutz- und Unterdeckebene",
+          "funktion": "Winddichtigkeit und Schlagregenschutz",
+          "holz": true,
+          "produktgruppen": [
+            "pg-holzfaserdaemmplatte"
+          ],
+          "typen_v2": [
+            "holzfaserdammplatte"
+          ]
+        },
+        {
+          "id": "aw-daemmung",
+          "name": "Dämmung",
+          "funktion": "Wärmeschutz",
+          "holz": true,
+          "produktgruppen": [
+            "pg-holzfaserdaemmplatte",
+            "pg-holzwolle-leichtbauplatte",
+            "pg-holzfaserdammmatte"
+          ],
+          "typen_v2": [
+            "holzfaserdammplatte",
+            "holzwolleplatte"
+          ]
+        },
+        {
+          "id": "aw-tragwerk",
+          "name": "Tragende Schicht",
+          "funktion": "Lastabtrag",
+          "holz": true,
+          "produktgruppen": [
+            "pg-konstruktionsvollholz",
+            "pg-brettschichtholz",
+            "pg-brettsperrholz"
+          ],
+          "typen_v2": [
+            "vollholz_konstruktionsholz",
+            "kvh",
+            "bsh",
+            "clt_bsp"
+          ]
+        },
+        {
+          "id": "aw-beplankung",
+          "name": "Beplankung / Aussteifung",
+          "funktion": "Aussteifung und Luftdichtheit",
+          "holz": true,
+          "produktgruppen": [
+            "pg-dreischichtplatte",
+            "pg-spanplatte-osb-mdf"
+          ],
+          "typen_v2": [
+            "dreischichtplatte",
+            "massivholzplatte_mehrschicht",
+            "einschicht_massivholzplatte",
+            "spanplatte",
+            "osb",
+            "faserplatte"
+          ],
+          "note": "OSB, geeignete Spanplatten und Massivholzplatten sind verschiedene Produktarten. Aussteifung verlangt passende Produktklasse, Kennwerte und Verbindungsmittel. P2/P3-Spanplatten dürfen nicht allein wegen der Herkunft als tragende Beplankung vorgeschlagen werden."
+        },
+        {
+          "id": "aw-installation",
+          "name": "Installationsebene",
+          "funktion": "Raum für Leitungen, hier Holz-Unterkonstruktion",
+          "holz": true,
+          "produktgruppen": [
+            "pg-konstruktionsvollholz"
+          ],
+          "typen_v2": [
+            "konterlatte",
+            "vollholz_konstruktionsholz"
+          ]
+        },
+        {
+          "id": "aw-innenbekleidung",
+          "name": "Innenbekleidung",
+          "funktion": "Sichtfläche",
+          "holz": true,
+          "produktgruppen": [
+            "pg-innenschalung",
+            "pg-dreischichtplatte"
+          ],
+          "typen_v2": [
+            "innenbekleidung_holz",
+            "dreischichtplatte",
+            "massivholzplatte_mehrschicht",
+            "einschicht_massivholzplatte"
+          ]
+        },
+        {
+          "id": "aw-massivholz",
+          "name": "Massivholzwand / flächiges Wandelement",
+          "funktion": "Flächiger Raumabschluss; tragend je System",
+          "holz": true,
+          "produktgruppen": [
+            "pg-brettsperrholz"
+          ],
+          "typen_v2": [
+            "clt_bsp"
+          ],
+          "search_types": [
+            "clt_bsp",
+            "massivholz_wandelement"
+          ],
+          "note": "CLT ist kreuzweise verklebt. Gedübelte Vollholz-Wandelemente sind als eigenes System getrennt suchbar; technische Freigabe und Lieferlos bleiben zu prüfen.",
+          "unmapped_options": [],
+          "references": [
+            {
+              "title": "Schilliger: CLT aus Schweizer Holz (Herstellerangabe zur Produktlinie)",
+              "url": "https://www.schilliger.ch/produkte/platten/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "innenwand",
+      "name": "Innenwand",
+      "kurzbeschrieb": "Nicht tragende oder tragende Innenwand mit sichtbarer Holzoberfläche.",
+      "schichten": [
+        {
+          "id": "iw-staender",
+          "name": "Ständer oder Massivholzwand",
+          "funktion": "Halterung; Lastabtrag nur bei tragender Wand",
+          "holz": true,
+          "produktgruppen": [
+            "pg-konstruktionsvollholz",
+            "pg-brettsperrholz"
+          ],
+          "typen_v2": [
+            "vollholz_konstruktionsholz",
+            "kvh",
+            "dachlatte",
+            "konterlatte",
+            "schalungsbrett",
+            "clt_bsp"
+          ]
+        },
+        {
+          "id": "iw-beplankung",
+          "name": "Beplankung",
+          "funktion": "Aussteifung und Untergrund",
+          "holz": true,
+          "produktgruppen": [
+            "pg-dreischichtplatte",
+            "pg-spanplatte-osb-mdf"
+          ],
+          "typen_v2": [
+            "dreischichtplatte",
+            "massivholzplatte_mehrschicht",
+            "einschicht_massivholzplatte",
+            "spanplatte",
+            "osb",
+            "faserplatte"
+          ],
+          "note": "OSB, geeignete Spanplatten und Massivholzplatten sind verschiedene Produktarten. Aussteifung verlangt passende Produktklasse, Kennwerte und Verbindungsmittel. P2/P3-Spanplatten dürfen nicht allein wegen der Herkunft als tragende Beplankung vorgeschlagen werden."
+        },
+        {
+          "id": "iw-daemmung",
+          "name": "Gefachdämmung",
+          "funktion": "Schallschutz je geprüftem Aufbau",
+          "holz": true,
+          "produktgruppen": [
+            "pg-holzfaserdaemmplatte",
+            "pg-holzwolle-leichtbauplatte",
+            "pg-holzfaserdammmatte"
+          ],
+          "typen_v2": [
+            "holzfaserdammplatte",
+            "holzwolleplatte"
+          ]
+        },
+        {
+          "id": "iw-oberflaeche",
+          "name": "Sichtoberfläche",
+          "funktion": "Gestaltung und Akustik",
+          "holz": true,
+          "produktgruppen": [
+            "pg-innenschalung",
+            "pg-dreischichtplatte",
+            "pg-holzwolle-leichtbauplatte"
+          ],
+          "typen_v2": [
+            "innenbekleidung_holz",
+            "dreischichtplatte",
+            "massivholzplatte_mehrschicht",
+            "einschicht_massivholzplatte",
+            "holzwolleplatte"
+          ]
+        },
+        {
+          "id": "iw-massivholz",
+          "name": "Massivholzwand / flächiges Wandelement",
+          "funktion": "Flächiger Raumabschluss; tragend je System",
+          "holz": true,
+          "produktgruppen": [
+            "pg-brettsperrholz"
+          ],
+          "typen_v2": [
+            "clt_bsp"
+          ],
+          "search_types": [
+            "clt_bsp",
+            "massivholz_wandelement"
+          ],
+          "note": "CLT ist kreuzweise verklebt. Gedübelte Vollholz-Wandelemente sind als eigenes System getrennt suchbar; technische Freigabe und Lieferlos bleiben zu prüfen.",
+          "unmapped_options": [],
+          "references": [
+            {
+              "title": "Schilliger: CLT aus Schweizer Holz (Herstellerangabe zur Produktlinie)",
+              "url": "https://www.schilliger.ch/produkte/platten/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geschossdecke",
+      "name": "Geschossdecke mit Bodenaufbau",
+      "kurzbeschrieb": "Holzdecke mit Bodenaufbau, von oben nach unten.",
+      "schichten": [
+        {
+          "id": "gd-belag",
+          "name": "Bodenbelag",
+          "funktion": "Nutzschicht",
+          "holz": true,
+          "produktgruppen": [
+            "pg-parkett",
+            "pg-massivholzdiele"
+          ],
+          "typen_v2": [],
+          "unmapped_options": [
+            "Massivholzparkett",
+            "Mehrschichtparkett",
+            "Massivholzdiele"
+          ]
+        },
+        {
+          "id": "gd-lagerholz",
+          "name": "Lagerhölzer / Boden-Unterkonstruktion",
+          "funktion": "Unterkonstruktion für den Bodenaufbau",
+          "holz": true,
+          "produktgruppen": [
+            "pg-konstruktionsvollholz"
+          ],
+          "typen_v2": [
+            "vollholz_konstruktionsholz",
+            "kvh"
+          ],
+          "search_types": [
+            "vollholz_konstruktionsholz",
+            "kvh"
+          ],
+          "note": "",
+          "unmapped_options": []
+        },
+        {
+          "id": "gd-unterlagsboden",
+          "name": "Unterlagsboden",
+          "funktion": "Lastverteilung",
+          "holz": true,
+          "produktgruppen": [
+            "pg-unterlagsboden-trocken"
+          ],
+          "abhaengigkeit": "Welcher Bodenbelag auf welchem Unterlagsboden zulässig ist (verklebt, schwimmend, genagelt), hängt vom System ab und ist hier nicht nachgewiesen. Im Gespräch vom 18.09.2026 ausdrücklich als offener Punkt genannt.",
+          "typen_v2": [],
+          "note": "Trockenunterlagsboden ist ein System bzw. eine Lastverteilschicht. Er ist vom Bodenbelag und einem mineralischen Unterlagsboden zu unterscheiden."
+        },
+        {
+          "id": "gd-trittschall",
+          "name": "Trittschalldämmung",
+          "funktion": "Schallschutz",
+          "holz": true,
+          "produktgruppen": [
+            "pg-holzfaserdaemmplatte",
+            "pg-holzfaserdammmatte"
+          ],
+          "typen_v2": [
+            "holzfaserdammplatte"
+          ]
+        },
+        {
+          "id": "gd-schuettung",
+          "name": "Schüttung",
+          "funktion": "Masse und Schallschutz",
+          "holz": false,
+          "produktgruppen": [
+            "pg-schuettung"
+          ],
+          "typen_v2": []
+        },
+        {
+          "id": "gd-tragwerk",
+          "name": "Deckentragwerk",
+          "funktion": "Lastabtrag",
+          "holz": true,
+          "produktgruppen": [
+            "pg-deckenelement",
+            "pg-brettschichtholz",
+            "pg-brettsperrholz",
+            "pg-stabschichtholz-buche"
+          ],
+          "typen_v2": [
+            "brettstapel_element",
+            "bsh",
+            "clt_bsp",
+            "stabschichtholz"
+          ]
+        },
+        {
+          "id": "gd-untersicht",
+          "name": "Untersicht",
+          "funktion": "Sichtfläche und Akustik",
+          "holz": true,
+          "produktgruppen": [
+            "pg-deckenelement",
+            "pg-innenschalung",
+            "pg-dreischichtplatte",
+            "pg-holzwolle-leichtbauplatte"
+          ],
+          "typen_v2": [
+            "brettstapel_element",
+            "innenbekleidung_holz",
+            "dreischichtplatte",
+            "massivholzplatte_mehrschicht",
+            "einschicht_massivholzplatte",
+            "holzwolleplatte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tragwerk",
+      "name": "Stützen und Träger",
+      "kurzbeschrieb": "Sichtbares Skelett, oft prägend für den Entwurf.",
+      "schichten": [
+        {
+          "id": "tw-stuetze",
+          "name": "Stütze",
+          "funktion": "Lastabtrag",
+          "holz": true,
+          "produktgruppen": [
+            "pg-brettschichtholz",
+            "pg-stabschichtholz-buche",
+            "pg-konstruktionsvollholz"
+          ],
+          "typen_v2": [
+            "bsh",
+            "stabschichtholz",
+            "vollholz_konstruktionsholz",
+            "kvh",
+            "dachlatte",
+            "konterlatte",
+            "schalungsbrett"
+          ]
+        },
+        {
+          "id": "tw-traeger",
+          "name": "Träger",
+          "funktion": "Lastabtrag über Spannweite",
+          "holz": true,
+          "produktgruppen": [
+            "pg-brettschichtholz",
+            "pg-stabschichtholz-buche"
+          ],
+          "typen_v2": [
+            "bsh",
+            "stabschichtholz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fenster",
+      "name": "Fenster",
+      "kurzbeschrieb": "Bauelement in der Aussenwand.",
+      "schichten": [
+        {
+          "id": "fe-rahmen",
+          "name": "Rahmen",
+          "funktion": "Halterung und Dichtung",
+          "holz": true,
+          "produktgruppen": [
+            "pg-fenster-holz"
+          ],
+          "typen_v2": [],
+          "unmapped_options": [
+            "Fertiges Holz-/Holz-Metall-Fenster",
+            "Fensterkantel / Rahmenholz"
+          ],
+          "note": "Fensterfertigung in der Schweiz und Herkunft des Rahmenholzes getrennt erfassen. Die Holzherkunft muss für das konkrete Fenster und die gewählte Holzart belegt werden.",
+          "references": [
+            {
+              "title": "1a hunkeler: allgemeine Beschaffungsaussage, kein Nachweis pro Fenster",
+              "url": "https://www.1a-hunkeler.ch/unternehmen/nachhaltigkeit"
+            }
+          ]
+        },
+        {
+          "id": "fe-futter",
+          "name": "Futter und Verkleidung",
+          "funktion": "Anschluss und Sichtfläche",
+          "holz": true,
+          "produktgruppen": [
+            "pg-dreischichtplatte",
+            "pg-innenschalung"
+          ],
+          "typen_v2": [
+            "dreischichtplatte",
+            "massivholzplatte_mehrschicht",
+            "einschicht_massivholzplatte",
+            "innenbekleidung_holz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tuer",
+      "name": "Türen",
+      "kurzbeschrieb": "Innentür als Beispiel für den Ausbau.",
+      "schichten": [
+        {
+          "id": "tu-blatt",
+          "name": "Türblatt",
+          "funktion": "Raumabschluss",
+          "holz": true,
+          "produktgruppen": [
+            "pg-innentuer",
+            "pg-spanplatte-osb-mdf"
+          ],
+          "typen_v2": [
+            "spanplatte",
+            "osb",
+            "faserplatte"
+          ],
+          "unmapped_options": [
+            "Fertiges Türelement",
+            "Türrohling / Türblattaufbau"
+          ],
+          "search_types": [],
+          "note": "Türelement, Türrohling, Decklage und Kern getrennt behandeln. Eine rohe Spanplatte ist kein fertiges Türblatt; Herkunft der Fertigung und der Holzbestandteile getrennt belegen."
+        },
+        {
+          "id": "tu-zarge",
+          "name": "Zarge",
+          "funktion": "Anschluss",
+          "holz": true,
+          "produktgruppen": [
+            "pg-innentuer",
+            "pg-dreischichtplatte"
+          ],
+          "typen_v2": [
+            "dreischichtplatte",
+            "massivholzplatte_mehrschicht",
+            "einschicht_massivholzplatte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bodenplatte",
+      "name": "Boden gegen Erdreich",
+      "kurzbeschrieb": "Unterster Bodenaufbau; das Tragwerk ist hier meist nicht aus Holz.",
+      "schichten": [
+        {
+          "id": "bp-belag",
+          "name": "Bodenbelag",
+          "funktion": "Nutzschicht",
+          "holz": true,
+          "produktgruppen": [
+            "pg-parkett",
+            "pg-massivholzdiele"
+          ],
+          "typen_v2": [],
+          "unmapped_options": [
+            "Massivholzparkett",
+            "Mehrschichtparkett",
+            "Massivholzdiele"
+          ]
+        },
+        {
+          "id": "bp-lagerholz",
+          "name": "Lagerhölzer / Boden-Unterkonstruktion",
+          "funktion": "Unterkonstruktion für den Bodenaufbau",
+          "holz": true,
+          "produktgruppen": [
+            "pg-konstruktionsvollholz"
+          ],
+          "typen_v2": [
+            "vollholz_konstruktionsholz",
+            "kvh"
+          ],
+          "search_types": [
+            "vollholz_konstruktionsholz",
+            "kvh"
+          ],
+          "note": "",
+          "unmapped_options": []
+        },
+        {
+          "id": "bp-unterlagsboden",
+          "name": "Unterlagsboden",
+          "funktion": "Lastverteilung",
+          "holz": true,
+          "produktgruppen": [
+            "pg-unterlagsboden-trocken"
+          ],
+          "typen_v2": [],
+          "note": "Trockenunterlagsboden ist ein System bzw. eine Lastverteilschicht. Er ist vom Bodenbelag und einem mineralischen Unterlagsboden zu unterscheiden."
+        },
+        {
+          "id": "bp-daemmung",
+          "name": "Dämmung",
+          "funktion": "Wärmeschutz",
+          "holz": true,
+          "produktgruppen": [
+            "pg-holzfaserdaemmplatte",
+            "pg-holzfaserdammmatte"
+          ],
+          "typen_v2": [
+            "holzfaserdammplatte"
+          ]
+        },
+        {
+          "id": "bp-tragwerk",
+          "name": "Bodenplatte",
+          "funktion": "Lastabtrag",
+          "holz": false,
+          "produktgruppen": [],
+          "typen_v2": []
+        }
+      ]
+    },
+    {
+      "id": "terrasse",
+      "name": "Terrasse / Aussenbelag",
+      "kurzbeschrieb": "Bewitterter Aussenbelag, getrennt vom Innenboden.",
+      "schichten": [
+        {
+          "id": "te-belag",
+          "name": "Terrassendielen / Rost",
+          "funktion": "Bewitterter Gehbelag",
+          "holz": true,
+          "produktgruppen": [],
+          "typen_v2": [],
+          "search_types": [],
+          "note": "Holzart, Dauerhaftigkeit, Feuchtedetails und Herkunft des konkreten Dielenprodukts prüfen.",
+          "unmapped_options": [
+            "Terrassendiele / Terrassenrost"
+          ],
+          "references": [
+            {
+              "title": "Eisenring: Terrassensortiment; Herkunft pro Ausführung prüfen",
+              "url": "https://www.eisenring.ch/"
+            }
+          ]
+        },
+        {
+          "id": "te-uk",
+          "name": "Terrassen-Unterkonstruktion",
+          "funktion": "Unterkonstruktion im Aussenbereich",
+          "holz": true,
+          "produktgruppen": [
+            "pg-konstruktionsvollholz"
+          ],
+          "typen_v2": [
+            "vollholz_konstruktionsholz"
+          ],
+          "search_types": [
+            "vollholz_konstruktionsholz"
+          ],
+          "note": "Ein passender Querschnitt allein genügt bei Aussenanwendung nicht; Exposition, Holzschutz und konstruktive Details bleiben zu prüfen.",
+          "unmapped_options": []
+        }
+      ]
+    }
+  ],
+  "beispielorte": {
+    "hinweis": "Neun Beispielorte für den Umkreisfilter. Koordinaten sind gerundete Näherungswerte auf Gemeindeebene und nicht amtlich geprüft; für eine belastbare Anwendung ist das amtliche Ortschaftenverzeichnis zu verwenden.",
+    "orte": [
+      {
+        "id": "ort-bern",
+        "name": "Bern",
+        "kanton": "BE",
+        "lat": 46.948,
+        "lon": 7.447
+      },
+      {
+        "id": "ort-luzern",
+        "name": "Luzern",
+        "kanton": "LU",
+        "lat": 47.05,
+        "lon": 8.307
+      },
+      {
+        "id": "ort-zuerich",
+        "name": "Zürich",
+        "kanton": "ZH",
+        "lat": 47.377,
+        "lon": 8.54
+      },
+      {
+        "id": "ort-basel",
+        "name": "Basel",
+        "kanton": "BS",
+        "lat": 47.559,
+        "lon": 7.588
+      },
+      {
+        "id": "ort-liestal",
+        "name": "Liestal",
+        "kanton": "BL",
+        "lat": 47.484,
+        "lon": 7.735
+      },
+      {
+        "id": "ort-stgallen",
+        "name": "St. Gallen",
+        "kanton": "SG",
+        "lat": 47.425,
+        "lon": 9.377
+      },
+      {
+        "id": "ort-chur",
+        "name": "Chur",
+        "kanton": "GR",
+        "lat": 46.85,
+        "lon": 9.532
+      },
+      {
+        "id": "ort-lausanne",
+        "name": "Lausanne",
+        "kanton": "VD",
+        "lat": 46.519,
+        "lon": 6.633
+      },
+      {
+        "id": "ort-bellinzona",
+        "name": "Bellinzona",
+        "kanton": "TI",
+        "lat": 46.195,
+        "lon": 9.024
+      }
+    ]
+  },
+  "taxonomie_bezug": {
+    "datei": "daten/planung/holzprodukt-taxonomie-v2.json",
+    "version": "2.0",
+    "regel": "typen_v2 verweist auf Typ-IDs der Holzprodukt-Taxonomie v2. Eine leere Liste bedeutet, dass die Taxonomie für diese Produktgruppe keinen Typ führt; das ist ein dokumentiertes Ergebnis und keine Aussage über den Markt.",
+    "ohne_typ": [
+      "pg-fenster-holz",
+      "pg-innentuer",
+      "pg-massivholzdiele",
+      "pg-parkett",
+      "pg-schalungsplatte-beton",
+      "pg-schuettung",
+      "pg-unterlagsboden-trocken"
+    ]
+  }
+}
