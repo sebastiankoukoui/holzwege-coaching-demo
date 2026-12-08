@@ -32,7 +32,7 @@ thickness_mm deck_width_mm length_mm dimension_options grade surface species
 origin_region origin_countries origin_status origin_claims origin_context context_origin_claims
 source_url source_locator geometry_status presentation visual_profile visual_type_id
 lamella_count reviewed_type_ids reviewed_component_ids reviewed_layer_ids
-edge_profiles density_kg_m3 material_construction execution_options facts_checked_on
+edge_profiles density_kg_m3 material_construction execution_options facts_checked_on producer_role
 """.split()
 catalogue = []
 for product in products:
@@ -71,15 +71,16 @@ def edit(file, old, new):
     path.write_text(s.replace(old, new), encoding="utf-8")
 
 edit("index.html", '<script src="app.js" defer>', '<script src="pages-catalog.js" defer></script>\n  <script src="app.js" defer>')
-edit("index.html", 'Lokaler akademischer Prototyp · Datenstand und Grenzen je Quelle.', 'Öffentliche Demo · Datenstand 28.10.2026.')
+edit("index.html", 'Lokaler akademischer Prototyp · Datenstand und Grenzen je Quelle.', 'Öffentliche Demo · Ergänzungen 08.12.2026.')
 edit("index.html", 'Mein Vorhaben <span', 'Merkliste <span')
 edit("app.js", 'async function api(path){', 'async function api(path){return pagesApi(path);}\nasync function localApi(path){')
 edit("app.js", 'Der lokale Datenstand ist nicht erreichbar.', 'Die Demodaten konnten nicht geladen werden.')
 edit("app.js", ' Bitte den lokalen Server prüfen und die Seite neu laden.', ' Bitte die Seite neu laden.')
+edit("search-shell.js", '<a class="hw-direct-search" href="#produkte">Direkt suchen</a>', '<div><a class="hw-direct-search" href="testfaelle.html">Testfälle</a> <a class="hw-direct-search" href="#produkte">Direkt suchen</a></div>')
 edit("search-shell.js", "async function hwRenderProject(){", "async function hwRenderProject(){return pagesRenderSaved();}\nasync function hwRenderFullProject(){")
 edit("search-shell.js", "function hwCount(){", "function hwCount(){return pagesSavedCount();}\nfunction hwCountFullProject(){")
 edit("search-shell.js", ",'quellen','gebaeude','entdecken'", "")
-edit("search-shell.js", '<p>Holzwege ist ein lokaler Forschungsprototyp. Produktangaben bleiben mit ihren Originalquellen verknüpft.</p>', '<p>Diese öffentliche Fassung enthält das Haus, die Produktsuche, die Karte und eine Merkliste im Browser. Quellen und Masse haben den dokumentierten Stand vom 28.10.2026.</p>')
+edit("search-shell.js", '<p>Holzwege ist ein lokaler Forschungsprototyp. Produktangaben bleiben mit ihren Originalquellen verknüpft.</p>', '<p>Diese öffentliche Fassung enthält das Haus, die Produktsuche, die Karte und eine Merkliste im Browser. Grundbestand 28.10.2026, Ergänzungen 08.12.2026.</p>')
 edit("search-shell.js", '<a class="hw-link-button" href="#quellen">Originalbestände durchsuchen</a><a class="hw-link-button" href="#gebaeude">Gebäudebedarf schätzen</a><button class="hw-link-button" data-hw-legacy-shelf>Frühere Quellenablage (${project.saved.length})</button>', '<a class="hw-link-button" href="#produkte">Produkte suchen</a>')
 edit("search-shell.js", 'Herstellerbilder und Zeichnungen dienen derzeit der lokalen Entwurfsprüfung. Lignumdata wird im vereinbarten akademischen Rahmen genutzt; das Angebot wird nicht gespiegelt.', 'Die Produktkarten zeigen eigene Querschnittsschemata. Die Originalquellen findest du in den Produktdetails.')
 edit("search-shell.js", '<button type="button" data-hw-map-mode="project" aria-pressed="false">Mein Vorhaben</button>', '')

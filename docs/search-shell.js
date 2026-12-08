@@ -21,7 +21,7 @@ async function hwRenderPage(){
  try{
   await hwSetup();if(ticket!==hw.ticket)return;
   if(hw.page==='planen'){
-   v2Entry='building';$('#workspace').innerHTML='<div class="hw-house-heading"><h1>Produkte am Haus entdecken</h1><a class="hw-direct-search" href="#produkte">Direkt suchen</a></div><div id="v2-building-entry"></div>';
+   v2Entry='building';$('#workspace').innerHTML='<div class="hw-house-heading"><h1>Produkte am Haus entdecken</h1><div><a class="hw-direct-search" href="testfaelle.html">Testfälle</a> <a class="hw-direct-search" href="#produkte">Direkt suchen</a></div></div><div id="v2-building-entry"></div>';
    await hausschnittLaden();if(ticket!==hw.ticket)return;await hausschnittInstall();
   }else if(hw.page==='produkte'){
    $('#workspace').innerHTML='<section id="house-products" class="hp-library hw-catalog" aria-labelledby="hp-title"></section>';hpRender();
@@ -31,7 +31,7 @@ async function hwRenderPage(){
   else if(hw.page==='gebaeude'){v2Entry='building';$('#workspace').innerHTML='<header class="hw-project-heading"><h1>Gebäudebedarf schätzen</h1><a href="#vorhaben">Zum Vorhaben ↗</a></header><div id="v2-building-entry">'+v2BuildingEntry()+'</div>';v2InstallBuildingExtras();document.querySelector('.building-estimate-more').open=true;const density=document.getElementById('building-density');density?.closest('.field')?.insertAdjacentHTML('beforebegin',buildingSelect('building-moisture','Einbau-/Feuchteumfeld',{unknown:'Noch offen',heated_interior:'Beheizter Innenraum',unheated_protected:'Unbeheizt, geschützt',exposed:'Witterung ausgesetzt'},buildingInput.moisture_context||'unknown'));await renderBuildingEstimate();}
   else if(hw.page==='quellen')renderProducerCatalog();
   else if(hw.page==='entdecken')renderDiscover();
-  else $('#workspace').innerHTML=`<section class="hw-information"><h1>Über die Daten</h1><p>Diese öffentliche Fassung enthält das Haus, die Produktsuche, die Karte und eine Merkliste im Browser. Quellen und Masse haben den dokumentierten Stand vom 28.10.2026.</p><p>Holzherkunft, Anbieterstandort, technische Eignung und Lieferlos sind eigenständige Angaben. Ein fehlender Eintrag bedeutet nicht, dass es kein entsprechendes Angebot gibt.</p><a class="hw-link-button" href="#produkte">Produkte suchen</a><p>Die Produktkarten zeigen eigene Querschnittsschemata. Die Originalquellen findest du in den Produktdetails.</p></section>`;
+  else $('#workspace').innerHTML=`<section class="hw-information"><h1>Über die Daten</h1><p>Diese öffentliche Fassung enthält das Haus, die Produktsuche, die Karte und eine Merkliste im Browser. Grundbestand 28.10.2026, Ergänzungen 08.12.2026.</p><p>Holzherkunft, Anbieterstandort, technische Eignung und Lieferlos sind eigenständige Angaben. Ein fehlender Eintrag bedeutet nicht, dass es kein entsprechendes Angebot gibt.</p><a class="hw-link-button" href="#produkte">Produkte suchen</a><p>Die Produktkarten zeigen eigene Querschnittsschemata. Die Originalquellen findest du in den Produktdetails.</p></section>`;
   if(ticket!==hw.ticket)return;hwUpgrade();if(hw.regionOpen)hwShowRegion();
  }catch(error){if(ticket===hw.ticket)$('#workspace').innerHTML=empty('Ansicht konnte nicht geladen werden.',error.message);}
  finally{if(ticket===hw.ticket){workspace.inert=false;workspace.removeAttribute('aria-busy');}}

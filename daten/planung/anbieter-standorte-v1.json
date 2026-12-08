@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_on": "2026-10-27",
+  "checked_on": "2026-12-08",
   "scope": "Ergänzende Standorte der bereits erfassten Kataloganbieter. Keine Artikel-Werkszuordnung oder Rohholzherkunft.",
   "coordinate_rule": "PLZ-Referenzpunkte aus geo.admin.ch, keine Einzeladressverifikation. Bestehende Herstellerstichprobe ergänzen, nicht überschreiben.",
   "providers": [
@@ -16,6 +16,10 @@
     {"producer":"CLT Suisse","sites":[
       {"street":"Bollstrasse 68","postal_code":"3076","locality":"Worb","canton":"BE","country":"CH","lat":46.93,"lon":7.563,"source":"https://www.clt-suisse.ch/de/","coordinate_source":"Bestehende geprüfte Ortsnäherung OLWO, Herstellerstichprobe 2026-09-18","coordinate_status":"Näherung Gemeindeebene, keine Adressverifikation","role":"Deutschschweizer Kontakt: OLWO AG"},
       {"street":"ZA La Chaux","postal_code":"1430","locality":"Orges","canton":"VD","country":"CH","lat":46.812565,"lon":6.580655,"source":"https://www.clt-suisse.ch/de/","coordinate_source":"https://api3.geo.admin.ch/rest/services/ech/SearchServer?searchText=1430&type=locations&origins=zipcode&sr=4326","coordinate_status":"PLZ-Referenzpunkt, keine Adressverifikation","role":"Kontakt Romandie: JPF-Ducret SA"}
-    ]}
+    ]},
+    {"producer":"Alpin Massivholz","sites":[{"street":"Aufeldstrasse 9","postal_code":"5417","locality":"Untersiggenthal","canton":"AG","country":"CH","lat":47.503838,"lon":8.256241,"source":"https://www.alpin-massivholz.ch/kontakt/","role":"Kontaktadresse laut Anschrift, Postleitzahlpunkt","coordinate_status":"PLZ-Referenzpunkt, keine Adressverifikation","coordinate_source":"https://api3.geo.admin.ch/rest/services/ech/SearchServer?searchText=5417&type=locations&origins=zipcode&sr=4326"}]},
+    {"producer":"Zanella Hobelwerk","sites":[{"street":"Industriestrasse 40","postal_code":"3946","locality":"Turtmann","canton":"VS","country":"CH","lat":46.301811,"lon":7.71343,"source":"https://zanellaholz.ch/hobelwerk/","role":"Hobelwerk laut Anbieter, Postleitzahlpunkt Turtmann","coordinate_status":"PLZ-Referenzpunkt, keine Adressverifikation","coordinate_source":"https://api3.geo.admin.ch/rest/services/ech/SearchServer?searchText=3946&type=locations&origins=zipcode&sr=4326"}]},
+    {"producer":"Filippi SA","sites":[{"street":"Via San Gottardo 6","postal_code":"6780","locality":"Airolo","canton":"TI","country":"CH","lat":46.538456,"lon":8.592828,"source":"https://www.filippi-sa.ch/contatti/","role":"Kontaktadresse, Postleitzahlpunkt","coordinate_status":"PLZ-Referenzpunkt, keine Adressverifikation","coordinate_source":"https://api3.geo.admin.ch/rest/services/ech/SearchServer?searchText=6780&type=locations&origins=zipcode&sr=4326"}]},
+    {"producer":"Sägerei Züst","sites":[{"street":"","postal_code":"7232","locality":"Furna","canton":"GR","country":"CH","lat":46.911137,"lon":9.666916,"source":"https://www.zuest-saegerei.ch/unsere-produkte/","role":"Anbieterort Furna, Postleitzahlpunkt","coordinate_status":"PLZ-Referenzpunkt, keine Adressverifikation","coordinate_source":"https://api3.geo.admin.ch/rest/services/ech/SearchServer?searchText=7232&type=locations&origins=zipcode&sr=4326"}]}
   ]
 }

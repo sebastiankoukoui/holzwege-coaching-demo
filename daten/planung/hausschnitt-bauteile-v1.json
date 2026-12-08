@@ -946,12 +946,14 @@
           "funktion": "Bewitterter Gehbelag",
           "holz": true,
           "produktgruppen": [],
-          "typen_v2": [],
-          "search_types": [],
-          "note": "Holzart, Dauerhaftigkeit, Feuchtedetails und Herkunft des konkreten Dielenprodukts prüfen.",
-          "unmapped_options": [
-            "Terrassendiele / Terrassenrost"
+          "typen_v2": [
+            "terrassendiele"
           ],
+          "search_types": [
+            "terrassendiele"
+          ],
+          "note": "Holzart, Dauerhaftigkeit, Feuchtedetails und Herkunft des konkreten Dielenprodukts prüfen.",
+          "unmapped_options": [],
           "references": [
             {
               "title": "Eisenring: Terrassensortiment; Herkunft pro Ausführung prüfen",

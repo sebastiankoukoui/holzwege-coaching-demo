@@ -146,6 +146,52 @@
             "30",
             "50"
           ]
+        },
+        {
+          "id": "terrassendiele",
+          "label": "Terrassendiele",
+          "aliases": [
+            "Terrassenboden",
+            "Terrassendielen",
+            "Holzrost"
+          ],
+          "description": "Massivholzdielen für bewitterte Gehbeläge.",
+          "default_unit": "m²",
+          "allowed_units": [
+            "m²",
+            "m",
+            "Stk"
+          ],
+          "dimension_fields": [
+            {
+              "id": "thickness_mm",
+              "label": "Dicke",
+              "unit": "mm"
+            },
+            {
+              "id": "width_mm",
+              "label": "Breite",
+              "unit": "mm"
+            },
+            {
+              "id": "length_mm",
+              "label": "Länge",
+              "unit": "mm"
+            }
+          ],
+          "woodbuilding_context": "holzbau_und_ausbau",
+          "lignum_area": [
+            "bekleidung"
+          ],
+          "trade_terms": [
+            "Terrassendiele",
+            "Terrassenboden"
+          ],
+          "business_categories": [
+            "30",
+            "50",
+            "60"
+          ]
         }
       ]
     },

@@ -11,6 +11,13 @@
         20,
         21
       ]
+    },
+    "blumer-bauholz-2026": {
+      "url": "https://www.blumer-lehmann.com/dam/Holzindustrie/Dokumente/Produktekatalog/bauholz-katalog-blumer-lehmann.pdf",
+      "pdf_page": 1,
+      "printed_pages": [
+        9
+      ]
     }
   },
   "products": {
@@ -546,6 +553,240 @@
         },
         "product_description": "Fichte (CH), C24, technisch getrocknet (KD), kalibriert gefräst und gekappt. Eigene Querschnittsausführung; die Suchgruppe Latten ist keine Zusicherung für eine konkrete Bauanwendung.",
         "reviewed_basis": "Einzeln geprüfte Katalogzeile im Abschnitt DOPPELLATTEN FICHTE (CH), C24, KALIBRIERT GEFRÄST"
+      }
+    },
+    "blumer-catalog:24b7d858ee4ccfef401e": {
+      "source_id": "s-ced6de4580865259d3b2",
+      "expected_fields": {
+        "source_locator": "PDF-Seite 1, Hälfte 2, Zeile 11",
+        "family": "Kantholz fichte/tanne",
+        "deck_width_mm": 160,
+        "thickness_mm": 80,
+        "length_mm": 5000,
+        "grade": "C24",
+        "origin_region": "CH"
+      },
+      "patch": {
+        "width_mm": 160,
+        "height_mm": 80,
+        "facts_checked_on": "2026-12-08",
+        "geometry_status": "Rechteckiger Querschnitt gemäss Einschnittmass des Anbieters",
+        "dimension_evidence": {
+          "width_mm": {
+            "source_field": "Deckbreite",
+            "value_mm": 160,
+            "interpretation": "Querschnittsbreite im Abschnitt für frisches, rechteckiges Kantholz. Der Hersteller nennt das Einschnittmass als Verrechnungsmass."
+          }
+        },
+        "material_construction": "Frisch eingeschnittenes, sägerohes Kantholz. Einschnittmass laut Katalog. Holzfeuchte und Endmass für den Entwurf bestätigen."
+      }
+    },
+    "blumer-catalog:3a211859ca2c4f4b1afb": {
+      "source_id": "s-ced6de4580865259d3b2",
+      "expected_fields": {
+        "source_locator": "PDF-Seite 1, Hälfte 2, Zeile 18",
+        "family": "Kantholz fichte/tanne",
+        "deck_width_mm": 120,
+        "thickness_mm": 120,
+        "length_mm": 5000,
+        "grade": "C24",
+        "origin_region": "CH"
+      },
+      "patch": {
+        "width_mm": 120,
+        "height_mm": 120,
+        "facts_checked_on": "2026-12-08",
+        "geometry_status": "Rechteckiger Querschnitt gemäss Einschnittmass des Anbieters",
+        "dimension_evidence": {
+          "width_mm": {
+            "source_field": "Deckbreite",
+            "value_mm": 120,
+            "interpretation": "Querschnittsbreite im Abschnitt für frisches, rechteckiges Kantholz. Der Hersteller nennt das Einschnittmass als Verrechnungsmass."
+          }
+        },
+        "material_construction": "Frisch eingeschnittenes, sägerohes Kantholz. Einschnittmass laut Katalog. Holzfeuchte und Endmass für den Entwurf bestätigen."
+      }
+    },
+    "blumer-catalog:6d2151e8497c370b8b08": {
+      "source_id": "s-ced6de4580865259d3b2",
+      "expected_fields": {
+        "source_locator": "PDF-Seite 1, Hälfte 2, Zeile 17",
+        "family": "Kantholz fichte/tanne",
+        "deck_width_mm": 160,
+        "thickness_mm": 100,
+        "length_mm": 5000,
+        "grade": "C24",
+        "origin_region": "CH"
+      },
+      "patch": {
+        "width_mm": 160,
+        "height_mm": 100,
+        "facts_checked_on": "2026-12-08",
+        "geometry_status": "Rechteckiger Querschnitt gemäss Einschnittmass des Anbieters",
+        "dimension_evidence": {
+          "width_mm": {
+            "source_field": "Deckbreite",
+            "value_mm": 160,
+            "interpretation": "Querschnittsbreite im Abschnitt für frisches, rechteckiges Kantholz. Der Hersteller nennt das Einschnittmass als Verrechnungsmass."
+          }
+        },
+        "material_construction": "Frisch eingeschnittenes, sägerohes Kantholz. Einschnittmass laut Katalog. Holzfeuchte und Endmass für den Entwurf bestätigen."
+      }
+    },
+    "blumer-catalog:83c5b09adf783c722f53": {
+      "source_id": "s-ced6de4580865259d3b2",
+      "expected_fields": {
+        "source_locator": "PDF-Seite 1, Hälfte 2, Zeile 13",
+        "family": "Kantholz fichte/tanne",
+        "deck_width_mm": 100,
+        "thickness_mm": 100,
+        "length_mm": 5000,
+        "grade": "C24",
+        "origin_region": "CH"
+      },
+      "patch": {
+        "width_mm": 100,
+        "height_mm": 100,
+        "facts_checked_on": "2026-12-08",
+        "geometry_status": "Rechteckiger Querschnitt gemäss Einschnittmass des Anbieters",
+        "dimension_evidence": {
+          "width_mm": {
+            "source_field": "Deckbreite",
+            "value_mm": 100,
+            "interpretation": "Querschnittsbreite im Abschnitt für frisches, rechteckiges Kantholz. Der Hersteller nennt das Einschnittmass als Verrechnungsmass."
+          }
+        },
+        "material_construction": "Frisch eingeschnittenes, sägerohes Kantholz. Einschnittmass laut Katalog. Holzfeuchte und Endmass für den Entwurf bestätigen."
+      }
+    },
+    "blumer-catalog:8614a8dee1f6db89f4f9": {
+      "source_id": "s-ced6de4580865259d3b2",
+      "expected_fields": {
+        "source_locator": "PDF-Seite 1, Hälfte 2, Zeile 14",
+        "family": "Kantholz fichte/tanne",
+        "deck_width_mm": 120,
+        "thickness_mm": 100,
+        "length_mm": 5000,
+        "grade": "C24",
+        "origin_region": "CH"
+      },
+      "patch": {
+        "width_mm": 120,
+        "height_mm": 100,
+        "facts_checked_on": "2026-12-08",
+        "geometry_status": "Rechteckiger Querschnitt gemäss Einschnittmass des Anbieters",
+        "dimension_evidence": {
+          "width_mm": {
+            "source_field": "Deckbreite",
+            "value_mm": 120,
+            "interpretation": "Querschnittsbreite im Abschnitt für frisches, rechteckiges Kantholz. Der Hersteller nennt das Einschnittmass als Verrechnungsmass."
+          }
+        },
+        "material_construction": "Frisch eingeschnittenes, sägerohes Kantholz. Einschnittmass laut Katalog. Holzfeuchte und Endmass für den Entwurf bestätigen."
+      }
+    },
+    "blumer-catalog:ad19a5566535bc2656e0": {
+      "source_id": "s-ced6de4580865259d3b2",
+      "expected_fields": {
+        "source_locator": "PDF-Seite 1, Hälfte 2, Zeile 15",
+        "family": "Kantholz fichte/tanne",
+        "deck_width_mm": 140,
+        "thickness_mm": 100,
+        "length_mm": 5000,
+        "grade": "C24",
+        "origin_region": "CH"
+      },
+      "patch": {
+        "width_mm": 140,
+        "height_mm": 100,
+        "facts_checked_on": "2026-12-08",
+        "geometry_status": "Rechteckiger Querschnitt gemäss Einschnittmass des Anbieters",
+        "dimension_evidence": {
+          "width_mm": {
+            "source_field": "Deckbreite",
+            "value_mm": 140,
+            "interpretation": "Querschnittsbreite im Abschnitt für frisches, rechteckiges Kantholz. Der Hersteller nennt das Einschnittmass als Verrechnungsmass."
+          }
+        },
+        "material_construction": "Frisch eingeschnittenes, sägerohes Kantholz. Einschnittmass laut Katalog. Holzfeuchte und Endmass für den Entwurf bestätigen."
+      }
+    },
+    "blumer-catalog:af6c8a9bae6bd6ebd8de": {
+      "source_id": "s-ced6de4580865259d3b2",
+      "expected_fields": {
+        "source_locator": "PDF-Seite 1, Hälfte 2, Zeile 9",
+        "family": "Kantholz fichte/tanne",
+        "deck_width_mm": 100,
+        "thickness_mm": 80,
+        "length_mm": 5000,
+        "grade": "C24",
+        "origin_region": "CH"
+      },
+      "patch": {
+        "width_mm": 100,
+        "height_mm": 80,
+        "facts_checked_on": "2026-12-08",
+        "geometry_status": "Rechteckiger Querschnitt gemäss Einschnittmass des Anbieters",
+        "dimension_evidence": {
+          "width_mm": {
+            "source_field": "Deckbreite",
+            "value_mm": 100,
+            "interpretation": "Querschnittsbreite im Abschnitt für frisches, rechteckiges Kantholz. Der Hersteller nennt das Einschnittmass als Verrechnungsmass."
+          }
+        },
+        "material_construction": "Frisch eingeschnittenes, sägerohes Kantholz. Einschnittmass laut Katalog. Holzfeuchte und Endmass für den Entwurf bestätigen."
+      }
+    },
+    "blumer-catalog:d47a6d1d13baef1d12c0": {
+      "source_id": "s-ced6de4580865259d3b2",
+      "expected_fields": {
+        "source_locator": "PDF-Seite 1, Hälfte 2, Zeile 7",
+        "family": "Kantholz fichte/tanne",
+        "deck_width_mm": 80,
+        "thickness_mm": 80,
+        "length_mm": 5000,
+        "grade": "C24",
+        "origin_region": "CH"
+      },
+      "patch": {
+        "width_mm": 80,
+        "height_mm": 80,
+        "facts_checked_on": "2026-12-08",
+        "geometry_status": "Rechteckiger Querschnitt gemäss Einschnittmass des Anbieters",
+        "dimension_evidence": {
+          "width_mm": {
+            "source_field": "Deckbreite",
+            "value_mm": 80,
+            "interpretation": "Querschnittsbreite im Abschnitt für frisches, rechteckiges Kantholz. Der Hersteller nennt das Einschnittmass als Verrechnungsmass."
+          }
+        },
+        "material_construction": "Frisch eingeschnittenes, sägerohes Kantholz. Einschnittmass laut Katalog. Holzfeuchte und Endmass für den Entwurf bestätigen."
+      }
+    },
+    "blumer-catalog:f65fc8d6e014475d8b14": {
+      "source_id": "s-ced6de4580865259d3b2",
+      "expected_fields": {
+        "source_locator": "PDF-Seite 1, Hälfte 2, Zeile 10",
+        "family": "Kantholz fichte/tanne",
+        "deck_width_mm": 120,
+        "thickness_mm": 80,
+        "length_mm": 5000,
+        "grade": "C24",
+        "origin_region": "CH"
+      },
+      "patch": {
+        "width_mm": 120,
+        "height_mm": 80,
+        "facts_checked_on": "2026-12-08",
+        "geometry_status": "Rechteckiger Querschnitt gemäss Einschnittmass des Anbieters",
+        "dimension_evidence": {
+          "width_mm": {
+            "source_field": "Deckbreite",
+            "value_mm": 120,
+            "interpretation": "Querschnittsbreite im Abschnitt für frisches, rechteckiges Kantholz. Der Hersteller nennt das Einschnittmass als Verrechnungsmass."
+          }
+        },
+        "material_construction": "Frisch eingeschnittenes, sägerohes Kantholz. Einschnittmass laut Katalog. Holzfeuchte und Endmass für den Entwurf bestätigen."
       }
     }
   }

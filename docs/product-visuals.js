@@ -6,7 +6,7 @@
  window.productMediaMode=()=>mode;
  window.setProductMediaMode=value=>{mode=value==='schema'?'schema':'photo';try{localStorage.setItem('holzwege.images.v1',mode);}catch{}};
  const mediaURL=value=>/^\/api\/producer-files\/media:[a-z0-9-]+$/.test(value||'')?value:'#';
- const names={bsh:'Brettschichtholz',balkenschichtholz:'Duo / Trio',stabschichtholz:'Stabschichtholz',furnierschichtholz:'Furnierschichtholz (LVL)',clt_bsp:'Brettsperrholz (CLT)',dreischichtplatte:'Dreischichtplatte',sperrholz:'Sperrholz',brettstapel_element:'Gedübelter Brettstapel',massivholz_wandelement:'Gedübeltes Wandelement',osb:'OSB',spanplatte:'Spanplatte',faserplatte:'MDF / HDF',hartfaserplatte:'Hartfaserplatte',holzfaserdammmatte:'Holzfaserdämmmatte',holzfaserdammplatte:'Holzfaserdämmplatte',holzwolleplatte:'Holzwolleplatte',einschicht_massivholzplatte:'Einschichtplatte',massivholzplatte_mehrschicht:'Massivholzplatte',dachlatte:'Dachlatten',konterlatte:'Latten',vollholz_konstruktionsholz:'Bauholz / Kantholz',kvh:'Konstruktionsvollholz',schalungsbrett:'Schalungsbretter',fassadenbekleidung_holz:'Fassadenbretter',innenbekleidung_holz:'Innenbekleidung'};
+ const names={bsh:'Brettschichtholz',balkenschichtholz:'Duo / Trio',stabschichtholz:'Stabschichtholz',furnierschichtholz:'Furnierschichtholz (LVL)',clt_bsp:'Brettsperrholz (CLT)',dreischichtplatte:'Dreischichtplatte',sperrholz:'Sperrholz',brettstapel_element:'Gedübelter Brettstapel',massivholz_wandelement:'Gedübeltes Wandelement',osb:'OSB',spanplatte:'Spanplatte',faserplatte:'MDF / HDF',hartfaserplatte:'Hartfaserplatte',holzfaserdammmatte:'Holzfaserdämmmatte',holzfaserdammplatte:'Holzfaserdämmplatte',holzwolleplatte:'Holzwolleplatte',einschicht_massivholzplatte:'Einschichtplatte',massivholzplatte_mehrschicht:'Massivholzplatte',dachlatte:'Dachlatten',konterlatte:'Latten',vollholz_konstruktionsholz:'Bauholz / Kantholz',kvh:'Konstruktionsvollholz',schalungsbrett:'Schalungsbretter',terrassendiele:'Terrassendiele',fassadenbekleidung_holz:'Fassadenbretter',innenbekleidung_holz:'Innenbekleidung'};
  function typeOf(p,a){return p.visual_type_id||p.reviewed_type_ids?.[0]||(a||p.presentation)?.type_ids?.[0]||({beam:'vollholz_konstruktionsholz',laminated_beam:'bsh',batten:'dachlatte',panel:'dreischichtplatte',wood_panel:'spanplatte',cladding:'fassadenbekleidung_holz',board:'schalungsbrett'}[(a||p.presentation)?.kind])||'other';}
  function palette(p){const wood=(p.species||[]).join('/').toLowerCase();if(/eiche/.test(wood))return ['#c49d66','#aa804b','#dfc6a1','#775d3c'];if(/buche/.test(wood))return ['#d5a78a','#b88266','#efd0ba','#88634b'];if(/lärche|douglasie/.test(wood))return ['#dda775','#bc8051','#f1cf9e','#93663b'];if(/esche/.test(wood))return ['#ddcfaa','#beb087','#f2e7c9','#8b7c59'];return ['#e1c99e','#c3a578','#f2e2c2','#a38a61'];}
  const {prism,texture,profiledBoard,crossedWall,rebatedBoard}=window.pvGeometry;
@@ -54,7 +54,7 @@
   }else if(p.dimension_options?.thickness_mm?.kind==='taper_edge_values'){
    const edges=p.dimension_options.thickness_mm.values,lo=Math.min(...edges),hi=Math.max(...edges),bw=Number(p.width_mm||p.deck_width_mm)||120,s=Math.min(.6,86/bw),w=bw*s,x=30,bottom=126,yl=bottom-hi*s,yr=bottom-lo*s,dx=145,dy=-40;
    art=`<g data-profile="tapered-eaves-board" stroke="${c[3]}" stroke-width=".9"><path d="M${x} ${yl}L${x+w} ${yr}l${dx} ${dy}L${x+dx} ${yl+dy}Z" fill="${c[0]}"/><path d="M${x+w} ${yr}l${dx} ${dy}V${bottom+dy}l${-dx} ${-dy}Z" fill="${c[1]}"/><path d="M${x} ${yl}L${x+w} ${yr}V${bottom}H${x}Z" fill="${c[2]}"/></g>`;caption='Konisches Traufbrett · zwei Kantenstärken '+lo+'/'+hi+' mm · Profilprinzip';
-  }else if(['schalungsbrett','fassadenbekleidung_holz','innenbekleidung_holz'].includes(t)){
+  }else if(['schalungsbrett','fassadenbekleidung_holz','innenbekleidung_holz','terrassendiele'].includes(t)){
    const rhomb=/rhomboid|rhombus/i.test(p.family||''),tongue=/nut.*kamm|nut.*feder|sichtnut/i.test(p.family||'');
    for(let i=0;i<2;i++){
     const x=22+i*69,y=94+i*17,w=57,h=15,dx=118,dy=-57,slant=9;
@@ -64,7 +64,7 @@
     }else if(tongue)art+=profiledBoard({x:18+i*79,y:91+i*20,c});
     else art+=prism({x,y,w,h,dx,dy,c});
    }
-   caption=rhomb?'Rhomboid · schräge Schmalseiten':tongue?'Bekleidung · Nut und Kamm, schematisch':'Bretter · Profil nicht spezifiziert';
+   caption=t==='terrassendiele'?'Terrassendielen · Profil schematisch':rhomb?'Rhomboid · schräge Schmalseiten':tongue?'Bekleidung · Nut und Kamm, schematisch':'Bretter · Profil nicht spezifiziert';
   }else{
    const x=27,y=88,w=95,h=t==='clt_bsp'?34:t==='hartfaserplatte'?5:t==='holzfaserdammmatte'?35:24,dx=126,dy=-52;let f='',s='',top='',defs='',fills={};
    const cross=['clt_bsp','dreischichtplatte','sperrholz','massivholzplatte_mehrschicht'].includes(t);

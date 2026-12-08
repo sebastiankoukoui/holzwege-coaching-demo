@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_on": "2026-10-25",
+  "updated_on": "2026-12-08",
   "note": "Quellengeprüfte Ergänzungen; Produktfamilien, kein Lager-/ERP-Bestand.",
   "products": [
     {
@@ -520,7 +520,8 @@
       "source_id": "reviewed-source:lignatherm-110",
       "source_url": "https://www.lignatherm.ch/produkt/lignatherm-110/",
       "additional_source_ids": [
-        "reviewed-source:lignatherm"
+        "reviewed-source:lignatherm",
+        "reviewed-source:lignatherm-sortiment-2026-10"
       ],
       "source_locator": "Öffentliche Produkt-/Sortimentsseite, geprüft 25.10.2026",
       "source_row": [],
@@ -540,7 +541,24 @@
           "source_id": "reviewed-source:lignatherm"
         }
       ],
-      "dimension_options": {},
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            40,
+            60,
+            80,
+            100,
+            120,
+            140,
+            160,
+            180,
+            200,
+            220,
+            240
+          ]
+        }
+      },
       "geometry_status": "Produktfamilie / Optionen; keine bestätigte Einzelvariante",
       "issues": [
         "Ausführung, technische Eignung, Lieferbarkeit und Lieferlos separat bestätigen."
@@ -554,7 +572,11 @@
       "edge_profiles": [
         "stumpf",
         "Stufenfalz"
-      ]
+      ],
+      "width_mm": 600,
+      "length_mm": 1320,
+      "material_construction": "Formstabile Aufsparrendämmplatte. Bruttoformat 1’320 × 600 mm. 40–120 mm gerade Kante, 140–240 mm Stufenfalz.",
+      "facts_checked_on": "2026-12-08"
     },
     {
       "id": "reviewed:lignatherm-140",
@@ -613,7 +635,8 @@
       "source_id": "reviewed-source:lignatherm-180",
       "source_url": "https://www.lignatherm.ch/produkt/lignatherm-180/",
       "additional_source_ids": [
-        "reviewed-source:lignatherm"
+        "reviewed-source:lignatherm",
+        "reviewed-source:lignatherm-sortiment-2026-10"
       ],
       "source_locator": "Öffentliche Produkt-/Sortimentsseite, geprüft 25.10.2026",
       "source_row": [],
@@ -633,7 +656,16 @@
           "source_id": "reviewed-source:lignatherm"
         }
       ],
-      "dimension_options": {},
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            40,
+            60,
+            80
+          ]
+        }
+      },
       "geometry_status": "Produktfamilie / Optionen; keine bestätigte Einzelvariante",
       "issues": [
         "Ausführung, technische Eignung, Lieferbarkeit und Lieferlos separat bestätigen."
@@ -644,7 +676,10 @@
       "media_alternatives": [],
       "edge_profiles": [
         "Nut und Kamm"
-      ]
+      ],
+      "width_mm": 605,
+      "facts_checked_on": "2026-12-08",
+      "material_construction": "Formstabile Unterdeckplatte aus Schweizer Holz. Brutto-Lieferformate laut Broschüre 10/2026 (L × B × D): 2’550 × 605 × 40/60 mm und 1’880 × 605 × 60/80 mm."
     },
     {
       "id": "reviewed:swisskrono-osb",
@@ -802,6 +837,305 @@
         "Ausführung, technische Eignung, Lieferbarkeit und Lieferlos separat bestätigen."
       ],
       "producer_role": "Eigenproduktion laut Produktseite"
+    },
+    {
+      "id": "reviewed:olwo-ch-dsp-124944",
+      "producer": "OLWO",
+      "family": "OLWO CH-Dreischichtplatte, Fichte",
+      "record_type": "article_variant",
+      "reviewed_type_ids": [
+        "dreischichtplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "source_id": "reviewed-source:olwo-ch-dsp",
+      "source_url": "https://www.olwo.ch/de/r/platten/massivholzplatten/olwo-ch-holz-dreischichtplatten-1703.html",
+      "source_locator": "Sortimentstabelle, Art. 124944",
+      "facts_checked_on": "2026-12-08",
+      "product_description": "Dreilagige Ausbau- bzw. Konstruktionsplatte, Verleimung SWP/2.",
+      "material_construction": "Dreilagige Ausbau- bzw. Konstruktionsplatte, Verleimung SWP/2.",
+      "origin_context": "OLWO deklariert die Dreischichtplatten dieses Sortiments als Fichte aus Schweizer Holz aus eigener Holzproduktion.",
+      "origin_region": "CH",
+      "origin_status": "Produktbezogene Anbieterangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "evidence": "OLWO deklariert die Dreischichtplatten dieses Sortiments als Fichte aus Schweizer Holz aus eigener Holzproduktion.",
+          "scope": "Konkretes Angebot gemäss Quelle. Lieferlos bei Bestellung bestätigen.",
+          "locator": "Sortimentstabelle, Art. 124944",
+          "source_id": "reviewed-source:olwo-ch-dsp"
+        }
+      ],
+      "species": [
+        "Fichte"
+      ],
+      "dimension_options": {},
+      "geometry_status": "Nennmasse der konkreten Katalogausführung",
+      "manufacturer_article_number": "124944",
+      "width_mm": 1250,
+      "thickness_mm": 27,
+      "length_mm": 5000,
+      "grade": "C+/C",
+      "additional_source_ids": [
+        "reviewed-source:olwo-ch-dsp-124944"
+      ],
+      "producer_role": "Anbieter und Holzproduzent laut Produktseite"
+    },
+    {
+      "id": "reviewed:olwo-ch-dsp-125133",
+      "producer": "OLWO",
+      "family": "OLWO CH-Dreischichtplatte, Fichte",
+      "record_type": "article_variant",
+      "reviewed_type_ids": [
+        "dreischichtplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "source_id": "reviewed-source:olwo-ch-dsp",
+      "source_url": "https://www.olwo.ch/de/r/platten/massivholzplatten/olwo-ch-holz-dreischichtplatten-1703.html",
+      "source_locator": "Sortimentstabelle, Art. 125133",
+      "facts_checked_on": "2026-12-08",
+      "product_description": "Dreilagige Ausbau- bzw. Konstruktionsplatte, Verleimung SWP/2.",
+      "material_construction": "Dreilagige Ausbau- bzw. Konstruktionsplatte, Verleimung SWP/2.",
+      "origin_context": "OLWO deklariert die Dreischichtplatten dieses Sortiments als Fichte aus Schweizer Holz aus eigener Holzproduktion.",
+      "origin_region": "CH",
+      "origin_status": "Produktbezogene Anbieterangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "evidence": "OLWO deklariert die Dreischichtplatten dieses Sortiments als Fichte aus Schweizer Holz aus eigener Holzproduktion.",
+          "scope": "Konkretes Angebot gemäss Quelle. Lieferlos bei Bestellung bestätigen.",
+          "locator": "Sortimentstabelle, Art. 125133",
+          "source_id": "reviewed-source:olwo-ch-dsp"
+        }
+      ],
+      "species": [
+        "Fichte"
+      ],
+      "dimension_options": {},
+      "geometry_status": "Nennmasse der konkreten Katalogausführung",
+      "manufacturer_article_number": "125133",
+      "width_mm": 1250,
+      "thickness_mm": 27,
+      "length_mm": 3960,
+      "grade": "B/K",
+      "additional_source_ids": [],
+      "producer_role": "Anbieter und Holzproduzent laut Produktseite"
+    },
+    {
+      "id": "reviewed:olwo-ch-dsp-125134",
+      "producer": "OLWO",
+      "family": "OLWO CH-Dreischichtplatte, Fichte",
+      "record_type": "article_variant",
+      "reviewed_type_ids": [
+        "dreischichtplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "source_id": "reviewed-source:olwo-ch-dsp",
+      "source_url": "https://www.olwo.ch/de/r/platten/massivholzplatten/olwo-ch-holz-dreischichtplatten-1703.html",
+      "source_locator": "Sortimentstabelle, Art. 125134",
+      "facts_checked_on": "2026-12-08",
+      "product_description": "Dreilagige Ausbau- bzw. Konstruktionsplatte, Verleimung SWP/2.",
+      "material_construction": "Dreilagige Ausbau- bzw. Konstruktionsplatte, Verleimung SWP/2.",
+      "origin_context": "OLWO deklariert die Dreischichtplatten dieses Sortiments als Fichte aus Schweizer Holz aus eigener Holzproduktion.",
+      "origin_region": "CH",
+      "origin_status": "Produktbezogene Anbieterangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "evidence": "OLWO deklariert die Dreischichtplatten dieses Sortiments als Fichte aus Schweizer Holz aus eigener Holzproduktion.",
+          "scope": "Konkretes Angebot gemäss Quelle. Lieferlos bei Bestellung bestätigen.",
+          "locator": "Sortimentstabelle, Art. 125134",
+          "source_id": "reviewed-source:olwo-ch-dsp"
+        }
+      ],
+      "species": [
+        "Fichte"
+      ],
+      "dimension_options": {},
+      "geometry_status": "Nennmasse der konkreten Katalogausführung",
+      "manufacturer_article_number": "125134",
+      "width_mm": 1250,
+      "thickness_mm": 27,
+      "length_mm": 3960,
+      "grade": "C+/C",
+      "additional_source_ids": [
+        "reviewed-source:olwo-ch-dsp-125134"
+      ],
+      "producer_role": "Anbieter und Holzproduzent laut Produktseite"
+    },
+    {
+      "id": "reviewed:lignatherm-flex-50",
+      "producer": "Lignatherm",
+      "family": "FLEX 50 · Holzfaserdämmmatte",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "holzfaserdammmatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "source_id": "reviewed-source:lignatherm-flex-50",
+      "source_url": "https://www.lignatherm.ch/produkt/flex-50/",
+      "source_locator": "Produktseite und Broschüre 10/2026, PDF-Seite 15",
+      "facts_checked_on": "2026-12-08",
+      "product_description": "Flexible Holzfaserdämmmatte für das Gefach, z. B. zwischen den Sparren. Rohdichte 50 kg/m³.",
+      "material_construction": "Flexible Holzfaserdämmmatte für das Gefach, z. B. zwischen den Sparren. Rohdichte 50 kg/m³.",
+      "origin_context": "Laut Herstellerbroschüre Handelsprodukt aus dem benachbarten Ausland. Land, Werk und Herkunft der Holzfasern bleiben offen.",
+      "origin_region": null,
+      "origin_status": "Holzherkunft offen",
+      "origin_claims": [],
+      "species": [],
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            40,
+            50,
+            60,
+            80,
+            100,
+            120,
+            140,
+            160,
+            180,
+            200,
+            220,
+            240
+          ]
+        }
+      },
+      "geometry_status": "Produktfamilie mit belegten Optionen oder Ausführung nach Anfrage",
+      "producer_role": "Handelsware laut Produktbroschüre",
+      "additional_source_ids": [
+        "reviewed-source:lignatherm-sortiment-2026-10"
+      ],
+      "width_mm": 575,
+      "length_mm": 1220,
+      "density_kg_m3": 50
+    },
+    {
+      "id": "reviewed:alpin-terrasse-laerche",
+      "producer": "Alpin Massivholz",
+      "family": "Terrassendiele Lärche · Glattkant A/AB",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "terrassendiele"
+      ],
+      "reviewed_kind": "board",
+      "source_id": "reviewed-source:alpin-terrasse-laerche",
+      "source_url": "https://www.alpin-massivholz.ch/produkte-aus-schweizer-holz/",
+      "source_locator": "Abschnitt Terrassen aus regionaler Lärche, astarm A/AB",
+      "facts_checked_on": "2026-12-08",
+      "product_description": "Glattkantdiele 97 × 26 mm, gehobelt und gefast. Nutzlänge beim Anbieter klären.",
+      "material_construction": "Glattkantdiele 97 × 26 mm, gehobelt und gefast. Nutzlänge beim Anbieter klären.",
+      "origin_context": "Auf der Produktseite ist diese Ausführung mit Schweizer Lärche (CH Nord) und Produktion CH bezeichnet.",
+      "origin_region": "CH",
+      "origin_status": "Produktbezogene Anbieterangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "evidence": "Auf der Produktseite ist diese Ausführung mit Schweizer Lärche (CH Nord) und Produktion CH bezeichnet.",
+          "scope": "Konkretes Angebot gemäss Quelle. Lieferlos bei Bestellung bestätigen.",
+          "locator": "Abschnitt Terrassen aus regionaler Lärche, astarm A/AB",
+          "source_id": "reviewed-source:alpin-terrasse-laerche"
+        }
+      ],
+      "species": [
+        "Lärche"
+      ],
+      "dimension_options": {},
+      "geometry_status": "Produktfamilie mit belegten Optionen oder Ausführung nach Anfrage",
+      "width_mm": 97,
+      "thickness_mm": 26,
+      "grade": "A/AB",
+      "surface": "gehobelt und gefast"
+    },
+    {
+      "id": "reviewed:zanella-terrassenboden",
+      "producer": "Zanella Hobelwerk",
+      "family": "Terrassenboden · Hobelware nach Profil",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "terrassendiele"
+      ],
+      "reviewed_kind": "board",
+      "source_id": "reviewed-source:zanella-terrassenboden",
+      "source_url": "https://zanellaholz.ch/hobelwerk/",
+      "source_locator": "Hobelwerk, Herkunft Rohmaterial und Produkte",
+      "facts_checked_on": "2026-12-08",
+      "product_description": "Terrassenboden als Angebot des Hobelwerks. Profil, Holzart und Abmessungen je Ausführung anfragen.",
+      "material_construction": "Terrassenboden als Angebot des Hobelwerks. Profil, Holzart und Abmessungen je Ausführung anfragen.",
+      "origin_context": "Die Sortimentsseite nennt Schweizer und ausländische Holzquellen. Der Herkunftsbeleg für eine konkrete Terrassendiele bleibt offen.",
+      "origin_region": null,
+      "origin_status": "Holzherkunft offen",
+      "origin_claims": [],
+      "species": [],
+      "dimension_options": {},
+      "geometry_status": "Produktfamilie mit belegten Optionen oder Ausführung nach Anfrage",
+      "producer_role": "Hobelwerk und Anbieter"
+    },
+    {
+      "id": "reviewed:filippi-bauholz",
+      "producer": "Filippi SA",
+      "family": "Massivbauholz · Balken nach Mass",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "vollholz_konstruktionsholz"
+      ],
+      "reviewed_kind": "beam",
+      "source_id": "reviewed-source:filippi-bauholz",
+      "source_url": "https://www.filippi-sa.ch/legname-da-costruzione/",
+      "source_locator": "Legname massiccio da costruzione, Produzione und Provenienza",
+      "facts_checked_on": "2026-12-08",
+      "product_description": "Massive Balken und Kleinbalken nach Mass. Festigkeitssortierung und Abmessungen beim Werk anfragen.",
+      "material_construction": "Massive Balken und Kleinbalken nach Mass. Festigkeitssortierung und Abmessungen beim Werk anfragen.",
+      "origin_context": "Filippi nennt Schweizer Tanne/Fichte (abete) und Lärche für dieses Massivholzsortiment. Genauen botanischen Handelsnamen für abete je Ausführung klären.",
+      "origin_region": "CH",
+      "origin_status": "Produktbezogene Anbieterangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "evidence": "Filippi nennt Schweizer Tanne/Fichte (abete) und Lärche für dieses Massivholzsortiment. Genauen botanischen Handelsnamen für abete je Ausführung klären.",
+          "scope": "Konkretes Angebot gemäss Quelle. Lieferlos bei Bestellung bestätigen.",
+          "locator": "Legname massiccio da costruzione, Produzione und Provenienza",
+          "source_id": "reviewed-source:filippi-bauholz"
+        }
+      ],
+      "species": [
+        "Lärche"
+      ],
+      "dimension_options": {},
+      "geometry_status": "Produktfamilie mit belegten Optionen oder Ausführung nach Anfrage",
+      "producer_role": "Sägerei, Eigenproduktion laut Sortimentsseite"
+    },
+    {
+      "id": "reviewed:zuest-bauholz",
+      "producer": "Sägerei Züst",
+      "family": "Bauholz nach Liste",
+      "record_type": "product_family_with_options",
+      "reviewed_type_ids": [
+        "vollholz_konstruktionsholz"
+      ],
+      "reviewed_kind": "beam",
+      "source_id": "reviewed-source:zuest-bauholz",
+      "source_url": "https://www.zuest-saegerei.ch/unsere-produkte/",
+      "source_locator": "Produkte und Herkunftsangabe der Sägerei",
+      "facts_checked_on": "2026-12-08",
+      "product_description": "Bauholz nach Liste, Dimensionen und Festigkeitssortierung anfragen.",
+      "material_construction": "Bauholz nach Liste, Dimensionen und Festigkeitssortierung anfragen.",
+      "origin_context": "Die Sägerei gibt für ihr eigenes Sortiment Holz aus den Wäldern Graubündens an.",
+      "origin_region": "CH",
+      "origin_status": "Produktbezogene Anbieterangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "evidence": "Die Sägerei gibt für ihr eigenes Sortiment Holz aus den Wäldern Graubündens an.",
+          "scope": "Konkretes Angebot gemäss Quelle. Lieferlos bei Bestellung bestätigen.",
+          "locator": "Produkte und Herkunftsangabe der Sägerei",
+          "source_id": "reviewed-source:zuest-bauholz"
+        }
+      ],
+      "species": [],
+      "dimension_options": {},
+      "geometry_status": "Produktfamilie mit belegten Optionen oder Ausführung nach Anfrage",
+      "producer_role": "Sägerei, Eigenproduktion laut Sortimentsseite"
     }
   ],
   "sources": [
@@ -973,6 +1307,78 @@
       "retrieved_at": "2026-10-25",
       "sha256": "",
       "is_pdf": false
+    },
+    {
+      "id": "reviewed-source:olwo-ch-dsp",
+      "producer": "OLWO",
+      "url": "https://www.olwo.ch/de/r/platten/massivholzplatten/olwo-ch-holz-dreischichtplatten-1703.html",
+      "retrieved_at": "2026-12-08",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source:olwo-ch-dsp-124944",
+      "producer": "OLWO",
+      "url": "https://www.olwo.ch/de/p/platten/massivholzplatten/olwo-ch-holz-dreischichtplatten/olwo-ch-dreischicht-fichte-1014078.html",
+      "retrieved_at": "2026-12-08",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source:olwo-ch-dsp-125134",
+      "producer": "OLWO",
+      "url": "https://www.olwo.ch/de/p/platten/massivholzplatten/olwo-ch-holz-dreischichtplatten/olwo-ch-dreischicht-fichte-1014093.html",
+      "retrieved_at": "2026-12-08",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source:lignatherm-sortiment-2026-10",
+      "producer": "Lignatherm",
+      "url": "https://www.lignatherm.ch/wp-content/uploads/2026/10/Schilliger-Holz-Lignatherm-DE-2026-10-Web.pdf",
+      "retrieved_at": "2026-12-08",
+      "kind": "catalog_pdf",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source:lignatherm-flex-50",
+      "producer": "Lignatherm",
+      "url": "https://www.lignatherm.ch/produkt/flex-50/",
+      "retrieved_at": "2026-12-08",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source:alpin-terrasse-laerche",
+      "producer": "Alpin Massivholz",
+      "url": "https://www.alpin-massivholz.ch/produkte-aus-schweizer-holz/",
+      "retrieved_at": "2026-12-08",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source:zanella-terrassenboden",
+      "producer": "Zanella Hobelwerk",
+      "url": "https://zanellaholz.ch/hobelwerk/",
+      "retrieved_at": "2026-12-08",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source:filippi-bauholz",
+      "producer": "Filippi SA",
+      "url": "https://www.filippi-sa.ch/legname-da-costruzione/",
+      "retrieved_at": "2026-12-08",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source:zuest-bauholz",
+      "producer": "Sägerei Züst",
+      "url": "https://www.zuest-saegerei.ch/unsere-produkte/",
+      "retrieved_at": "2026-12-08",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
     }
   ]
 }
