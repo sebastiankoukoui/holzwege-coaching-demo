@@ -1186,7 +1186,7 @@
       "deck_width_mm": null,
       "catalogue_family_key": "despond-parallelbretter",
       "id": "reviewed-20261209:despond-par-sicht-18",
-      "source_id": "s-8be1b56d2e7687f99c8f",
+      "source_id": "reviewed-existing:despond-sciages",
       "source_url": "https://despond.ch/fr/produits/sciages/index.htm"
     },
     {
@@ -1238,7 +1238,7 @@
       "deck_width_mm": null,
       "catalogue_family_key": "despond-parallelbretter",
       "id": "reviewed-20261209:despond-par-sicht-22",
-      "source_id": "s-8be1b56d2e7687f99c8f",
+      "source_id": "reviewed-existing:despond-sciages",
       "source_url": "https://despond.ch/fr/produits/sciages/index.htm"
     },
     {
@@ -1290,7 +1290,7 @@
       "deck_width_mm": null,
       "catalogue_family_key": "despond-parallelbretter",
       "id": "reviewed-20261209:despond-par-sicht-27",
-      "source_id": "s-8be1b56d2e7687f99c8f",
+      "source_id": "reviewed-existing:despond-sciages",
       "source_url": "https://despond.ch/fr/produits/sciages/index.htm"
     },
     {
@@ -1342,7 +1342,7 @@
       "deck_width_mm": null,
       "catalogue_family_key": "despond-parallelbretter",
       "id": "reviewed-20261209:despond-par-sicht-46",
-      "source_id": "s-8be1b56d2e7687f99c8f",
+      "source_id": "reviewed-existing:despond-sciages",
       "source_url": "https://despond.ch/fr/produits/sciages/index.htm"
     },
     {
@@ -1394,7 +1394,7 @@
       "deck_width_mm": null,
       "catalogue_family_key": "despond-parallelbretter",
       "id": "reviewed-20261209:despond-par-industrie-18",
-      "source_id": "s-8be1b56d2e7687f99c8f",
+      "source_id": "reviewed-existing:despond-sciages",
       "source_url": "https://despond.ch/fr/produits/sciages/index.htm"
     },
     {
@@ -1446,7 +1446,7 @@
       "deck_width_mm": null,
       "catalogue_family_key": "despond-parallelbretter",
       "id": "reviewed-20261209:despond-par-industrie-22",
-      "source_id": "s-8be1b56d2e7687f99c8f",
+      "source_id": "reviewed-existing:despond-sciages",
       "source_url": "https://despond.ch/fr/produits/sciages/index.htm"
     },
     {
@@ -1498,7 +1498,7 @@
       "deck_width_mm": null,
       "catalogue_family_key": "despond-parallelbretter",
       "id": "reviewed-20261209:despond-par-industrie-27",
-      "source_id": "s-8be1b56d2e7687f99c8f",
+      "source_id": "reviewed-existing:despond-sciages",
       "source_url": "https://despond.ch/fr/produits/sciages/index.htm"
     },
     {
@@ -1550,7 +1550,7 @@
       "deck_width_mm": null,
       "catalogue_family_key": "despond-parallelbretter",
       "id": "reviewed-20261209:despond-par-industrie-46",
-      "source_id": "s-8be1b56d2e7687f99c8f",
+      "source_id": "reviewed-existing:despond-sciages",
       "source_url": "https://despond.ch/fr/produits/sciages/index.htm"
     },
     {
@@ -5756,14 +5756,6 @@
       "status": "Manuell geprüft"
     },
     {
-      "id": "s-8be1b56d2e7687f99c8f",
-      "url": "https://despond.ch/fr/produits/sciages/index.htm",
-      "producer": "Despond",
-      "retrieved_at": "2026-12-09",
-      "kind": "product_page",
-      "status": "Bestehende Quelle, nachgeprüft"
-    },
-    {
       "id": "reviewed-source-20261209:kaempf",
       "producer": "HZ Kämpf Raperswilen",
       "url": "https://www.hzk.ch/holz/unsere-produkte",
@@ -5926,6 +5918,14 @@
       "kind": "catalog_pdf",
       "status": "Manuell geprüft",
       "title": "Groupe Corbat/Fagus, Katalog A 2026"
+    },
+    {
+      "id": "reviewed-existing:despond-sciages",
+      "url": "https://despond.ch/fr/produits/sciages/index.htm",
+      "producer": "Despond",
+      "retrieved_at": "2026-12-09",
+      "kind": "product_page",
+      "status": "Bestehende Quelle, nachgeprüft"
     }
   ]
 }

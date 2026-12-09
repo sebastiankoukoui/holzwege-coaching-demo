@@ -8,6 +8,7 @@ from product_use import display_product
 import producer_enrichment as enrichment
 import origin_review
 import catalogue_rows
+from collections import Counter
 from contextlib import closing
 from pathlib import Path
 
@@ -29,9 +30,16 @@ def additions(pointer):
     return enrichment.extra_products() if Path(pointer).resolve()==POINTER.resolve() else []
 
 def addition_groups(products):
-    return [dict(id='reviewed-group:'+p['id'],producer=p['producer'],name=p['family'],description=p.get('product_description',''),
-                 product_ids=[p['id']],source_ids=[p['source_id']],variant_records=0,family_records=1,
-                 detail_status='Geprüfte Produktfamilie · Ausführung nach Anfrage') for p in products]
+    groups=[]
+    for product in products:
+        family=product.get('record_type')=='product_family_with_options'
+        groups.append(dict(id='reviewed-group:'+product['id'],producer=product['producer'],name=product['family'],
+                           description=product.get('product_description',''),product_ids=[product['id']],
+                           source_ids=[product['source_id'],*product.get('additional_source_ids',[])],
+                           variant_records=int(not family),family_records=int(family),
+                           detail_status='Geprüfte Angebotsfamilie' if family else 'Dokumentierte Ausführung'))
+    return groups
+
 
 def addition_filter(item,query,view):
     producer=one(query,'producer');q=one(query,'q').casefold();group=one(query,'group');origin=one(query,'origin')
@@ -78,14 +86,22 @@ def summary(pointer=POINTER):
     public['family_records']=types.get('product_family_with_options',0)
     extra=additions(pointer)
     if extra:
-        public['product_records']+=len(extra);public['family_records']+=len(extra);public['product_groups']+=len(extra)
-        public['counts_by_record_type']={**types,'product_family_with_options':types.get('product_family_with_options',0)+len(extra)}
+        by_type=Counter(p['record_type'] for p in extra)
+        families=by_type['product_family_with_options']
+        public['product_records']+=len(extra)
+        public['family_records']+=families
+        public['structured_variants']+=len(extra)-families
+        public['product_groups']+=len(extra)
+        public['counts_by_record_type']=dict(Counter(types)+by_type)
         coverage=[dict(c) for c in metadata['coverage']]
         for p in extra:
             c=next((c for c in coverage if c['name']==p['producer']),None)
             if not c:
-                c=dict(name=p['producer'],groups=0,variant_records=0,family_records=0,note='Quellengeprüfte Ergänzung vom 25.10.2026; Produktfamilien, keine Lagerartikel.');coverage.append(c)
-            c['groups']+=1;c['family_records']+=1
+                c=dict(name=p['producer'],groups=0,variant_records=0,family_records=0,note='Quellengeprüfte Ergänzungen.')
+                coverage.append(c)
+            c['groups']+=1
+            key='family_records' if p['record_type']=='product_family_with_options' else 'variant_records'
+            c[key]+=1
         metadata['coverage']=coverage
         with closing(connect(loc[0])) as con:urls={r[0] for r in con.execute('SELECT url FROM sources')}
         public['distinct_source_urls']+=len({p['source_url'] for p in extra}-urls)
@@ -162,7 +178,10 @@ def detail(id_,pointer=POINTER):
             if row:
                 s=json.loads(row[0]);s['is_pdf']=s.get('local_file','').endswith('.pdf');sources.append(s)
         sources += enrichment.extra_sources_for(p) + origin_review.sources_for(p)
-        sources=list({s['id']:s for s in sources}.values())
+        unique={}
+        for source in sources:
+            unique.setdefault(source['url'], source)
+        sources=list(unique.values())
         return dict(product=display_product(p),sources=sources)
 
 
