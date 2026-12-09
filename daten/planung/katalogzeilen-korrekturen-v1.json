@@ -788,6 +788,2106 @@
         },
         "material_construction": "Frisch eingeschnittenes, sägerohes Kantholz. Einschnittmass laut Katalog. Holzfeuchte und Endmass für den Entwurf bestätigen."
       }
+    },
+    "despond-latten:1bd50a34691ae2cb": {
+      "source_id": "despond-latten",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Latten und Kanthölzer (Lattes et carrelets)",
+        "reviewed_type_ids": [
+          "konterlatte",
+          "vollholz_konstruktionsholz"
+        ],
+        "reviewed_kind": "batten",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": null,
+        "surface": "sägeroh, luftgetrocknet",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Tabelle, Zeile 19",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierter Querschnitt. Länge als Bereich, Festigkeit je Lieferung offen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 100,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 60,
+        "deck_width_mm": null
+      }
+    },
+    "despond-latten:27295fbb4fccb12a": {
+      "source_id": "despond-latten",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Latten und Kanthölzer (Lattes et carrelets)",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": null,
+        "surface": "sägeroh, luftgetrocknet",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Tabelle, Zeile 15",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierter Querschnitt. Länge als Bereich, Festigkeit je Lieferung offen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 50,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 50,
+        "deck_width_mm": null
+      }
+    },
+    "despond-latten:2c8b9338a85bb150": {
+      "source_id": "despond-latten",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Latten und Kanthölzer (Lattes et carrelets)",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": null,
+        "surface": "sägeroh, luftgetrocknet",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Tabelle, Zeile 16",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierter Querschnitt. Länge als Bereich, Festigkeit je Lieferung offen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 60,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 50,
+        "deck_width_mm": null
+      }
+    },
+    "despond-latten:2eb6f5ff9b9e9e53": {
+      "source_id": "despond-latten",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Latten und Kanthölzer (Lattes et carrelets)",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": null,
+        "surface": "sägeroh, luftgetrocknet",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Tabelle, Zeile 14",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierter Querschnitt. Länge als Bereich, Festigkeit je Lieferung offen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 50,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 45,
+        "deck_width_mm": null
+      }
+    },
+    "despond-latten:336bedc2a82f0409": {
+      "source_id": "despond-latten",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Latten und Kanthölzer (Lattes et carrelets)",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": null,
+        "surface": "sägeroh, luftgetrocknet",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Tabelle, Zeile 6",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierter Querschnitt. Länge als Bereich, Festigkeit je Lieferung offen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 80,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 27,
+        "deck_width_mm": null
+      }
+    },
+    "despond-latten:3726e30ed41b144b": {
+      "source_id": "despond-latten",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Latten und Kanthölzer (Lattes et carrelets)",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": null,
+        "surface": "sägeroh, luftgetrocknet",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Tabelle, Zeile 8",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierter Querschnitt. Länge als Bereich, Festigkeit je Lieferung offen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 120,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 27,
+        "deck_width_mm": null
+      }
+    },
+    "despond-latten:41700b5e0876dfeb": {
+      "source_id": "despond-latten",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Latten und Kanthölzer (Lattes et carrelets)",
+        "reviewed_type_ids": [
+          "konterlatte",
+          "vollholz_konstruktionsholz"
+        ],
+        "reviewed_kind": "batten",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": null,
+        "surface": "sägeroh, luftgetrocknet",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Tabelle, Zeile 18",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierter Querschnitt. Länge als Bereich, Festigkeit je Lieferung offen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 80,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 60,
+        "deck_width_mm": null
+      }
+    },
+    "despond-latten:4f290a5c66fe7ce0": {
+      "source_id": "despond-latten",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Latten und Kanthölzer (Lattes et carrelets)",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": null,
+        "surface": "sägeroh, luftgetrocknet",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Tabelle, Zeile 10",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierter Querschnitt. Länge als Bereich, Festigkeit je Lieferung offen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 40,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 40,
+        "deck_width_mm": null
+      }
+    },
+    "despond-latten:58600dcf549db846": {
+      "source_id": "despond-latten",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Latten und Kanthölzer (Lattes et carrelets)",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": null,
+        "surface": "sägeroh, luftgetrocknet",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Tabelle, Zeile 3",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierter Querschnitt. Länge als Bereich, Festigkeit je Lieferung offen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 40,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 27,
+        "deck_width_mm": null
+      }
+    },
+    "despond-latten:6428a23cebbd8342": {
+      "source_id": "despond-latten",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Latten und Kanthölzer (Lattes et carrelets)",
+        "reviewed_type_ids": [
+          "konterlatte",
+          "vollholz_konstruktionsholz"
+        ],
+        "reviewed_kind": "batten",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": null,
+        "surface": "sägeroh, luftgetrocknet",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Tabelle, Zeile 17",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierter Querschnitt. Länge als Bereich, Festigkeit je Lieferung offen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 60,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 60,
+        "deck_width_mm": null
+      }
+    },
+    "despond-latten:649e6a61656ca029": {
+      "source_id": "despond-latten",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Latten und Kanthölzer (Lattes et carrelets)",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": null,
+        "surface": "sägeroh, luftgetrocknet",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Tabelle, Zeile 12",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierter Querschnitt. Länge als Bereich, Festigkeit je Lieferung offen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 50,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 40,
+        "deck_width_mm": null
+      }
+    },
+    "despond-latten:71c73623e7c5167f": {
+      "source_id": "despond-latten",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Latten und Kanthölzer (Lattes et carrelets)",
+        "reviewed_type_ids": [
+          "vollholz_konstruktionsholz"
+        ],
+        "reviewed_kind": "beam",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": null,
+        "surface": "sägeroh, luftgetrocknet",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Tabelle, Zeile 23",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierter Querschnitt. Länge als Bereich, Festigkeit je Lieferung offen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 100,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 100,
+        "deck_width_mm": null
+      }
+    },
+    "despond-latten:8037f1188db8c75c": {
+      "source_id": "despond-latten",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Latten und Kanthölzer (Lattes et carrelets)",
+        "reviewed_type_ids": [
+          "vollholz_konstruktionsholz"
+        ],
+        "reviewed_kind": "beam",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": null,
+        "surface": "sägeroh, luftgetrocknet",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Tabelle, Zeile 21",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierter Querschnitt. Länge als Bereich, Festigkeit je Lieferung offen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 100,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 80,
+        "deck_width_mm": null
+      }
+    },
+    "despond-latten:a06dbead87ce15a6": {
+      "source_id": "despond-latten",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Latten und Kanthölzer (Lattes et carrelets)",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": null,
+        "surface": "sägeroh, luftgetrocknet",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Tabelle, Zeile 5",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierter Querschnitt. Länge als Bereich, Festigkeit je Lieferung offen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 60,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 27,
+        "deck_width_mm": null
+      }
+    },
+    "despond-latten:a3ffcaee32251ebe": {
+      "source_id": "despond-latten",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Latten und Kanthölzer (Lattes et carrelets)",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": null,
+        "surface": "sägeroh, luftgetrocknet",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Tabelle, Zeile 7",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierter Querschnitt. Länge als Bereich, Festigkeit je Lieferung offen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 100,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 27,
+        "deck_width_mm": null
+      }
+    },
+    "despond-latten:a7619939cbecd55e": {
+      "source_id": "despond-latten",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Latten und Kanthölzer (Lattes et carrelets)",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": null,
+        "surface": "sägeroh, luftgetrocknet",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Tabelle, Zeile 2",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierter Querschnitt. Länge als Bereich, Festigkeit je Lieferung offen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 48,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 24,
+        "deck_width_mm": null
+      }
+    },
+    "despond-latten:a9698df89e754c90": {
+      "source_id": "despond-latten",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Latten und Kanthölzer (Lattes et carrelets)",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": null,
+        "surface": "sägeroh, luftgetrocknet",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Tabelle, Zeile 11",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierter Querschnitt. Länge als Bereich, Festigkeit je Lieferung offen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 45,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 40,
+        "deck_width_mm": null
+      }
+    },
+    "despond-latten:acca36dbc672d10e": {
+      "source_id": "despond-latten",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Latten und Kanthölzer (Lattes et carrelets)",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": null,
+        "surface": "sägeroh, luftgetrocknet",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Tabelle, Zeile 4",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierter Querschnitt. Länge als Bereich, Festigkeit je Lieferung offen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 50,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 27,
+        "deck_width_mm": null
+      }
+    },
+    "despond-latten:b519b33ae73b4cbc": {
+      "source_id": "despond-latten",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Latten und Kanthölzer (Lattes et carrelets)",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": null,
+        "surface": "sägeroh, luftgetrocknet",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Tabelle, Zeile 13",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierter Querschnitt. Länge als Bereich, Festigkeit je Lieferung offen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 60,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 40,
+        "deck_width_mm": null
+      }
+    },
+    "despond-latten:da6d1b287e0ae6d2": {
+      "source_id": "despond-latten",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Latten und Kanthölzer (Lattes et carrelets)",
+        "reviewed_type_ids": [
+          "konterlatte"
+        ],
+        "reviewed_kind": "batten",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": null,
+        "surface": "sägeroh, luftgetrocknet",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Tabelle, Zeile 9",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierter Querschnitt. Länge als Bereich, Festigkeit je Lieferung offen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 50,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 30,
+        "deck_width_mm": null
+      }
+    },
+    "despond-latten:eb7c1002179b1f46": {
+      "source_id": "despond-latten",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Latten und Kanthölzer (Lattes et carrelets)",
+        "reviewed_type_ids": [
+          "vollholz_konstruktionsholz"
+        ],
+        "reviewed_kind": "beam",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": null,
+        "surface": "sägeroh, luftgetrocknet",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Tabelle, Zeile 20",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierter Querschnitt. Länge als Bereich, Festigkeit je Lieferung offen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 80,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 80,
+        "deck_width_mm": null
+      }
+    },
+    "despond-latten:fa951bfbfb5a1091": {
+      "source_id": "despond-latten",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Latten und Kanthölzer (Lattes et carrelets)",
+        "reviewed_type_ids": [
+          "vollholz_konstruktionsholz"
+        ],
+        "reviewed_kind": "beam",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": null,
+        "surface": "sägeroh, luftgetrocknet",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Tabelle, Zeile 22",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierter Querschnitt. Länge als Bereich, Festigkeit je Lieferung offen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 120,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 80,
+        "deck_width_mm": null
+      }
+    },
+    "despond-nutkamm:14988c9d88f35a05": {
+      "source_id": "despond-nutkamm",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Nut- und Kammbretter · stumpfe Fuge (Planches rainées-crêtées)",
+        "reviewed_type_ids": [
+          "innenbekleidung_holz"
+        ],
+        "reviewed_kind": "cladding",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": "visible",
+        "surface": "rabotée ou trait de scie visible, Auswahl offen",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Produkttext, Zeile 7",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierte Breite; Deckbreite und zulässige Anwendungen für das Projekt prüfen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 180,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 19,
+        "deck_width_mm": null
+      }
+    },
+    "despond-nutkamm:22ea4c31707d5669": {
+      "source_id": "despond-nutkamm",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Nut- und Kammbretter · stumpfe Fuge (Planches rainées-crêtées)",
+        "reviewed_type_ids": [
+          "innenbekleidung_holz"
+        ],
+        "reviewed_kind": "cladding",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": "visible",
+        "surface": "rabotée ou trait de scie visible, Auswahl offen",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Produkttext, Zeile 7",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierte Breite; Deckbreite und zulässige Anwendungen für das Projekt prüfen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 160,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 19,
+        "deck_width_mm": null
+      }
+    },
+    "despond-nutkamm:38764b28c84baa37": {
+      "source_id": "despond-nutkamm",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Nut- und Kammbretter · stumpfe Fuge (Planches rainées-crêtées)",
+        "reviewed_type_ids": [
+          "innenbekleidung_holz"
+        ],
+        "reviewed_kind": "cladding",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": "visible",
+        "surface": "rabotée ou trait de scie visible, Auswahl offen",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Produkttext, Zeile 7",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierte Breite; Deckbreite und zulässige Anwendungen für das Projekt prüfen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 120,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 19,
+        "deck_width_mm": null
+      }
+    },
+    "despond-nutkamm:38aff49df54b1eb5": {
+      "source_id": "despond-nutkamm",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Nut- und Kammbretter · stumpfe Fuge (Planches rainées-crêtées)",
+        "reviewed_type_ids": [
+          "innenbekleidung_holz"
+        ],
+        "reviewed_kind": "cladding",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": "visible",
+        "surface": "seulement raboté",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Produkttext, Zeile 10",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierte Breite; Deckbreite und zulässige Anwendungen für das Projekt prüfen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 120,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 40,
+        "deck_width_mm": null
+      }
+    },
+    "despond-nutkamm:3d269b7b9500b7bf": {
+      "source_id": "despond-nutkamm",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Nut- und Kammbretter · stumpfe Fuge (Planches rainées-crêtées)",
+        "reviewed_type_ids": [
+          "innenbekleidung_holz"
+        ],
+        "reviewed_kind": "cladding",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": "visible",
+        "surface": "seulement raboté",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Produkttext, Zeile 10",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierte Breite; Deckbreite und zulässige Anwendungen für das Projekt prüfen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 160,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 40,
+        "deck_width_mm": null
+      }
+    },
+    "despond-nutkamm:4205fae62f65354d": {
+      "source_id": "despond-nutkamm",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Nut- und Kammbretter · stumpfe Fuge (Planches rainées-crêtées)",
+        "reviewed_type_ids": [
+          "innenbekleidung_holz"
+        ],
+        "reviewed_kind": "cladding",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": "visible",
+        "surface": "rabotée ou trait de scie visible, Auswahl offen",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Produkttext, Zeile 8",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierte Breite; Deckbreite und zulässige Anwendungen für das Projekt prüfen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 190,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 25,
+        "deck_width_mm": null
+      }
+    },
+    "despond-nutkamm:45e65875f351cfc7": {
+      "source_id": "despond-nutkamm",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Nut- und Kammbretter · stumpfe Fuge (Planches rainées-crêtées)",
+        "reviewed_type_ids": [
+          "innenbekleidung_holz"
+        ],
+        "reviewed_kind": "cladding",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": "non visible (trous tolérés)",
+        "surface": "rabotée ou trait de scie visible, Auswahl offen",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Produkttext, Zeile 13",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierte Breite; Deckbreite und zulässige Anwendungen für das Projekt prüfen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 180,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 19,
+        "deck_width_mm": null
+      }
+    },
+    "despond-nutkamm:47912ac078afe12f": {
+      "source_id": "despond-nutkamm",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Nut- und Kammbretter · stumpfe Fuge (Planches rainées-crêtées)",
+        "reviewed_type_ids": [
+          "innenbekleidung_holz"
+        ],
+        "reviewed_kind": "cladding",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": "non visible (trous tolérés)",
+        "surface": "rabotée ou trait de scie visible, Auswahl offen",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Produkttext, Zeile 14",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierte Breite; Deckbreite und zulässige Anwendungen für das Projekt prüfen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 160,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 25,
+        "deck_width_mm": null
+      }
+    },
+    "despond-nutkamm:6e1cef3266e8cba6": {
+      "source_id": "despond-nutkamm",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Nut- und Kammbretter · stumpfe Fuge (Planches rainées-crêtées)",
+        "reviewed_type_ids": [
+          "innenbekleidung_holz"
+        ],
+        "reviewed_kind": "cladding",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": "non visible (trous tolérés)",
+        "surface": "rabotée ou trait de scie visible, Auswahl offen",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Produkttext, Zeile 13",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierte Breite; Deckbreite und zulässige Anwendungen für das Projekt prüfen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 140,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 19,
+        "deck_width_mm": null
+      }
+    },
+    "despond-nutkamm:701309bfb4d28eb9": {
+      "source_id": "despond-nutkamm",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Nut- und Kammbretter · stumpfe Fuge (Planches rainées-crêtées)",
+        "reviewed_type_ids": [
+          "innenbekleidung_holz"
+        ],
+        "reviewed_kind": "cladding",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": "non visible (trous tolérés)",
+        "surface": "rabotée ou trait de scie visible, Auswahl offen",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Produkttext, Zeile 14",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierte Breite; Deckbreite und zulässige Anwendungen für das Projekt prüfen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 190,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 25,
+        "deck_width_mm": null
+      }
+    },
+    "despond-nutkamm:712a6a2f5fa94d6d": {
+      "source_id": "despond-nutkamm",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Nut- und Kammbretter · stumpfe Fuge (Planches rainées-crêtées)",
+        "reviewed_type_ids": [
+          "innenbekleidung_holz"
+        ],
+        "reviewed_kind": "cladding",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": "visible",
+        "surface": "seulement raboté",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Produkttext, Zeile 10",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierte Breite; Deckbreite und zulässige Anwendungen für das Projekt prüfen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 180,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 40,
+        "deck_width_mm": null
+      }
+    },
+    "despond-nutkamm:74e3de29f6e84bc0": {
+      "source_id": "despond-nutkamm",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Nut- und Kammbretter · stumpfe Fuge (Planches rainées-crêtées)",
+        "reviewed_type_ids": [
+          "innenbekleidung_holz"
+        ],
+        "reviewed_kind": "cladding",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": "non visible (trous tolérés)",
+        "surface": "rabotée ou trait de scie visible, Auswahl offen",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Produkttext, Zeile 15",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierte Breite; Deckbreite und zulässige Anwendungen für das Projekt prüfen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 210,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 38,
+        "deck_width_mm": null
+      }
+    },
+    "despond-nutkamm:770d0c3206a87214": {
+      "source_id": "despond-nutkamm",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Nut- und Kammbretter · stumpfe Fuge (Planches rainées-crêtées)",
+        "reviewed_type_ids": [
+          "innenbekleidung_holz"
+        ],
+        "reviewed_kind": "cladding",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": "visible",
+        "surface": "seulement raboté",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Produkttext, Zeile 10",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierte Breite; Deckbreite und zulässige Anwendungen für das Projekt prüfen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 140,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 40,
+        "deck_width_mm": null
+      }
+    },
+    "despond-nutkamm:78e926576269061e": {
+      "source_id": "despond-nutkamm",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Nut- und Kammbretter · stumpfe Fuge (Planches rainées-crêtées)",
+        "reviewed_type_ids": [
+          "innenbekleidung_holz"
+        ],
+        "reviewed_kind": "cladding",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": "visible",
+        "surface": "seulement raboté",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Produkttext, Zeile 9",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierte Breite; Deckbreite und zulässige Anwendungen für das Projekt prüfen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 210,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 38,
+        "deck_width_mm": null
+      }
+    },
+    "despond-nutkamm:9977f1d6df0e027b": {
+      "source_id": "despond-nutkamm",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Nut- und Kammbretter · stumpfe Fuge (Planches rainées-crêtées)",
+        "reviewed_type_ids": [
+          "innenbekleidung_holz"
+        ],
+        "reviewed_kind": "cladding",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": "non visible (trous tolérés)",
+        "surface": "rabotée ou trait de scie visible, Auswahl offen",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Produkttext, Zeile 13",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierte Breite; Deckbreite und zulässige Anwendungen für das Projekt prüfen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 160,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 19,
+        "deck_width_mm": null
+      }
+    },
+    "despond-nutkamm:b84b2eaad0e7d5ca": {
+      "source_id": "despond-nutkamm",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Nut- und Kammbretter · stumpfe Fuge (Planches rainées-crêtées)",
+        "reviewed_type_ids": [
+          "innenbekleidung_holz"
+        ],
+        "reviewed_kind": "cladding",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": "visible",
+        "surface": "rabotée ou trait de scie visible, Auswahl offen",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Produkttext, Zeile 8",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierte Breite; Deckbreite und zulässige Anwendungen für das Projekt prüfen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 160,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 25,
+        "deck_width_mm": null
+      }
+    },
+    "despond-nutkamm:c93490163e0b1252": {
+      "source_id": "despond-nutkamm",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Nut- und Kammbretter · stumpfe Fuge (Planches rainées-crêtées)",
+        "reviewed_type_ids": [
+          "innenbekleidung_holz"
+        ],
+        "reviewed_kind": "cladding",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": "visible",
+        "surface": "rabotée ou trait de scie visible, Auswahl offen",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Produkttext, Zeile 7",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierte Breite; Deckbreite und zulässige Anwendungen für das Projekt prüfen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 140,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 19,
+        "deck_width_mm": null
+      }
+    },
+    "despond-nutkamm:d93c0da65500ac37": {
+      "source_id": "despond-nutkamm",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Nut- und Kammbretter · stumpfe Fuge (Planches rainées-crêtées)",
+        "reviewed_type_ids": [
+          "innenbekleidung_holz"
+        ],
+        "reviewed_kind": "cladding",
+        "dimension_options": {
+          "length_mm": {
+            "kind": "range",
+            "min": 4000,
+            "max": 5000
+          }
+        },
+        "species": [],
+        "grade": "non visible (trous tolérés)",
+        "surface": "rabotée ou trait de scie visible, Auswahl offen",
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Produkttext, Zeile 13",
+        "geometry_status": "Katalogquerschnitt / Format",
+        "product_description": "Publizierte Breite; Deckbreite und zulässige Anwendungen für das Projekt prüfen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "documented_variant",
+        "width_mm": 120,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": 19,
+        "deck_width_mm": null
+      }
+    },
+    "family:364c1425136b697dd921": {
+      "source_id": "s-364c1425136b697dd921",
+      "expected_fields": {
+        "producer": "Despond"
+      },
+      "patch": {
+        "producer": "Despond",
+        "family": "Gehobelte Bekleidungsbretter auf Anfrage",
+        "reviewed_type_ids": [
+          "fassadenbekleidung_holz",
+          "innenbekleidung_holz"
+        ],
+        "reviewed_kind": "cladding",
+        "dimension_options": {},
+        "species": [],
+        "grade": null,
+        "surface": null,
+        "manufacturer_article_number": null,
+        "origin_region": "CH",
+        "origin_status": "Hersteller-/Labelangabe",
+        "origin_claims": [
+          {
+            "region": "CH",
+            "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+            "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+            "locator": "Herkunftsangabe / Zertifikatsumfang",
+            "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+          }
+        ],
+        "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+        "additional_source_ids": [
+          "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+        ],
+        "source_locator": "Anbietertext Lames rabotées",
+        "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+        "product_description": "Angebot für Aussen und Innen auf Anfrage. Profil, Holzart und Masse erfragen.",
+        "facts_checked_on": "2026-12-09",
+        "producer_role": "Hersteller",
+        "record_type": "product_family_with_options",
+        "width_mm": null,
+        "height_mm": null,
+        "length_mm": null,
+        "thickness_mm": null,
+        "deck_width_mm": null
+      }
+    },
+    "tschopp-platten:05438ddbe15d1271": {
+      "source_id": "tschopp-platten",
+      "expected_fields": {
+        "producer": "Tschopp Holzindustrie"
+      },
+      "patch": {
+        "dimension_options": {},
+        "geometry_status": "Übersicht, konkrete Formate separat erfasst.",
+        "record_type": "table_row_unresolved"
+      }
     }
   }
 }

@@ -1,7 +1,7 @@
 /* Contextual discovery with one compact filter form and a product-only map rail. */
 'use strict';
 const hp={group:'',groups:[],areaActive:false,context:'',type:'',q:'',origin:'CH',producer:'',page:1,dimensions:{},species:'',speciesOptions:[],lengthOperator:'gte',lengthUpper:null,resultView:'list',searchContexts:[],locations:[],verified:false,items:[],ticket:0,saving:false,positions:new Map(),typeCounts:null,emptyShown:false,needOpen:false,draftWoods:[],draftRange:[0,12000],mapRows:[],mapTotal:0,mapPoint:null,mapPage:1,mapDetail:null,mapTicket:0};
-const hpKind=id=>({bsh:'laminated_beam',vollholz_konstruktionsholz:'beam',kvh:'beam',dachlatte:'batten',konterlatte:'batten',fassadenbekleidung_holz:'cladding',innenbekleidung_holz:'cladding',schalungsbrett:'board'}[id]||'panel');
+const hpKind=id=>({bsh:'laminated_beam',vollholz_konstruktionsholz:'beam',kvh:'beam',dachlatte:'batten',konterlatte:'batten',fassadenbekleidung_holz:'cladding',innenbekleidung_holz:'cladding',schalungsbrett:'board',betonschalungsplatte:'wood_panel'}[id]||'panel');
 const hpTypeLabel=id=>({fassadenbekleidung_holz:'Fassadenschalung',vollholz_konstruktionsholz:'Bauholz / Kantholz',balkenschichtholz:'Duo / Trio',innenbekleidung_holz:'Innenbekleidung',dachlatte:'Dachlatten',konterlatte:'Latten',faserplatte:'MDF / HDF'}[id]||v2Spec(id)?.label||id);
 function hpBrowse(){return !!window.hw&&hw.page!=='planen';}
 function hpAreaApplied(){return hp.areaActive&&!(window.hw?.page==='karte'&&(hw.mapMode==='project'||hp.projectMapBrowse));}

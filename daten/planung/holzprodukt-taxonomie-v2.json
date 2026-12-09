@@ -778,6 +778,23 @@
       "description": "Holzbasierte Platten für Beplankung, aussteifende Schichten, Ausbau oder weitere geprüfte Anwendungen. Emissionen, Feuchte- und Brandschutzverhalten werden nicht aus der Plattenbezeichnung abgeleitet.",
       "types": [
         {
+          "id": "betonschalungsplatte",
+          "label": "Betonschalungsplatte",
+          "aliases": ["Schalungstafel", "Schaltafel", "Buttholz"],
+          "description": "Platte für temporäre Betonschalungen. Herstellerangaben zu Einbau und Wiederverwendung prüfen.",
+          "default_unit": "m²",
+          "allowed_units": ["m²", "Stk"],
+          "dimension_fields": [
+            {"id": "thickness_mm", "label": "Dicke", "unit": "mm"},
+            {"id": "width_mm", "label": "Breite", "unit": "mm"},
+            {"id": "length_mm", "label": "Länge", "unit": "mm"}
+          ],
+          "woodbuilding_context": "holzbau_und_ausbau",
+          "lignum_area": ["holzwerkstoff"],
+          "trade_terms": ["Betonschalungsplatte", "Schaltafel"],
+          "business_categories": ["30", "50"]
+        },
+        {
           "id": "osb",
           "label": "OSB-Platte",
           "aliases": [

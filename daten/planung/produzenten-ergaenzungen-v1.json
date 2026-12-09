@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_on": "2026-12-08",
+  "updated_on": "2026-12-09",
   "note": "Quellengeprüfte Ergänzungen; Produktfamilien, kein Lager-/ERP-Bestand.",
   "products": [
     {
@@ -1136,6 +1136,4381 @@
       "dimension_options": {},
       "geometry_status": "Produktfamilie mit belegten Optionen oder Ausführung nach Anfrage",
       "producer_role": "Sägerei, Eigenproduktion laut Sortimentsseite"
+    },
+    {
+      "producer": "Despond",
+      "family": "Sägerohe Parallelbretter",
+      "reviewed_type_ids": [
+        "schalungsbrett"
+      ],
+      "reviewed_kind": "board",
+      "dimension_options": {
+        "length_mm": {
+          "kind": "options",
+          "values": [
+            4000,
+            4500,
+            5000
+          ]
+        }
+      },
+      "species": [],
+      "grade": "Sichtqualität",
+      "surface": "sägeroh, luftgetrocknet",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+        }
+      ],
+      "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Sciages – «Planches parallèles», Sichtqualität, Dicke 18 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Breite gemäss Verfügbarkeit.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": 18,
+      "deck_width_mm": null,
+      "catalogue_family_key": "despond-parallelbretter",
+      "id": "reviewed-20261209:despond-par-sicht-18",
+      "source_id": "s-8be1b56d2e7687f99c8f",
+      "source_url": "https://despond.ch/fr/produits/sciages/index.htm"
+    },
+    {
+      "producer": "Despond",
+      "family": "Sägerohe Parallelbretter",
+      "reviewed_type_ids": [
+        "schalungsbrett"
+      ],
+      "reviewed_kind": "board",
+      "dimension_options": {
+        "length_mm": {
+          "kind": "options",
+          "values": [
+            4000,
+            4500,
+            5000
+          ]
+        }
+      },
+      "species": [],
+      "grade": "Sichtqualität",
+      "surface": "sägeroh, luftgetrocknet",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+        }
+      ],
+      "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Sciages – «Planches parallèles», Sichtqualität, Dicke 22 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Breite gemäss Verfügbarkeit.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": 22,
+      "deck_width_mm": null,
+      "catalogue_family_key": "despond-parallelbretter",
+      "id": "reviewed-20261209:despond-par-sicht-22",
+      "source_id": "s-8be1b56d2e7687f99c8f",
+      "source_url": "https://despond.ch/fr/produits/sciages/index.htm"
+    },
+    {
+      "producer": "Despond",
+      "family": "Sägerohe Parallelbretter",
+      "reviewed_type_ids": [
+        "schalungsbrett"
+      ],
+      "reviewed_kind": "board",
+      "dimension_options": {
+        "length_mm": {
+          "kind": "options",
+          "values": [
+            4000,
+            4500,
+            5000
+          ]
+        }
+      },
+      "species": [],
+      "grade": "Sichtqualität",
+      "surface": "sägeroh, luftgetrocknet",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+        }
+      ],
+      "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Sciages – «Planches parallèles», Sichtqualität, Dicke 27 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Breite gemäss Verfügbarkeit.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": 27,
+      "deck_width_mm": null,
+      "catalogue_family_key": "despond-parallelbretter",
+      "id": "reviewed-20261209:despond-par-sicht-27",
+      "source_id": "s-8be1b56d2e7687f99c8f",
+      "source_url": "https://despond.ch/fr/produits/sciages/index.htm"
+    },
+    {
+      "producer": "Despond",
+      "family": "Sägerohe Parallelbretter",
+      "reviewed_type_ids": [
+        "schalungsbrett"
+      ],
+      "reviewed_kind": "board",
+      "dimension_options": {
+        "length_mm": {
+          "kind": "options",
+          "values": [
+            4000,
+            4500,
+            5000
+          ]
+        }
+      },
+      "species": [],
+      "grade": "Sichtqualität",
+      "surface": "sägeroh, luftgetrocknet",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+        }
+      ],
+      "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Sciages – «Planches parallèles», Sichtqualität, Dicke 46 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Breite gemäss Verfügbarkeit.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": 46,
+      "deck_width_mm": null,
+      "catalogue_family_key": "despond-parallelbretter",
+      "id": "reviewed-20261209:despond-par-sicht-46",
+      "source_id": "s-8be1b56d2e7687f99c8f",
+      "source_url": "https://despond.ch/fr/produits/sciages/index.htm"
+    },
+    {
+      "producer": "Despond",
+      "family": "Sägerohe Parallelbretter",
+      "reviewed_type_ids": [
+        "schalungsbrett"
+      ],
+      "reviewed_kind": "board",
+      "dimension_options": {
+        "length_mm": {
+          "kind": "options",
+          "values": [
+            4000,
+            4500,
+            5000
+          ]
+        }
+      },
+      "species": [],
+      "grade": "Nicht-Sichtqualität",
+      "surface": "sägeroh, luftgetrocknet",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+        }
+      ],
+      "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Sciages – «Planches parallèles», Nicht-Sichtqualität, Dicke 18 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Breite gemäss Verfügbarkeit.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": 18,
+      "deck_width_mm": null,
+      "catalogue_family_key": "despond-parallelbretter",
+      "id": "reviewed-20261209:despond-par-industrie-18",
+      "source_id": "s-8be1b56d2e7687f99c8f",
+      "source_url": "https://despond.ch/fr/produits/sciages/index.htm"
+    },
+    {
+      "producer": "Despond",
+      "family": "Sägerohe Parallelbretter",
+      "reviewed_type_ids": [
+        "schalungsbrett"
+      ],
+      "reviewed_kind": "board",
+      "dimension_options": {
+        "length_mm": {
+          "kind": "options",
+          "values": [
+            4000,
+            4500,
+            5000
+          ]
+        }
+      },
+      "species": [],
+      "grade": "Nicht-Sichtqualität",
+      "surface": "sägeroh, luftgetrocknet",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+        }
+      ],
+      "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Sciages – «Planches parallèles», Nicht-Sichtqualität, Dicke 22 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Breite gemäss Verfügbarkeit.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": 22,
+      "deck_width_mm": null,
+      "catalogue_family_key": "despond-parallelbretter",
+      "id": "reviewed-20261209:despond-par-industrie-22",
+      "source_id": "s-8be1b56d2e7687f99c8f",
+      "source_url": "https://despond.ch/fr/produits/sciages/index.htm"
+    },
+    {
+      "producer": "Despond",
+      "family": "Sägerohe Parallelbretter",
+      "reviewed_type_ids": [
+        "schalungsbrett"
+      ],
+      "reviewed_kind": "board",
+      "dimension_options": {
+        "length_mm": {
+          "kind": "options",
+          "values": [
+            4000,
+            4500,
+            5000
+          ]
+        }
+      },
+      "species": [],
+      "grade": "Nicht-Sichtqualität",
+      "surface": "sägeroh, luftgetrocknet",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+        }
+      ],
+      "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Sciages – «Planches parallèles», Nicht-Sichtqualität, Dicke 27 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Breite gemäss Verfügbarkeit.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": 27,
+      "deck_width_mm": null,
+      "catalogue_family_key": "despond-parallelbretter",
+      "id": "reviewed-20261209:despond-par-industrie-27",
+      "source_id": "s-8be1b56d2e7687f99c8f",
+      "source_url": "https://despond.ch/fr/produits/sciages/index.htm"
+    },
+    {
+      "producer": "Despond",
+      "family": "Sägerohe Parallelbretter",
+      "reviewed_type_ids": [
+        "schalungsbrett"
+      ],
+      "reviewed_kind": "board",
+      "dimension_options": {
+        "length_mm": {
+          "kind": "options",
+          "values": [
+            4000,
+            4500,
+            5000
+          ]
+        }
+      },
+      "species": [],
+      "grade": "Nicht-Sichtqualität",
+      "surface": "sägeroh, luftgetrocknet",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen."
+        }
+      ],
+      "origin_context": "Lignum-30-0010: Geltungsbereich Gesamtproduktion Despond SA in Bulle. Deklaration des konkreten Lieferloses beim Kauf prüfen.",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Sciages – «Planches parallèles», Nicht-Sichtqualität, Dicke 46 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Breite gemäss Verfügbarkeit.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": 46,
+      "deck_width_mm": null,
+      "catalogue_family_key": "despond-parallelbretter",
+      "id": "reviewed-20261209:despond-par-industrie-46",
+      "source_id": "s-8be1b56d2e7687f99c8f",
+      "source_url": "https://despond.ch/fr/produits/sciages/index.htm"
+    },
+    {
+      "producer": "Tschopp Holzindustrie",
+      "family": "Buttholz Schalungsplatte 27 mm",
+      "reviewed_type_ids": [
+        "betonschalungsplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": "beschichtet, Kanten versiegelt",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Lignum-30-0165/A: Gesamtproduktion Schalungsplatten. Handelsware (H20) ist davon ausgenommen."
+        }
+      ],
+      "origin_context": "Lignum-30-0165/A: Gesamtproduktion Schalungsplatten. Handelsware (H20) ist davon ausgenommen.",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Herstellerbroschüre bei Baucenter, S. 3 · Formatdiagramm, 1000 × 500 mm",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Dreischicht-Schalungstafel für temporäre Betonschalung. Technische Anforderungen für Wiederverwendung separat prüfen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 500,
+      "height_mm": null,
+      "length_mm": 1000,
+      "thickness_mm": 27,
+      "deck_width_mm": null,
+      "catalogue_family_key": "tschopp-buttholz",
+      "id": "reviewed-20261209:tschopp-buttholz-27-500-1000",
+      "source_id": "reviewed-source-20261209:buttholz",
+      "source_url": "https://shop.baucenter.ch/Dokumente/TschoppMerkblatt.pdf"
+    },
+    {
+      "producer": "Tschopp Holzindustrie",
+      "family": "Buttholz Schalungsplatte 27 mm",
+      "reviewed_type_ids": [
+        "betonschalungsplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": "beschichtet, Kanten versiegelt",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Lignum-30-0165/A: Gesamtproduktion Schalungsplatten. Handelsware (H20) ist davon ausgenommen."
+        }
+      ],
+      "origin_context": "Lignum-30-0165/A: Gesamtproduktion Schalungsplatten. Handelsware (H20) ist davon ausgenommen.",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Herstellerbroschüre bei Baucenter, S. 3 · Formatdiagramm, 1500 × 500 mm",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Dreischicht-Schalungstafel für temporäre Betonschalung. Technische Anforderungen für Wiederverwendung separat prüfen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 500,
+      "height_mm": null,
+      "length_mm": 1500,
+      "thickness_mm": 27,
+      "deck_width_mm": null,
+      "catalogue_family_key": "tschopp-buttholz",
+      "id": "reviewed-20261209:tschopp-buttholz-27-500-1500",
+      "source_id": "reviewed-source-20261209:buttholz",
+      "source_url": "https://shop.baucenter.ch/Dokumente/TschoppMerkblatt.pdf"
+    },
+    {
+      "producer": "Tschopp Holzindustrie",
+      "family": "Buttholz Schalungsplatte 27 mm",
+      "reviewed_type_ids": [
+        "betonschalungsplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": "beschichtet, Kanten versiegelt",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Lignum-30-0165/A: Gesamtproduktion Schalungsplatten. Handelsware (H20) ist davon ausgenommen."
+        }
+      ],
+      "origin_context": "Lignum-30-0165/A: Gesamtproduktion Schalungsplatten. Handelsware (H20) ist davon ausgenommen.",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Herstellerbroschüre bei Baucenter, S. 3 · Formatdiagramm, 2000 × 500 mm",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Dreischicht-Schalungstafel für temporäre Betonschalung. Technische Anforderungen für Wiederverwendung separat prüfen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 500,
+      "height_mm": null,
+      "length_mm": 2000,
+      "thickness_mm": 27,
+      "deck_width_mm": null,
+      "catalogue_family_key": "tschopp-buttholz",
+      "id": "reviewed-20261209:tschopp-buttholz-27-500-2000",
+      "source_id": "reviewed-source-20261209:buttholz",
+      "source_url": "https://shop.baucenter.ch/Dokumente/TschoppMerkblatt.pdf"
+    },
+    {
+      "producer": "Tschopp Holzindustrie",
+      "family": "Buttholz Schalungsplatte 27 mm",
+      "reviewed_type_ids": [
+        "betonschalungsplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": "beschichtet, Kanten versiegelt",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Lignum-30-0165/A: Gesamtproduktion Schalungsplatten. Handelsware (H20) ist davon ausgenommen."
+        }
+      ],
+      "origin_context": "Lignum-30-0165/A: Gesamtproduktion Schalungsplatten. Handelsware (H20) ist davon ausgenommen.",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Herstellerbroschüre bei Baucenter, S. 3 · Formatdiagramm, 2000 × 1000 mm",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Dreischicht-Schalungstafel für temporäre Betonschalung. Technische Anforderungen für Wiederverwendung separat prüfen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 1000,
+      "height_mm": null,
+      "length_mm": 2000,
+      "thickness_mm": 27,
+      "deck_width_mm": null,
+      "catalogue_family_key": "tschopp-buttholz",
+      "id": "reviewed-20261209:tschopp-buttholz-27-1000-2000",
+      "source_id": "reviewed-source-20261209:buttholz",
+      "source_url": "https://shop.baucenter.ch/Dokumente/TschoppMerkblatt.pdf"
+    },
+    {
+      "producer": "Tschopp Holzindustrie",
+      "family": "Buttholz Schalungsplatte 27 mm",
+      "reviewed_type_ids": [
+        "betonschalungsplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": "beschichtet, Kanten versiegelt",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Lignum-30-0165/A: Gesamtproduktion Schalungsplatten. Handelsware (H20) ist davon ausgenommen."
+        }
+      ],
+      "origin_context": "Lignum-30-0165/A: Gesamtproduktion Schalungsplatten. Handelsware (H20) ist davon ausgenommen.",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Herstellerbroschüre bei Baucenter, S. 3 · Formatdiagramm, 2500 × 500 mm",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Dreischicht-Schalungstafel für temporäre Betonschalung. Technische Anforderungen für Wiederverwendung separat prüfen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 500,
+      "height_mm": null,
+      "length_mm": 2500,
+      "thickness_mm": 27,
+      "deck_width_mm": null,
+      "catalogue_family_key": "tschopp-buttholz",
+      "id": "reviewed-20261209:tschopp-buttholz-27-500-2500",
+      "source_id": "reviewed-source-20261209:buttholz",
+      "source_url": "https://shop.baucenter.ch/Dokumente/TschoppMerkblatt.pdf"
+    },
+    {
+      "producer": "Tschopp Holzindustrie",
+      "family": "Buttholz Schalungsplatte 27 mm",
+      "reviewed_type_ids": [
+        "betonschalungsplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": "beschichtet, Kanten versiegelt",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Lignum-30-0165/A: Gesamtproduktion Schalungsplatten. Handelsware (H20) ist davon ausgenommen."
+        }
+      ],
+      "origin_context": "Lignum-30-0165/A: Gesamtproduktion Schalungsplatten. Handelsware (H20) ist davon ausgenommen.",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Herstellerbroschüre bei Baucenter, S. 3 · Formatdiagramm, 2500 × 1000 mm",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Dreischicht-Schalungstafel für temporäre Betonschalung. Technische Anforderungen für Wiederverwendung separat prüfen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 1000,
+      "height_mm": null,
+      "length_mm": 2500,
+      "thickness_mm": 27,
+      "deck_width_mm": null,
+      "catalogue_family_key": "tschopp-buttholz",
+      "id": "reviewed-20261209:tschopp-buttholz-27-1000-2500",
+      "source_id": "reviewed-source-20261209:buttholz",
+      "source_url": "https://shop.baucenter.ch/Dokumente/TschoppMerkblatt.pdf"
+    },
+    {
+      "producer": "Tschopp Holzindustrie",
+      "family": "Buttholz Schalungsplatte 27 mm",
+      "reviewed_type_ids": [
+        "betonschalungsplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": "beschichtet, Kanten versiegelt",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Lignum-30-0165/A: Gesamtproduktion Schalungsplatten. Handelsware (H20) ist davon ausgenommen."
+        }
+      ],
+      "origin_context": "Lignum-30-0165/A: Gesamtproduktion Schalungsplatten. Handelsware (H20) ist davon ausgenommen.",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Herstellerbroschüre bei Baucenter, S. 3 · Formatdiagramm, 3000 × 500 mm",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Dreischicht-Schalungstafel für temporäre Betonschalung. Technische Anforderungen für Wiederverwendung separat prüfen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 500,
+      "height_mm": null,
+      "length_mm": 3000,
+      "thickness_mm": 27,
+      "deck_width_mm": null,
+      "catalogue_family_key": "tschopp-buttholz",
+      "id": "reviewed-20261209:tschopp-buttholz-27-500-3000",
+      "source_id": "reviewed-source-20261209:buttholz",
+      "source_url": "https://shop.baucenter.ch/Dokumente/TschoppMerkblatt.pdf"
+    },
+    {
+      "producer": "Tschopp Holzindustrie",
+      "family": "Buttholz Schalungsplatte 27 mm",
+      "reviewed_type_ids": [
+        "betonschalungsplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": "beschichtet, Kanten versiegelt",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Lignum-30-0165/A: Gesamtproduktion Schalungsplatten. Handelsware (H20) ist davon ausgenommen."
+        }
+      ],
+      "origin_context": "Lignum-30-0165/A: Gesamtproduktion Schalungsplatten. Handelsware (H20) ist davon ausgenommen.",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Herstellerbroschüre bei Baucenter, S. 3 · Formatdiagramm, 3000 × 1000 mm",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Dreischicht-Schalungstafel für temporäre Betonschalung. Technische Anforderungen für Wiederverwendung separat prüfen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 1000,
+      "height_mm": null,
+      "length_mm": 3000,
+      "thickness_mm": 27,
+      "deck_width_mm": null,
+      "catalogue_family_key": "tschopp-buttholz",
+      "id": "reviewed-20261209:tschopp-buttholz-27-1000-3000",
+      "source_id": "reviewed-source-20261209:buttholz",
+      "source_url": "https://shop.baucenter.ch/Dokumente/TschoppMerkblatt.pdf"
+    },
+    {
+      "producer": "Resurses",
+      "family": "Latten, sägeroh",
+      "reviewed_type_ids": [
+        "konterlatte"
+      ],
+      "reviewed_kind": "batten",
+      "dimension_options": {},
+      "species": [
+        "Fichte",
+        "Tanne"
+      ],
+      "grade": null,
+      "surface": "sägeroh, technisch getrocknet",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:resurses-latten",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Dimensionstabelle, 30/50 mm",
+          "evidence": "Die Produktseite nennt Nadelholz aus Graubünden für dieses Lattensortiment."
+        }
+      ],
+      "origin_context": "Die Produktseite nennt Nadelholz aus Graubünden für dieses Lattensortiment.",
+      "additional_source_ids": [],
+      "source_locator": "Dimensionstabelle, 30/50 mm",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Anbieter nennt Dach/Fassade als Einsatz. Klasse am Produkt nicht publiziert.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 50,
+      "height_mm": null,
+      "length_mm": 5000,
+      "thickness_mm": 30,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:resurses-latte-30-50",
+      "source_id": "reviewed-source-20261209:resurses-latten",
+      "source_url": "https://www.resurses.swiss/produkt/lattensortiment/"
+    },
+    {
+      "producer": "Resurses",
+      "family": "Latten, sägeroh",
+      "reviewed_type_ids": [
+        "konterlatte"
+      ],
+      "reviewed_kind": "batten",
+      "dimension_options": {},
+      "species": [
+        "Fichte",
+        "Tanne"
+      ],
+      "grade": null,
+      "surface": "sägeroh, technisch getrocknet",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:resurses-latten",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Dimensionstabelle, 50/100 mm",
+          "evidence": "Die Produktseite nennt Nadelholz aus Graubünden für dieses Lattensortiment."
+        }
+      ],
+      "origin_context": "Die Produktseite nennt Nadelholz aus Graubünden für dieses Lattensortiment.",
+      "additional_source_ids": [],
+      "source_locator": "Dimensionstabelle, 50/100 mm",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Anbieter nennt Dach/Fassade als Einsatz. Klasse am Produkt nicht publiziert.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 100,
+      "height_mm": null,
+      "length_mm": 5000,
+      "thickness_mm": 50,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:resurses-latte-50-100",
+      "source_id": "reviewed-source-20261209:resurses-latten",
+      "source_url": "https://www.resurses.swiss/produkt/lattensortiment/"
+    },
+    {
+      "producer": "Resurses",
+      "family": "Latten, sägeroh",
+      "reviewed_type_ids": [
+        "konterlatte"
+      ],
+      "reviewed_kind": "batten",
+      "dimension_options": {},
+      "species": [
+        "Fichte",
+        "Tanne"
+      ],
+      "grade": null,
+      "surface": "sägeroh, technisch getrocknet",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:resurses-latten",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Dimensionstabelle, 60/60 mm",
+          "evidence": "Die Produktseite nennt Nadelholz aus Graubünden für dieses Lattensortiment."
+        }
+      ],
+      "origin_context": "Die Produktseite nennt Nadelholz aus Graubünden für dieses Lattensortiment.",
+      "additional_source_ids": [],
+      "source_locator": "Dimensionstabelle, 60/60 mm",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Anbieter nennt Dach/Fassade als Einsatz. Klasse am Produkt nicht publiziert.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 60,
+      "height_mm": null,
+      "length_mm": 5000,
+      "thickness_mm": 60,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:resurses-latte-60-60",
+      "source_id": "reviewed-source-20261209:resurses-latten",
+      "source_url": "https://www.resurses.swiss/produkt/lattensortiment/"
+    },
+    {
+      "producer": "Resurses",
+      "family": "Latten, sägeroh",
+      "reviewed_type_ids": [
+        "konterlatte"
+      ],
+      "reviewed_kind": "batten",
+      "dimension_options": {},
+      "species": [
+        "Fichte",
+        "Tanne"
+      ],
+      "grade": null,
+      "surface": "sägeroh, technisch getrocknet",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:resurses-latten",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Dimensionstabelle, 60/80 mm",
+          "evidence": "Die Produktseite nennt Nadelholz aus Graubünden für dieses Lattensortiment."
+        }
+      ],
+      "origin_context": "Die Produktseite nennt Nadelholz aus Graubünden für dieses Lattensortiment.",
+      "additional_source_ids": [],
+      "source_locator": "Dimensionstabelle, 60/80 mm",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Anbieter nennt Dach/Fassade als Einsatz. Klasse am Produkt nicht publiziert.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 80,
+      "height_mm": null,
+      "length_mm": 5000,
+      "thickness_mm": 60,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:resurses-latte-60-80",
+      "source_id": "reviewed-source-20261209:resurses-latten",
+      "source_url": "https://www.resurses.swiss/produkt/lattensortiment/"
+    },
+    {
+      "producer": "Resurses",
+      "family": "Latten, sägeroh",
+      "reviewed_type_ids": [
+        "konterlatte"
+      ],
+      "reviewed_kind": "batten",
+      "dimension_options": {},
+      "species": [
+        "Fichte",
+        "Tanne"
+      ],
+      "grade": null,
+      "surface": "sägeroh, technisch getrocknet",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:resurses-latten",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Dimensionstabelle, 60/100 mm",
+          "evidence": "Die Produktseite nennt Nadelholz aus Graubünden für dieses Lattensortiment."
+        }
+      ],
+      "origin_context": "Die Produktseite nennt Nadelholz aus Graubünden für dieses Lattensortiment.",
+      "additional_source_ids": [],
+      "source_locator": "Dimensionstabelle, 60/100 mm",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Anbieter nennt Dach/Fassade als Einsatz. Klasse am Produkt nicht publiziert.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 100,
+      "height_mm": null,
+      "length_mm": 5000,
+      "thickness_mm": 60,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:resurses-latte-60-100",
+      "source_id": "reviewed-source-20261209:resurses-latten",
+      "source_url": "https://www.resurses.swiss/produkt/lattensortiment/"
+    },
+    {
+      "producer": "Resurses",
+      "family": "Latten, sägeroh",
+      "reviewed_type_ids": [
+        "konterlatte"
+      ],
+      "reviewed_kind": "batten",
+      "dimension_options": {},
+      "species": [
+        "Fichte",
+        "Tanne"
+      ],
+      "grade": null,
+      "surface": "sägeroh, technisch getrocknet",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:resurses-latten",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Dimensionstabelle, 60/120 mm",
+          "evidence": "Die Produktseite nennt Nadelholz aus Graubünden für dieses Lattensortiment."
+        }
+      ],
+      "origin_context": "Die Produktseite nennt Nadelholz aus Graubünden für dieses Lattensortiment.",
+      "additional_source_ids": [],
+      "source_locator": "Dimensionstabelle, 60/120 mm",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Anbieter nennt Dach/Fassade als Einsatz. Klasse am Produkt nicht publiziert.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 120,
+      "height_mm": null,
+      "length_mm": 5000,
+      "thickness_mm": 60,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:resurses-latte-60-120",
+      "source_id": "reviewed-source-20261209:resurses-latten",
+      "source_url": "https://www.resurses.swiss/produkt/lattensortiment/"
+    },
+    {
+      "producer": "Resurses",
+      "family": "Kantholz",
+      "reviewed_type_ids": [
+        "vollholz_konstruktionsholz"
+      ],
+      "reviewed_kind": "beam",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:resurses-schnittholz",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Schnittholz, Kantholz und Baumeisterholz",
+          "evidence": "Anbieter deklariert das eigene Schnittholz als Schweizer Holz."
+        }
+      ],
+      "origin_context": "Anbieter deklariert das eigene Schnittholz als Schweizer Holz.",
+      "additional_source_ids": [],
+      "source_locator": "Schnittholz, Kantholz und Baumeisterholz",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Angebotsfamilie; konkrete Masse und Klasse anfragen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:resurses-kantholz",
+      "source_id": "reviewed-source-20261209:resurses-schnittholz",
+      "source_url": "https://www.resurses.swiss/produkte/schnittholz/"
+    },
+    {
+      "producer": "Resurses",
+      "family": "Sägerohe Parallelbretter",
+      "reviewed_type_ids": [
+        "schalungsbrett"
+      ],
+      "reviewed_kind": "board",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:resurses-schnittholz",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Schnittholz, Kantholz und Baumeisterholz",
+          "evidence": "Anbieter deklariert das eigene Schnittholz als Schweizer Holz."
+        }
+      ],
+      "origin_context": "Anbieter deklariert das eigene Schnittholz als Schweizer Holz.",
+      "additional_source_ids": [],
+      "source_locator": "Schnittholz, Kantholz und Baumeisterholz",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Angebotsfamilie; konkrete Masse und Klasse anfragen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:resurses-parallel",
+      "source_id": "reviewed-source-20261209:resurses-schnittholz",
+      "source_url": "https://www.resurses.swiss/produkte/schnittholz/"
+    },
+    {
+      "producer": "Resurses",
+      "family": "Gerüstbretter",
+      "reviewed_type_ids": [
+        "schalungsbrett"
+      ],
+      "reviewed_kind": "board",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:resurses-schnittholz",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Schnittholz, Kantholz und Baumeisterholz",
+          "evidence": "Anbieter deklariert das eigene Schnittholz als Schweizer Holz."
+        }
+      ],
+      "origin_context": "Anbieter deklariert das eigene Schnittholz als Schweizer Holz.",
+      "additional_source_ids": [],
+      "source_locator": "Schnittholz, Kantholz und Baumeisterholz",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Angebotsfamilie; konkrete Masse und Klasse anfragen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:resurses-geruest",
+      "source_id": "reviewed-source-20261209:resurses-schnittholz",
+      "source_url": "https://www.resurses.swiss/produkte/schnittholz/"
+    },
+    {
+      "producer": "August Brühwiler",
+      "family": "Konstruktionsholz nach Liste",
+      "reviewed_type_ids": [
+        "vollholz_konstruktionsholz"
+      ],
+      "reviewed_kind": "beam",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Sägewerk nennt Rundholz aus der Region; Labelregister Lignum-30-0058 nennt Gesamtproduktion des Säge- und Leimwerks."
+        }
+      ],
+      "origin_context": "Sägewerk nennt Rundholz aus der Region; Labelregister Lignum-30-0058 nennt Gesamtproduktion des Säge- und Leimwerks.",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Liste Sägereiprodukte",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Angebotsfamilie. Masse und Sortierung auf Anfrage.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:bruehwiler-bauholz",
+      "source_id": "reviewed-source-20261209:bruehwiler-saege",
+      "source_url": "https://bruehwilerag.ch/saegewerk"
+    },
+    {
+      "producer": "August Brühwiler",
+      "family": "Parallelbretter",
+      "reviewed_type_ids": [
+        "schalungsbrett"
+      ],
+      "reviewed_kind": "board",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Sägewerk nennt Rundholz aus der Region; Labelregister Lignum-30-0058 nennt Gesamtproduktion des Säge- und Leimwerks."
+        }
+      ],
+      "origin_context": "Sägewerk nennt Rundholz aus der Region; Labelregister Lignum-30-0058 nennt Gesamtproduktion des Säge- und Leimwerks.",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Liste Sägereiprodukte",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Angebotsfamilie. Masse und Sortierung auf Anfrage.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:bruehwiler-parallel",
+      "source_id": "reviewed-source-20261209:bruehwiler-saege",
+      "source_url": "https://bruehwilerag.ch/saegewerk"
+    },
+    {
+      "producer": "August Brühwiler",
+      "family": "Latten lufttrocken",
+      "reviewed_type_ids": [
+        "konterlatte"
+      ],
+      "reviewed_kind": "batten",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Sägewerk nennt Rundholz aus der Region; Labelregister Lignum-30-0058 nennt Gesamtproduktion des Säge- und Leimwerks."
+        }
+      ],
+      "origin_context": "Sägewerk nennt Rundholz aus der Region; Labelregister Lignum-30-0058 nennt Gesamtproduktion des Säge- und Leimwerks.",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Liste Sägereiprodukte",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Angebotsfamilie. Masse und Sortierung auf Anfrage.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:bruehwiler-latten",
+      "source_id": "reviewed-source-20261209:bruehwiler-saege",
+      "source_url": "https://bruehwilerag.ch/saegewerk"
+    },
+    {
+      "producer": "August Brühwiler",
+      "family": "Konstruktionsvollholz KVH NSI",
+      "reviewed_type_ids": [
+        "kvh"
+      ],
+      "reviewed_kind": "beam",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:bruehwiler-leim",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Leimwerk Fimmelsberg, Produktliste",
+          "evidence": "Anbieter deklariert Schweizer Holz für Leimwerkprodukte und nennt die Belieferung aus seiner Sägerei Balterswil."
+        }
+      ],
+      "origin_context": "Anbieter deklariert Schweizer Holz für Leimwerkprodukte und nennt die Belieferung aus seiner Sägerei Balterswil.",
+      "additional_source_ids": [],
+      "source_locator": "Leimwerk Fimmelsberg, Produktliste",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Individuelle Dimensionen. Produktionsstandort für das Leimholz ist Fimmelsberg; Balterswil ist die benannte vorgelagerte Sägerei.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:bruehwiler-kvh",
+      "source_id": "reviewed-source-20261209:bruehwiler-leim",
+      "source_url": "https://bruehwilerag.ch/leimwerk"
+    },
+    {
+      "producer": "August Brühwiler",
+      "family": "Duo-Balken sichtbar",
+      "reviewed_type_ids": [
+        "balkenschichtholz"
+      ],
+      "reviewed_kind": "laminated_beam",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:bruehwiler-leim",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Leimwerk Fimmelsberg, Produktliste",
+          "evidence": "Anbieter deklariert Schweizer Holz für Leimwerkprodukte und nennt die Belieferung aus seiner Sägerei Balterswil."
+        }
+      ],
+      "origin_context": "Anbieter deklariert Schweizer Holz für Leimwerkprodukte und nennt die Belieferung aus seiner Sägerei Balterswil.",
+      "additional_source_ids": [],
+      "source_locator": "Leimwerk Fimmelsberg, Produktliste",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Individuelle Dimensionen. Produktionsstandort für das Leimholz ist Fimmelsberg; Balterswil ist die benannte vorgelagerte Sägerei.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:bruehwiler-duo",
+      "source_id": "reviewed-source-20261209:bruehwiler-leim",
+      "source_url": "https://bruehwilerag.ch/leimwerk"
+    },
+    {
+      "producer": "August Brühwiler",
+      "family": "Brettschichtholz BSH Industrie NSI",
+      "reviewed_type_ids": [
+        "bsh"
+      ],
+      "reviewed_kind": "laminated_beam",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:bruehwiler-leim",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Leimwerk Fimmelsberg, Produktliste",
+          "evidence": "Anbieter deklariert Schweizer Holz für Leimwerkprodukte und nennt die Belieferung aus seiner Sägerei Balterswil."
+        }
+      ],
+      "origin_context": "Anbieter deklariert Schweizer Holz für Leimwerkprodukte und nennt die Belieferung aus seiner Sägerei Balterswil.",
+      "additional_source_ids": [],
+      "source_locator": "Leimwerk Fimmelsberg, Produktliste",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Individuelle Dimensionen. Produktionsstandort für das Leimholz ist Fimmelsberg; Balterswil ist die benannte vorgelagerte Sägerei.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:bruehwiler-bsh-nsi",
+      "source_id": "reviewed-source-20261209:bruehwiler-leim",
+      "source_url": "https://bruehwilerag.ch/leimwerk"
+    },
+    {
+      "producer": "August Brühwiler",
+      "family": "Brettschichtholz BSH sichtbar",
+      "reviewed_type_ids": [
+        "bsh"
+      ],
+      "reviewed_kind": "laminated_beam",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:bruehwiler-leim",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Leimwerk Fimmelsberg, Produktliste",
+          "evidence": "Anbieter deklariert Schweizer Holz für Leimwerkprodukte und nennt die Belieferung aus seiner Sägerei Balterswil."
+        }
+      ],
+      "origin_context": "Anbieter deklariert Schweizer Holz für Leimwerkprodukte und nennt die Belieferung aus seiner Sägerei Balterswil.",
+      "additional_source_ids": [],
+      "source_locator": "Leimwerk Fimmelsberg, Produktliste",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Individuelle Dimensionen. Produktionsstandort für das Leimholz ist Fimmelsberg; Balterswil ist die benannte vorgelagerte Sägerei.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:bruehwiler-bsh-si",
+      "source_id": "reviewed-source-20261209:bruehwiler-leim",
+      "source_url": "https://bruehwilerag.ch/leimwerk"
+    },
+    {
+      "producer": "Obersee Holzwerke",
+      "family": "Dachlatte",
+      "reviewed_type_ids": [
+        "dachlatte"
+      ],
+      "reviewed_kind": "batten",
+      "dimension_options": {},
+      "species": [
+        "Fichte",
+        "Tanne"
+      ],
+      "grade": "C24",
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:obersee",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "«Die Masse in unserem Sortiment» · 24/48 mm · Standardlänge 5 m",
+          "evidence": "Artikelübersicht deklariert Schweizer Fichte bzw. Fichte/Tanne für die genannten Querschnitte."
+        }
+      ],
+      "origin_context": "Artikelübersicht deklariert Schweizer Fichte bzw. Fichte/Tanne für die genannten Querschnitte.",
+      "additional_source_ids": [],
+      "source_locator": "«Die Masse in unserem Sortiment» · 24/48 mm · Standardlänge 5 m",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Für den Werkstandort Goldingen kündigt der Betrieb die Übernahme des Wenk-Areals per 1. Januar 2027 an. Keine Ist-Menge für 2025 zuordnen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 48,
+      "height_mm": null,
+      "length_mm": 5000,
+      "thickness_mm": 24,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:obersee-latte-24-48",
+      "source_id": "reviewed-source-20261209:obersee",
+      "source_url": "https://obersee-holzwerke.ch/ratgeber/dachlatten-masse-querschnitt/"
+    },
+    {
+      "producer": "Obersee Holzwerke",
+      "family": "Dachlatte",
+      "reviewed_type_ids": [
+        "dachlatte"
+      ],
+      "reviewed_kind": "batten",
+      "dimension_options": {},
+      "species": [
+        "Fichte",
+        "Tanne"
+      ],
+      "grade": "C24",
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:obersee",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "«Die Masse in unserem Sortiment» · 30/50 mm · Standardlänge 5 m",
+          "evidence": "Artikelübersicht deklariert Schweizer Fichte bzw. Fichte/Tanne für die genannten Querschnitte."
+        }
+      ],
+      "origin_context": "Artikelübersicht deklariert Schweizer Fichte bzw. Fichte/Tanne für die genannten Querschnitte.",
+      "additional_source_ids": [],
+      "source_locator": "«Die Masse in unserem Sortiment» · 30/50 mm · Standardlänge 5 m",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Für den Werkstandort Goldingen kündigt der Betrieb die Übernahme des Wenk-Areals per 1. Januar 2027 an. Keine Ist-Menge für 2025 zuordnen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 50,
+      "height_mm": null,
+      "length_mm": 5000,
+      "thickness_mm": 30,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:obersee-latte-30-50",
+      "source_id": "reviewed-source-20261209:obersee",
+      "source_url": "https://obersee-holzwerke.ch/ratgeber/dachlatten-masse-querschnitt/"
+    },
+    {
+      "producer": "Obersee Holzwerke",
+      "family": "Doppellatte",
+      "reviewed_type_ids": [
+        "konterlatte"
+      ],
+      "reviewed_kind": "batten",
+      "dimension_options": {},
+      "species": [
+        "Fichte"
+      ],
+      "grade": "C24",
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:obersee",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "«Die Masse in unserem Sortiment» · 30/60 mm · Standardlänge 5 m",
+          "evidence": "Artikelübersicht deklariert Schweizer Fichte bzw. Fichte/Tanne für die genannten Querschnitte."
+        }
+      ],
+      "origin_context": "Artikelübersicht deklariert Schweizer Fichte bzw. Fichte/Tanne für die genannten Querschnitte.",
+      "additional_source_ids": [],
+      "source_locator": "«Die Masse in unserem Sortiment» · 30/60 mm · Standardlänge 5 m",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Für den Werkstandort Goldingen kündigt der Betrieb die Übernahme des Wenk-Areals per 1. Januar 2027 an. Keine Ist-Menge für 2025 zuordnen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 60,
+      "height_mm": null,
+      "length_mm": 5000,
+      "thickness_mm": 30,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:obersee-latte-30-60",
+      "source_id": "reviewed-source-20261209:obersee",
+      "source_url": "https://obersee-holzwerke.ch/ratgeber/dachlatten-masse-querschnitt/"
+    },
+    {
+      "producer": "Obersee Holzwerke",
+      "family": "Doppellatte",
+      "reviewed_type_ids": [
+        "konterlatte"
+      ],
+      "reviewed_kind": "batten",
+      "dimension_options": {},
+      "species": [
+        "Fichte"
+      ],
+      "grade": "C24",
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:obersee",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "«Die Masse in unserem Sortiment» · 40/60 mm · Standardlänge 5 m",
+          "evidence": "Artikelübersicht deklariert Schweizer Fichte bzw. Fichte/Tanne für die genannten Querschnitte."
+        }
+      ],
+      "origin_context": "Artikelübersicht deklariert Schweizer Fichte bzw. Fichte/Tanne für die genannten Querschnitte.",
+      "additional_source_ids": [],
+      "source_locator": "«Die Masse in unserem Sortiment» · 40/60 mm · Standardlänge 5 m",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Für den Werkstandort Goldingen kündigt der Betrieb die Übernahme des Wenk-Areals per 1. Januar 2027 an. Keine Ist-Menge für 2025 zuordnen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 60,
+      "height_mm": null,
+      "length_mm": 5000,
+      "thickness_mm": 40,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:obersee-latte-40-60",
+      "source_id": "reviewed-source-20261209:obersee",
+      "source_url": "https://obersee-holzwerke.ch/ratgeber/dachlatten-masse-querschnitt/"
+    },
+    {
+      "producer": "Obersee Holzwerke",
+      "family": "Doppellatte",
+      "reviewed_type_ids": [
+        "konterlatte"
+      ],
+      "reviewed_kind": "batten",
+      "dimension_options": {},
+      "species": [
+        "Fichte"
+      ],
+      "grade": "C24",
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:obersee",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "«Die Masse in unserem Sortiment» · 45/50 mm · Standardlänge 5 m",
+          "evidence": "Artikelübersicht deklariert Schweizer Fichte bzw. Fichte/Tanne für die genannten Querschnitte."
+        }
+      ],
+      "origin_context": "Artikelübersicht deklariert Schweizer Fichte bzw. Fichte/Tanne für die genannten Querschnitte.",
+      "additional_source_ids": [],
+      "source_locator": "«Die Masse in unserem Sortiment» · 45/50 mm · Standardlänge 5 m",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Für den Werkstandort Goldingen kündigt der Betrieb die Übernahme des Wenk-Areals per 1. Januar 2027 an. Keine Ist-Menge für 2025 zuordnen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 50,
+      "height_mm": null,
+      "length_mm": 5000,
+      "thickness_mm": 45,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:obersee-latte-45-50",
+      "source_id": "reviewed-source-20261209:obersee",
+      "source_url": "https://obersee-holzwerke.ch/ratgeber/dachlatten-masse-querschnitt/"
+    },
+    {
+      "producer": "Obersee Holzwerke",
+      "family": "Doppellatte",
+      "reviewed_type_ids": [
+        "konterlatte"
+      ],
+      "reviewed_kind": "batten",
+      "dimension_options": {},
+      "species": [
+        "Fichte"
+      ],
+      "grade": "C24",
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:obersee",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "«Die Masse in unserem Sortiment» · 50/50 mm · Standardlänge 5 m",
+          "evidence": "Artikelübersicht deklariert Schweizer Fichte bzw. Fichte/Tanne für die genannten Querschnitte."
+        }
+      ],
+      "origin_context": "Artikelübersicht deklariert Schweizer Fichte bzw. Fichte/Tanne für die genannten Querschnitte.",
+      "additional_source_ids": [],
+      "source_locator": "«Die Masse in unserem Sortiment» · 50/50 mm · Standardlänge 5 m",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Für den Werkstandort Goldingen kündigt der Betrieb die Übernahme des Wenk-Areals per 1. Januar 2027 an. Keine Ist-Menge für 2025 zuordnen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 50,
+      "height_mm": null,
+      "length_mm": 5000,
+      "thickness_mm": 50,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:obersee-latte-50-50",
+      "source_id": "reviewed-source-20261209:obersee",
+      "source_url": "https://obersee-holzwerke.ch/ratgeber/dachlatten-masse-querschnitt/"
+    },
+    {
+      "producer": "Obersee Holzwerke",
+      "family": "Doppellatte",
+      "reviewed_type_ids": [
+        "konterlatte"
+      ],
+      "reviewed_kind": "batten",
+      "dimension_options": {},
+      "species": [
+        "Fichte"
+      ],
+      "grade": "C24",
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:obersee",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "«Die Masse in unserem Sortiment» · 50/60 mm · Standardlänge 5 m",
+          "evidence": "Artikelübersicht deklariert Schweizer Fichte bzw. Fichte/Tanne für die genannten Querschnitte."
+        }
+      ],
+      "origin_context": "Artikelübersicht deklariert Schweizer Fichte bzw. Fichte/Tanne für die genannten Querschnitte.",
+      "additional_source_ids": [],
+      "source_locator": "«Die Masse in unserem Sortiment» · 50/60 mm · Standardlänge 5 m",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Für den Werkstandort Goldingen kündigt der Betrieb die Übernahme des Wenk-Areals per 1. Januar 2027 an. Keine Ist-Menge für 2025 zuordnen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 60,
+      "height_mm": null,
+      "length_mm": 5000,
+      "thickness_mm": 50,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:obersee-latte-50-60",
+      "source_id": "reviewed-source-20261209:obersee",
+      "source_url": "https://obersee-holzwerke.ch/ratgeber/dachlatten-masse-querschnitt/"
+    },
+    {
+      "producer": "Obersee Holzwerke",
+      "family": "Doppellatte",
+      "reviewed_type_ids": [
+        "konterlatte"
+      ],
+      "reviewed_kind": "batten",
+      "dimension_options": {},
+      "species": [
+        "Fichte"
+      ],
+      "grade": "C24",
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:obersee",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "«Die Masse in unserem Sortiment» · 60/60 mm · Standardlänge 5 m",
+          "evidence": "Artikelübersicht deklariert Schweizer Fichte bzw. Fichte/Tanne für die genannten Querschnitte."
+        }
+      ],
+      "origin_context": "Artikelübersicht deklariert Schweizer Fichte bzw. Fichte/Tanne für die genannten Querschnitte.",
+      "additional_source_ids": [],
+      "source_locator": "«Die Masse in unserem Sortiment» · 60/60 mm · Standardlänge 5 m",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Für den Werkstandort Goldingen kündigt der Betrieb die Übernahme des Wenk-Areals per 1. Januar 2027 an. Keine Ist-Menge für 2025 zuordnen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 60,
+      "height_mm": null,
+      "length_mm": 5000,
+      "thickness_mm": 60,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:obersee-latte-60-60",
+      "source_id": "reviewed-source-20261209:obersee",
+      "source_url": "https://obersee-holzwerke.ch/ratgeber/dachlatten-masse-querschnitt/"
+    },
+    {
+      "producer": "Obersee Holzwerke",
+      "family": "Doppellatte",
+      "reviewed_type_ids": [
+        "konterlatte"
+      ],
+      "reviewed_kind": "batten",
+      "dimension_options": {},
+      "species": [
+        "Fichte"
+      ],
+      "grade": "C24",
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:obersee",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "«Die Masse in unserem Sortiment» · 60/80 mm · Standardlänge 5 m",
+          "evidence": "Artikelübersicht deklariert Schweizer Fichte bzw. Fichte/Tanne für die genannten Querschnitte."
+        }
+      ],
+      "origin_context": "Artikelübersicht deklariert Schweizer Fichte bzw. Fichte/Tanne für die genannten Querschnitte.",
+      "additional_source_ids": [],
+      "source_locator": "«Die Masse in unserem Sortiment» · 60/80 mm · Standardlänge 5 m",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Für den Werkstandort Goldingen kündigt der Betrieb die Übernahme des Wenk-Areals per 1. Januar 2027 an. Keine Ist-Menge für 2025 zuordnen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 80,
+      "height_mm": null,
+      "length_mm": 5000,
+      "thickness_mm": 60,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:obersee-latte-60-80",
+      "source_id": "reviewed-source-20261209:obersee",
+      "source_url": "https://obersee-holzwerke.ch/ratgeber/dachlatten-masse-querschnitt/"
+    },
+    {
+      "producer": "Obersee Holzwerke",
+      "family": "Doppellatte",
+      "reviewed_type_ids": [
+        "konterlatte"
+      ],
+      "reviewed_kind": "batten",
+      "dimension_options": {},
+      "species": [
+        "Fichte"
+      ],
+      "grade": "C24",
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:obersee",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "«Die Masse in unserem Sortiment» · 60/100 mm · Standardlänge 5 m",
+          "evidence": "Artikelübersicht deklariert Schweizer Fichte bzw. Fichte/Tanne für die genannten Querschnitte."
+        }
+      ],
+      "origin_context": "Artikelübersicht deklariert Schweizer Fichte bzw. Fichte/Tanne für die genannten Querschnitte.",
+      "additional_source_ids": [],
+      "source_locator": "«Die Masse in unserem Sortiment» · 60/100 mm · Standardlänge 5 m",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Für den Werkstandort Goldingen kündigt der Betrieb die Übernahme des Wenk-Areals per 1. Januar 2027 an. Keine Ist-Menge für 2025 zuordnen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 100,
+      "height_mm": null,
+      "length_mm": 5000,
+      "thickness_mm": 60,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:obersee-latte-60-100",
+      "source_id": "reviewed-source-20261209:obersee",
+      "source_url": "https://obersee-holzwerke.ch/ratgeber/dachlatten-masse-querschnitt/"
+    },
+    {
+      "producer": "Obersee Holzwerke",
+      "family": "Doppellatte",
+      "reviewed_type_ids": [
+        "konterlatte"
+      ],
+      "reviewed_kind": "batten",
+      "dimension_options": {},
+      "species": [
+        "Fichte"
+      ],
+      "grade": "C24",
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:obersee",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "«Die Masse in unserem Sortiment» · 60/120 mm · Standardlänge 5 m",
+          "evidence": "Artikelübersicht deklariert Schweizer Fichte bzw. Fichte/Tanne für die genannten Querschnitte."
+        }
+      ],
+      "origin_context": "Artikelübersicht deklariert Schweizer Fichte bzw. Fichte/Tanne für die genannten Querschnitte.",
+      "additional_source_ids": [],
+      "source_locator": "«Die Masse in unserem Sortiment» · 60/120 mm · Standardlänge 5 m",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Für den Werkstandort Goldingen kündigt der Betrieb die Übernahme des Wenk-Areals per 1. Januar 2027 an. Keine Ist-Menge für 2025 zuordnen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 120,
+      "height_mm": null,
+      "length_mm": 5000,
+      "thickness_mm": 60,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:obersee-latte-60-120",
+      "source_id": "reviewed-source-20261209:obersee",
+      "source_url": "https://obersee-holzwerke.ch/ratgeber/dachlatten-masse-querschnitt/"
+    },
+    {
+      "producer": "Josef Wyss",
+      "family": "Schnittholz für Holzbau · Sortiment auf Anfrage",
+      "reviewed_type_ids": [
+        "vollholz_konstruktionsholz"
+      ],
+      "reviewed_kind": "beam",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Lignum-30-0093: Gesamtproduktion der Josef Wyss AG; Herstellerseite nennt Holz aus Schweizer Wäldern."
+        }
+      ],
+      "origin_context": "Lignum-30-0093: Gesamtproduktion der Josef Wyss AG; Herstellerseite nennt Holz aus Schweizer Wäldern.",
+      "additional_source_ids": [
+        "reviewed-source:https://www.holz-bois-legno.ch/lignum/downloads/berichte/anbieter-mit-label-v20xx-x.pdf"
+      ],
+      "source_locator": "Produkte: Holzbau und Holzleimbau; Nachhaltigkeit: Holz-Herkunft",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Hersteller nennt Angebotsbereich Holzbau. Ausschliesslich Sortimentseintrag zur Anfrage; kein bestimmter Querschnitt, kein BSH-Produkt und keine Festigkeitsklasse belegt.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:wyss-schnittholz",
+      "source_id": "reviewed-source-20261209:wyss",
+      "source_url": "https://www.wyss-holz.ch/"
+    },
+    {
+      "producer": "Zanella Sägewerk",
+      "family": "Massives Bauholz",
+      "reviewed_type_ids": [
+        "vollholz_konstruktionsholz"
+      ],
+      "reviewed_kind": "beam",
+      "dimension_options": {},
+      "species": [
+        "Fichte",
+        "Lärche"
+      ],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:zanella",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Sägewerk: jeweiliger Produktabschnitt",
+          "evidence": "Das Sägewerk erklärt für seinen Einschnitt regionales und Schweizer Holz. Ausführung und Lieferlos bestätigen."
+        }
+      ],
+      "origin_context": "Das Sägewerk erklärt für seinen Einschnitt regionales und Schweizer Holz. Ausführung und Lieferlos bestätigen.",
+      "additional_source_ids": [],
+      "source_locator": "Sägewerk: jeweiliger Produktabschnitt",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Bezeichnetes Sägewerk-Angebot. Masse und Festigkeit offen; Handelsprodukte und verleimte Produkte nicht aus dieser Aussage abgeleitet.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:zanella-bauholz",
+      "source_id": "reviewed-source-20261209:zanella",
+      "source_url": "https://zanellaholz.ch/sagewerk/"
+    },
+    {
+      "producer": "Zanella Sägewerk",
+      "family": "Chaletflecken massiv",
+      "reviewed_type_ids": [
+        "vollholz_konstruktionsholz"
+      ],
+      "reviewed_kind": "beam",
+      "dimension_options": {},
+      "species": [
+        "Fichte",
+        "Lärche"
+      ],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:zanella",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Sägewerk: jeweiliger Produktabschnitt",
+          "evidence": "Das Sägewerk erklärt für seinen Einschnitt regionales und Schweizer Holz. Ausführung und Lieferlos bestätigen."
+        }
+      ],
+      "origin_context": "Das Sägewerk erklärt für seinen Einschnitt regionales und Schweizer Holz. Ausführung und Lieferlos bestätigen.",
+      "additional_source_ids": [],
+      "source_locator": "Sägewerk: jeweiliger Produktabschnitt",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Bezeichnetes Sägewerk-Angebot. Masse und Festigkeit offen; Handelsprodukte und verleimte Produkte nicht aus dieser Aussage abgeleitet.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:zanella-chalet",
+      "source_id": "reviewed-source-20261209:zanella",
+      "source_url": "https://zanellaholz.ch/sagewerk/"
+    },
+    {
+      "producer": "Zanella Sägewerk",
+      "family": "Dachlatten",
+      "reviewed_type_ids": [
+        "dachlatte"
+      ],
+      "reviewed_kind": "batten",
+      "dimension_options": {},
+      "species": [
+        "Fichte"
+      ],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:zanella",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Sägewerk: jeweiliger Produktabschnitt",
+          "evidence": "Das Sägewerk erklärt für seinen Einschnitt regionales und Schweizer Holz. Ausführung und Lieferlos bestätigen."
+        }
+      ],
+      "origin_context": "Das Sägewerk erklärt für seinen Einschnitt regionales und Schweizer Holz. Ausführung und Lieferlos bestätigen.",
+      "additional_source_ids": [],
+      "source_locator": "Sägewerk: jeweiliger Produktabschnitt",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Bezeichnetes Sägewerk-Angebot. Masse und Festigkeit offen; Handelsprodukte und verleimte Produkte nicht aus dieser Aussage abgeleitet.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:zanella-dachlatten",
+      "source_id": "reviewed-source-20261209:zanella",
+      "source_url": "https://zanellaholz.ch/sagewerk/"
+    },
+    {
+      "producer": "Zanella Sägewerk",
+      "family": "Doppellatten",
+      "reviewed_type_ids": [
+        "konterlatte"
+      ],
+      "reviewed_kind": "batten",
+      "dimension_options": {},
+      "species": [
+        "Fichte"
+      ],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:zanella",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Sägewerk: jeweiliger Produktabschnitt",
+          "evidence": "Das Sägewerk erklärt für seinen Einschnitt regionales und Schweizer Holz. Ausführung und Lieferlos bestätigen."
+        }
+      ],
+      "origin_context": "Das Sägewerk erklärt für seinen Einschnitt regionales und Schweizer Holz. Ausführung und Lieferlos bestätigen.",
+      "additional_source_ids": [],
+      "source_locator": "Sägewerk: jeweiliger Produktabschnitt",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Bezeichnetes Sägewerk-Angebot. Masse und Festigkeit offen; Handelsprodukte und verleimte Produkte nicht aus dieser Aussage abgeleitet.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:zanella-doppellatten",
+      "source_id": "reviewed-source-20261209:zanella",
+      "source_url": "https://zanellaholz.ch/sagewerk/"
+    },
+    {
+      "producer": "Zanella Sägewerk",
+      "family": "Schalbretter",
+      "reviewed_type_ids": [
+        "schalungsbrett"
+      ],
+      "reviewed_kind": "board",
+      "dimension_options": {},
+      "species": [
+        "Fichte"
+      ],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:zanella",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Sägewerk: jeweiliger Produktabschnitt",
+          "evidence": "Das Sägewerk erklärt für seinen Einschnitt regionales und Schweizer Holz. Ausführung und Lieferlos bestätigen."
+        }
+      ],
+      "origin_context": "Das Sägewerk erklärt für seinen Einschnitt regionales und Schweizer Holz. Ausführung und Lieferlos bestätigen.",
+      "additional_source_ids": [],
+      "source_locator": "Sägewerk: jeweiliger Produktabschnitt",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Bezeichnetes Sägewerk-Angebot. Masse und Festigkeit offen; Handelsprodukte und verleimte Produkte nicht aus dieser Aussage abgeleitet.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:zanella-schalbretter",
+      "source_id": "reviewed-source-20261209:zanella",
+      "source_url": "https://zanellaholz.ch/sagewerk/"
+    },
+    {
+      "producer": "Segheria Lombardi",
+      "family": "Balken und Bauholz (Travatura)",
+      "reviewed_type_ids": [
+        "vollholz_konstruktionsholz"
+      ],
+      "reviewed_kind": "beam",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:lombardi-ch",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Das Werk deklariert einheimisches Holz für die eigene Bauholz-/Bretter-/Täfer-Produktion. Herkunftskanton und konkrete Holzart bleiben offen."
+        }
+      ],
+      "origin_context": "Das Werk deklariert einheimisches Holz für die eigene Bauholz-/Bretter-/Täfer-Produktion. Herkunftskanton und konkrete Holzart bleiben offen.",
+      "additional_source_ids": [
+        "reviewed-source-20261209:lombardi-ch"
+      ],
+      "source_locator": "Prodotti – Grezzi / Semilavorati",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Angebotsfamilie, Masse und Verfügbarkeit direkt anfragen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:lombardi-bauholz",
+      "source_id": "reviewed-source-20261209:lombardi",
+      "source_url": "https://segherialombardi.ch/prodotti"
+    },
+    {
+      "producer": "Segheria Lombardi",
+      "family": "Rohe Bretter (Tavolame)",
+      "reviewed_type_ids": [
+        "schalungsbrett"
+      ],
+      "reviewed_kind": "board",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:lombardi-ch",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Das Werk deklariert einheimisches Holz für die eigene Bauholz-/Bretter-/Täfer-Produktion. Herkunftskanton und konkrete Holzart bleiben offen."
+        }
+      ],
+      "origin_context": "Das Werk deklariert einheimisches Holz für die eigene Bauholz-/Bretter-/Täfer-Produktion. Herkunftskanton und konkrete Holzart bleiben offen.",
+      "additional_source_ids": [
+        "reviewed-source-20261209:lombardi-ch"
+      ],
+      "source_locator": "Prodotti – Grezzi / Semilavorati",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Angebotsfamilie, Masse und Verfügbarkeit direkt anfragen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:lombardi-bretter",
+      "source_id": "reviewed-source-20261209:lombardi",
+      "source_url": "https://segherialombardi.ch/prodotti"
+    },
+    {
+      "producer": "Segheria Lombardi",
+      "family": "Täfer (Perline)",
+      "reviewed_type_ids": [
+        "innenbekleidung_holz"
+      ],
+      "reviewed_kind": "cladding",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:lombardi-ch",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Das Werk deklariert einheimisches Holz für die eigene Bauholz-/Bretter-/Täfer-Produktion. Herkunftskanton und konkrete Holzart bleiben offen."
+        }
+      ],
+      "origin_context": "Das Werk deklariert einheimisches Holz für die eigene Bauholz-/Bretter-/Täfer-Produktion. Herkunftskanton und konkrete Holzart bleiben offen.",
+      "additional_source_ids": [
+        "reviewed-source-20261209:lombardi-ch"
+      ],
+      "source_locator": "Prodotti – Grezzi / Semilavorati",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Angebotsfamilie, Masse und Verfügbarkeit direkt anfragen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:lombardi-perline",
+      "source_id": "reviewed-source-20261209:lombardi",
+      "source_url": "https://segherialombardi.ch/prodotti"
+    },
+    {
+      "producer": "Filippi SA",
+      "family": "Brettschichtholz BSH nach Mass",
+      "reviewed_type_ids": [
+        "bsh"
+      ],
+      "reviewed_kind": "laminated_beam",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Filippi nennt Zertifizierung auf der Seite. Der Produktabschnitt nennt keine Holzart und keine konkreten Masse oder Deklaration für diese Ausführung.",
+      "additional_source_ids": [],
+      "source_locator": "Travi incollate · separater Eintrag je genannter Bauart",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Filippi nennt Zertifizierung auf der Seite. Der Produktabschnitt nennt keine Holzart und keine konkreten Masse oder Deklaration für diese Ausführung.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:filippi-bsh",
+      "source_id": "reviewed-source-20261209:filippi-leim",
+      "source_url": "https://www.filippi-sa.ch/travi-incollate/"
+    },
+    {
+      "producer": "Filippi SA",
+      "family": "Duo-Balken nach Mass",
+      "reviewed_type_ids": [
+        "balkenschichtholz"
+      ],
+      "reviewed_kind": "laminated_beam",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Filippi nennt Zertifizierung auf der Seite. Der Produktabschnitt nennt keine Holzart und keine konkreten Masse oder Deklaration für diese Ausführung.",
+      "additional_source_ids": [],
+      "source_locator": "Travi incollate · separater Eintrag je genannter Bauart",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Filippi nennt Zertifizierung auf der Seite. Der Produktabschnitt nennt keine Holzart und keine konkreten Masse oder Deklaration für diese Ausführung.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:filippi-duo",
+      "source_id": "reviewed-source-20261209:filippi-leim",
+      "source_url": "https://www.filippi-sa.ch/travi-incollate/"
+    },
+    {
+      "producer": "Filippi SA",
+      "family": "Konstruktionsvollholz KVH nach Mass",
+      "reviewed_type_ids": [
+        "kvh"
+      ],
+      "reviewed_kind": "beam",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Filippi nennt Zertifizierung auf der Seite. Der Produktabschnitt nennt keine Holzart und keine konkreten Masse oder Deklaration für diese Ausführung.",
+      "additional_source_ids": [],
+      "source_locator": "Travi incollate · separater Eintrag je genannter Bauart",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Filippi nennt Zertifizierung auf der Seite. Der Produktabschnitt nennt keine Holzart und keine konkreten Masse oder Deklaration für diese Ausführung.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:filippi-kvh",
+      "source_id": "reviewed-source-20261209:filippi-leim",
+      "source_url": "https://www.filippi-sa.ch/travi-incollate/"
+    },
+    {
+      "producer": "Azienda forestale Parco",
+      "family": "Massivholzbalken · Kastanie nach Mass",
+      "reviewed_type_ids": [
+        "vollholz_konstruktionsholz"
+      ],
+      "reviewed_kind": "beam",
+      "dimension_options": {},
+      "species": [
+        "Kastanie"
+      ],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:parco-ch",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Die Firma deklariert Holz aus Tessiner Wäldern für bereitgestelltes Holz."
+        }
+      ],
+      "origin_context": "Die Firma deklariert Holz aus Tessiner Wäldern für bereitgestelltes Holz.",
+      "additional_source_ids": [
+        "reviewed-source-20261209:parco-ch"
+      ],
+      "source_locator": "Prodotti segheria: Travi e traversine",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Mobilsägerei; Querschnitt, Sortierklasse und Tragwerkseignung anfragen. Anbieteradresse ist keine feste Schnittstelle.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Mobilsägerei",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:parco-balken-castagno",
+      "source_id": "reviewed-source-20261209:parco",
+      "source_url": "https://www.aforparco.ch/copia-di-pali-e-prodotti-in-legno"
+    },
+    {
+      "producer": "Azienda forestale Parco",
+      "family": "Massivholzbalken · Robinie nach Mass",
+      "reviewed_type_ids": [
+        "vollholz_konstruktionsholz"
+      ],
+      "reviewed_kind": "beam",
+      "dimension_options": {},
+      "species": [
+        "Robinie"
+      ],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:parco-ch",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Die Firma deklariert Holz aus Tessiner Wäldern für bereitgestelltes Holz."
+        }
+      ],
+      "origin_context": "Die Firma deklariert Holz aus Tessiner Wäldern für bereitgestelltes Holz.",
+      "additional_source_ids": [
+        "reviewed-source-20261209:parco-ch"
+      ],
+      "source_locator": "Prodotti segheria: Travi e traversine",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Mobilsägerei; Querschnitt, Sortierklasse und Tragwerkseignung anfragen. Anbieteradresse ist keine feste Schnittstelle.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Mobilsägerei",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:parco-balken-robinia",
+      "source_id": "reviewed-source-20261209:parco",
+      "source_url": "https://www.aforparco.ch/copia-di-pali-e-prodotti-in-legno"
+    },
+    {
+      "producer": "Azienda forestale Parco",
+      "family": "Massivholzbalken · Lärche nach Mass",
+      "reviewed_type_ids": [
+        "vollholz_konstruktionsholz"
+      ],
+      "reviewed_kind": "beam",
+      "dimension_options": {},
+      "species": [
+        "Lärche"
+      ],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:parco-ch",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Die Firma deklariert Holz aus Tessiner Wäldern für bereitgestelltes Holz."
+        }
+      ],
+      "origin_context": "Die Firma deklariert Holz aus Tessiner Wäldern für bereitgestelltes Holz.",
+      "additional_source_ids": [
+        "reviewed-source-20261209:parco-ch"
+      ],
+      "source_locator": "Prodotti segheria: Travi e traversine",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Mobilsägerei; Querschnitt, Sortierklasse und Tragwerkseignung anfragen. Anbieteradresse ist keine feste Schnittstelle.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Mobilsägerei",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:parco-balken-larice",
+      "source_id": "reviewed-source-20261209:parco",
+      "source_url": "https://www.aforparco.ch/copia-di-pali-e-prodotti-in-legno"
+    },
+    {
+      "producer": "Premand & Cie",
+      "family": "Bauholz nach Liste (Charpente)",
+      "reviewed_type_ids": [
+        "vollholz_konstruktionsholz"
+      ],
+      "reviewed_kind": "beam",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Hersteller nennt bis ungefähr 12 m. Exakte Angebotsgrenze, Festigkeit und Holzherkunft für die Ausführung offen.",
+      "additional_source_ids": [],
+      "source_locator": "Charpente sur liste",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Hersteller nennt bis ungefähr 12 m. Exakte Angebotsgrenze, Festigkeit und Holzherkunft für die Ausführung offen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:premand-charpente",
+      "source_id": "reviewed-source-20261209:premand",
+      "source_url": "https://www.scierie-premand.ch/index.php/produits"
+    },
+    {
+      "producer": "Premand & Cie",
+      "family": "Rohes Täfer (Lambris)",
+      "reviewed_type_ids": [
+        "innenbekleidung_holz"
+      ],
+      "reviewed_kind": "cladding",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": "roh, technisch getrocknet",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Profil, Breite, Länge und Holzherkunft offen.",
+      "additional_source_ids": [],
+      "source_locator": "Lambris · publizierte Dicke",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Profil, Breite, Länge und Holzherkunft offen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": 18,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:premand-lambris-18",
+      "source_id": "reviewed-source-20261209:premand",
+      "source_url": "https://www.scierie-premand.ch/index.php/produits"
+    },
+    {
+      "producer": "Premand & Cie",
+      "family": "Rohes Täfer (Lambris)",
+      "reviewed_type_ids": [
+        "innenbekleidung_holz"
+      ],
+      "reviewed_kind": "cladding",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": "roh, technisch getrocknet",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Profil, Breite, Länge und Holzherkunft offen.",
+      "additional_source_ids": [],
+      "source_locator": "Lambris · publizierte Dicke",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Profil, Breite, Länge und Holzherkunft offen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": 27,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:premand-lambris-27",
+      "source_id": "reviewed-source-20261209:premand",
+      "source_url": "https://www.scierie-premand.ch/index.php/produits"
+    },
+    {
+      "producer": "Premand & Cie",
+      "family": "Rohes Täfer (Lambris)",
+      "reviewed_type_ids": [
+        "innenbekleidung_holz"
+      ],
+      "reviewed_kind": "cladding",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": "roh, technisch getrocknet",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Profil, Breite, Länge und Holzherkunft offen.",
+      "additional_source_ids": [],
+      "source_locator": "Lambris · publizierte Dicke",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Profil, Breite, Länge und Holzherkunft offen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": 40,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:premand-lambris-40",
+      "source_id": "reviewed-source-20261209:premand",
+      "source_url": "https://www.scierie-premand.ch/index.php/produits"
+    },
+    {
+      "producer": "HZ Kämpf Raperswilen",
+      "family": "Eiche · Massivbauholz nach Mass",
+      "reviewed_type_ids": [
+        "vollholz_konstruktionsholz"
+      ],
+      "reviewed_kind": "beam",
+      "dimension_options": {},
+      "species": [
+        "Eiche"
+      ],
+      "grade": "D30 laut kombiniertem Sortimentsabschnitt",
+      "surface": "sägeroh, herzgetrennt",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Anbieter führt Eiche in seiner Bauholzliste C24/D30. Festigkeit für den konkreten Querschnitt, Masse und Herkunft bestätigen.",
+      "additional_source_ids": [],
+      "source_locator": "Unsere Produkte · Schnittholz · Bauholz C24/D30 in Fichte/Tanne, Lärche, Eiche",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Anbieter führt Eiche in seiner Bauholzliste C24/D30. Festigkeit für den konkreten Querschnitt, Masse und Herkunft bestätigen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:kaempf-eiche-bauholz",
+      "source_id": "reviewed-source-20261209:kaempf",
+      "source_url": "https://www.hzk.ch/holz/unsere-produkte"
+    },
+    {
+      "producer": "HZ Kämpf Raperswilen",
+      "family": "Rohhobler · Schweizer Fichte",
+      "reviewed_type_ids": [
+        "schalungsbrett"
+      ],
+      "reviewed_kind": "board",
+      "dimension_options": {},
+      "species": [
+        "Fichte"
+      ],
+      "grade": null,
+      "surface": "sägeroh",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:kaempf",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Unsere Produkte · Schnittholz · Rohhobler Fichte (CH)",
+          "evidence": "Der Produktabschnitt bezeichnet Rohhobler Fichte ausdrücklich als CH."
+        }
+      ],
+      "origin_context": "Der Produktabschnitt bezeichnet Rohhobler Fichte ausdrücklich als CH.",
+      "additional_source_ids": [],
+      "source_locator": "Unsere Produkte · Schnittholz · Rohhobler Fichte (CH)",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Querschnitt und Länge auf Anfrage.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:kaempf-rohhobler",
+      "source_id": "reviewed-source-20261209:kaempf",
+      "source_url": "https://www.hzk.ch/holz/unsere-produkte"
+    },
+    {
+      "producer": "HZ Kämpf Raperswilen",
+      "family": "Brettschichtholz · Schweizer Fichte",
+      "reviewed_type_ids": [
+        "bsh"
+      ],
+      "reviewed_kind": "laminated_beam",
+      "dimension_options": {},
+      "species": [
+        "Fichte"
+      ],
+      "grade": null,
+      "surface": "gehobelt und gefast",
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:kaempf",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Unsere Produkte · Leimholz · Brettschichtholz Fichte (CH)",
+          "evidence": "Der Produktabschnitt bezeichnet Brettschichtholz Fichte ausdrücklich als CH."
+        }
+      ],
+      "origin_context": "Der Produktabschnitt bezeichnet Brettschichtholz Fichte ausdrücklich als CH.",
+      "additional_source_ids": [],
+      "source_locator": "Unsere Produkte · Leimholz · Brettschichtholz Fichte (CH)",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Masse und Festigkeitsklasse anfragen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:kaempf-bsh",
+      "source_id": "reviewed-source-20261209:kaempf",
+      "source_url": "https://www.hzk.ch/holz/unsere-produkte"
+    },
+    {
+      "producer": "Ammon Swissholz",
+      "family": "Krallentäfer nach Mass",
+      "reviewed_type_ids": [
+        "innenbekleidung_holz"
+      ],
+      "reviewed_kind": "cladding",
+      "dimension_options": {},
+      "species": [
+        "Fichte",
+        "Tanne"
+      ],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:ammon-ch",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Herkunftsangabe / Zertifikatsumfang",
+          "evidence": "Ammon nennt ausschliesslich regionales Schweizer Holz in der Eigenproduktion."
+        }
+      ],
+      "origin_context": "Ammon nennt ausschliesslich regionales Schweizer Holz in der Eigenproduktion.",
+      "additional_source_ids": [
+        "reviewed-source-20261209:ammon-ch"
+      ],
+      "source_locator": "Wand- und Deckentäfer",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Herstellerprofil Krallentäfer; konkrete Dimensionen nach Anfrage.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:ammon-krallentaefer",
+      "source_id": "reviewed-source-20261209:ammon",
+      "source_url": "https://www.ammon-swissholz.ch/produkte-fuer-den-innenbereich/"
+    },
+    {
+      "producer": "Fagus Suisse",
+      "family": "Einschicht-Massivholzplatte · Buche gedämpft",
+      "reviewed_type_ids": [
+        "einschicht_massivholzplatte"
+      ],
+      "reviewed_kind": "panel",
+      "dimension_options": {},
+      "species": [
+        "Buche"
+      ],
+      "grade": null,
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:corbat-leim",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Katalog A, S. 27 · 1-Schicht-Platten",
+          "evidence": "Katalog A, S. 20–21, nennt Schweizer Holz für Fagus-Leimholz im Jura."
+        }
+      ],
+      "origin_context": "Katalog A, S. 20–21, nennt Schweizer Holz für Fagus-Leimholz im Jura.",
+      "additional_source_ids": [],
+      "source_locator": "Katalog A, S. 27 · 1-Schicht-Platten",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Corbat-Format 42 mm; die vier Lignumdata-Dicken sind für dieses Angebot nicht dokumentiert.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 1220,
+      "height_mm": null,
+      "length_mm": 2400,
+      "thickness_mm": 42,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:fa-einschicht-buche-42",
+      "source_id": "reviewed-source-20261209:corbat-leim",
+      "source_url": "https://www.groupe-corbat.ch/files/837/GC_Catalogue-A-DE_2026_Web.pdf"
+    },
+    {
+      "producer": "Fagus Suisse",
+      "family": "Brettschichtholz BSH · Buche",
+      "reviewed_type_ids": [
+        "bsh"
+      ],
+      "reviewed_kind": "laminated_beam",
+      "dimension_options": {
+        "width_mm": {
+          "kind": "range",
+          "min": 80,
+          "max": 130
+        },
+        "height_mm": {
+          "kind": "range",
+          "min": 80,
+          "max": 1240
+        },
+        "length_mm": {
+          "kind": "range",
+          "min": 2500,
+          "max": 13500
+        }
+      },
+      "species": [
+        "Buche"
+      ],
+      "grade": "GL32h / GL40h",
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:corbat-leim",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Katalog A, S. 23 · BSH, Holzart Buche",
+          "evidence": "Katalog A, S. 20–21, nennt Schweizer Holz für Fagus-Leimholz im Jura."
+        }
+      ],
+      "origin_context": "Katalog A, S. 20–21, nennt Schweizer Holz für Fagus-Leimholz im Jura.",
+      "additional_source_ids": [],
+      "source_locator": "Katalog A, S. 23 · BSH, Holzart Buche",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Katalogbereiche; für die konkrete Kombination und Nutzungsanforderung Angebot prüfen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:fa-bsh-buche",
+      "source_id": "reviewed-source-20261209:corbat-leim",
+      "source_url": "https://www.groupe-corbat.ch/files/837/GC_Catalogue-A-DE_2026_Web.pdf"
+    },
+    {
+      "producer": "Fagus Suisse",
+      "family": "Brettschichtholz BSH · Esche",
+      "reviewed_type_ids": [
+        "bsh"
+      ],
+      "reviewed_kind": "laminated_beam",
+      "dimension_options": {
+        "width_mm": {
+          "kind": "range",
+          "min": 80,
+          "max": 130
+        },
+        "height_mm": {
+          "kind": "range",
+          "min": 80,
+          "max": 1240
+        },
+        "length_mm": {
+          "kind": "range",
+          "min": 2500,
+          "max": 13500
+        }
+      },
+      "species": [
+        "Esche"
+      ],
+      "grade": "GL32h / GL40h",
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:corbat-leim",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Katalog A, S. 23 · BSH, Holzart Esche",
+          "evidence": "Katalog A, S. 20–21, nennt Schweizer Holz für Fagus-Leimholz im Jura."
+        }
+      ],
+      "origin_context": "Katalog A, S. 20–21, nennt Schweizer Holz für Fagus-Leimholz im Jura.",
+      "additional_source_ids": [],
+      "source_locator": "Katalog A, S. 23 · BSH, Holzart Esche",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Katalogbereiche; für die konkrete Kombination und Nutzungsanforderung Angebot prüfen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:fa-bsh-esche",
+      "source_id": "reviewed-source-20261209:corbat-leim",
+      "source_url": "https://www.groupe-corbat.ch/files/837/GC_Catalogue-A-DE_2026_Web.pdf"
+    },
+    {
+      "producer": "Fagus Suisse",
+      "family": "Brettschichtholz BSH · Eiche",
+      "reviewed_type_ids": [
+        "bsh"
+      ],
+      "reviewed_kind": "laminated_beam",
+      "dimension_options": {
+        "width_mm": {
+          "kind": "range",
+          "min": 80,
+          "max": 130
+        },
+        "height_mm": {
+          "kind": "range",
+          "min": 80,
+          "max": 1240
+        },
+        "length_mm": {
+          "kind": "range",
+          "min": 2500,
+          "max": 13500
+        }
+      },
+      "species": [
+        "Eiche"
+      ],
+      "grade": "GL32h / GL40h",
+      "surface": null,
+      "manufacturer_article_number": null,
+      "origin_region": "CH",
+      "origin_status": "Hersteller-/Labelangabe",
+      "origin_claims": [
+        {
+          "region": "CH",
+          "source_id": "reviewed-source-20261209:corbat-leim",
+          "scope": "Bezeichneter Eigenproduktions- oder Produktbereich",
+          "locator": "Katalog A, S. 23 · BSH, Holzart Eiche",
+          "evidence": "Katalog A, S. 20–21, nennt Schweizer Holz für Fagus-Leimholz im Jura."
+        }
+      ],
+      "origin_context": "Katalog A, S. 20–21, nennt Schweizer Holz für Fagus-Leimholz im Jura.",
+      "additional_source_ids": [],
+      "source_locator": "Katalog A, S. 23 · BSH, Holzart Eiche",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Katalogbereiche; für die konkrete Kombination und Nutzungsanforderung Angebot prüfen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": null,
+      "height_mm": null,
+      "length_mm": null,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "id": "reviewed-20261209:fa-bsh-eiche",
+      "source_id": "reviewed-source-20261209:corbat-leim",
+      "source_url": "https://www.groupe-corbat.ch/files/837/GC_Catalogue-A-DE_2026_Web.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "SwissSpan P2 · Spanplatte roh",
+      "reviewed_type_ids": [
+        "spanplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            8,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            22,
+            25,
+            28,
+            30,
+            33,
+            34,
+            36,
+            38,
+            40,
+            44,
+            46,
+            50
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "roh",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 6 · Spalte 2800 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 2800,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-span-p2",
+      "id": "reviewed-20261209:krono-span-p2-2800",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "SwissSpan P2 · Spanplatte roh",
+      "reviewed_type_ids": [
+        "spanplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            16,
+            19
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "roh",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 6 · Spalte 3250 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 3250,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-span-p2",
+      "id": "reviewed-20261209:krono-span-p2-3250",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "SwissSpan P2 · Spanplatte roh",
+      "reviewed_type_ids": [
+        "spanplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            16,
+            19
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "roh",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 6 · Spalte 4100 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 4100,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-span-p2",
+      "id": "reviewed-20261209:krono-span-p2-4100",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "SwissSpan P2 · Spanplatte roh",
+      "reviewed_type_ids": [
+        "spanplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            8,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            22,
+            25,
+            28,
+            30,
+            33,
+            36,
+            38,
+            40
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "roh",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 6 · Spalte 5600 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 5600,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-span-p2",
+      "id": "reviewed-20261209:krono-span-p2-5600",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "SwissDecor · Spanplatte P2 melaminbeschichtet",
+      "reviewed_type_ids": [
+        "spanplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            8,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            22,
+            25,
+            28,
+            30,
+            33,
+            36,
+            38,
+            40
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "melaminbeschichtet",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 16 · Spalte 2800 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 2800,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-swissdecor-p2",
+      "id": "reviewed-20261209:krono-swissdecor-p2-2800",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "SwissDecor · Spanplatte P2 melaminbeschichtet",
+      "reviewed_type_ids": [
+        "spanplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            16,
+            19
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "melaminbeschichtet",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 16 · Spalte 3250 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 3250,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-swissdecor-p2",
+      "id": "reviewed-20261209:krono-swissdecor-p2-3250",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "SwissDecor · Spanplatte P2 melaminbeschichtet",
+      "reviewed_type_ids": [
+        "spanplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            16,
+            19
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "melaminbeschichtet",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 16 · Spalte 4100 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 4100,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-swissdecor-p2",
+      "id": "reviewed-20261209:krono-swissdecor-p2-4100",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "SwissDecor · Spanplatte P2 melaminbeschichtet",
+      "reviewed_type_ids": [
+        "spanplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            8,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            22,
+            25,
+            28,
+            30,
+            33,
+            36,
+            38,
+            40
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "melaminbeschichtet",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 16 · Spalte 5600 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 5600,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-swissdecor-p2",
+      "id": "reviewed-20261209:krono-swissdecor-p2-5600",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "SwissSpan P3 · Spanplatte roh",
+      "reviewed_type_ids": [
+        "spanplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            16,
+            19,
+            22,
+            25,
+            30,
+            40
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "roh",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 7 · Spalte 2800 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 2800,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-span-p3",
+      "id": "reviewed-20261209:krono-span-p3-2800",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "SwissSpan P3 · Spanplatte roh",
+      "reviewed_type_ids": [
+        "spanplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            16,
+            18,
+            19,
+            22,
+            25,
+            30,
+            40
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "roh",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 7 · Spalte 5600 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 5600,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-span-p3",
+      "id": "reviewed-20261209:krono-span-p3-5600",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "BE.YOND · Spanplatte P2 roh",
+      "reviewed_type_ids": [
+        "spanplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            8,
+            16,
+            18,
+            19,
+            22,
+            25
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "roh",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 27 · Spalte 2800 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 2800,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-span-beyond",
+      "id": "reviewed-20261209:krono-span-beyond-2800",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "BE.YOND · Spanplatte P2 roh",
+      "reviewed_type_ids": [
+        "spanplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            8,
+            16,
+            18,
+            19,
+            22,
+            25
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "roh",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 27 · Spalte 5600 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 5600,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-span-beyond",
+      "id": "reviewed-20261209:krono-span-beyond-5600",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "Spanplatte P2 · SWISSWB03 melaminbeschichtet",
+      "reviewed_type_ids": [
+        "spanplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            16.4,
+            19.4,
+            22.4,
+            25.4
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "melaminbeschichtet",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. Gesamtdicke mit Dekor.",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 29 · Spalte 2800 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. Gesamtdicke mit Dekor.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 2800,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-span-wb03",
+      "id": "reviewed-20261209:krono-span-wb03-2800",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "Spanplatte P2 · SWISSWB05 Mehrblatt-Melamin",
+      "reviewed_type_ids": [
+        "spanplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            16.8,
+            18.8,
+            22.8,
+            25.8
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "melaminbeschichtet, Mehrblattaufbau",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. Gesamtdicke mit Dekor.",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 28–29 · Spalte 2800 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. Gesamtdicke mit Dekor.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 2800,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-span-wb05",
+      "id": "reviewed-20261209:krono-span-wb05-2800",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "Spanplatte P2 · SWISSWB03 melaminbeschichtet",
+      "reviewed_type_ids": [
+        "spanplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            16.4,
+            19.4,
+            22.4,
+            25.4
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "melaminbeschichtet",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. Gesamtdicke mit Dekor.",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 29 · Spalte 5600 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. Gesamtdicke mit Dekor.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 5600,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-span-wb03",
+      "id": "reviewed-20261209:krono-span-wb03-5600",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "Spanplatte P2 · SWISSWB05 Mehrblatt-Melamin",
+      "reviewed_type_ids": [
+        "spanplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            16.8,
+            18.8,
+            22.8,
+            25.8
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "melaminbeschichtet, Mehrblattaufbau",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. Gesamtdicke mit Dekor.",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 28–29 · Spalte 5600 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. Gesamtdicke mit Dekor.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 5600,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-span-wb05",
+      "id": "reviewed-20261209:krono-span-wb05-5600",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "SwissMDF · MDF roh",
+      "reviewed_type_ids": [
+        "faserplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            3,
+            4,
+            5,
+            8,
+            10,
+            12,
+            16,
+            19,
+            22,
+            25,
+            28,
+            30,
+            38,
+            40
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "roh",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 8 · Spalte 2800 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 2800,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-mdf",
+      "id": "reviewed-20261209:krono-mdf-2800",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "SwissMDF · MDF roh",
+      "reviewed_type_ids": [
+        "faserplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            16,
+            19
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "roh",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 8 · Spalte 4100 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 4100,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-mdf",
+      "id": "reviewed-20261209:krono-mdf-4100",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "SwissMDF · MDF roh",
+      "reviewed_type_ids": [
+        "faserplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            8,
+            10,
+            12,
+            16,
+            18,
+            19,
+            22,
+            25,
+            28,
+            30,
+            38,
+            40
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "roh",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 8 · Spalte 5600 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 5600,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-mdf",
+      "id": "reviewed-20261209:krono-mdf-5600",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "SwissMDF SF-B · Brandschutz-MDF",
+      "reviewed_type_ids": [
+        "faserplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            12,
+            16,
+            19,
+            22,
+            25
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "roh",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. Brandklassifizierung und Einsatzgrenzen im Original prüfen.",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 8 · Spalte 2800 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. Brandklassifizierung und Einsatzgrenzen im Original prüfen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 2800,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-mdf-sfb",
+      "id": "reviewed-20261209:krono-mdf-sfb-2800",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "SwissCDF · kompakte Faserplatte, schwarz",
+      "reviewed_type_ids": [
+        "faserplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            6,
+            8,
+            10,
+            12,
+            16,
+            19
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "roh",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 33 · Spalte 2800 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 2800,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-cdf",
+      "id": "reviewed-20261209:krono-cdf-2800",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "SwissMDF SF-B · Brandschutz-MDF",
+      "reviewed_type_ids": [
+        "faserplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            12,
+            16,
+            19,
+            22,
+            25
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "roh",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. Brandklassifizierung und Einsatzgrenzen im Original prüfen.",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 8 · Spalte 5600 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. Brandklassifizierung und Einsatzgrenzen im Original prüfen.",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 5600,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-mdf-sfb",
+      "id": "reviewed-20261209:krono-mdf-sfb-5600",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "SwissCDF · kompakte Faserplatte, schwarz",
+      "reviewed_type_ids": [
+        "faserplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            6,
+            8,
+            10,
+            12,
+            16,
+            19
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "roh",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 33 · Spalte 5600 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 5600,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-cdf",
+      "id": "reviewed-20261209:krono-cdf-5600",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "SwissCDF WB03 · melaminbeschichtet",
+      "reviewed_type_ids": [
+        "faserplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            6.4,
+            8.4,
+            10.4,
+            12.4,
+            16.4,
+            19.4
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "melaminbeschichtet",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 33 · Spalte 2800 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 2800,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-cdf-wb03",
+      "id": "reviewed-20261209:krono-cdf-wb03",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "MDF P213 SM · Grundierfolie",
+      "reviewed_type_ids": [
+        "faserplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            8,
+            10,
+            12,
+            16,
+            19,
+            22,
+            25,
+            30,
+            40
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "Grundierfolie",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 17 · Spalte 2800 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 2800,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-mdf-p213",
+      "id": "reviewed-20261209:krono-mdf-p213-2800",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "MDF P213 SM · Grundierfolie",
+      "reviewed_type_ids": [
+        "faserplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            16,
+            19
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "Grundierfolie",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 17 · Spalte 4100 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 4100,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-mdf-p213",
+      "id": "reviewed-20261209:krono-mdf-p213-4100",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "SwissMDF · melaminbeschichtet",
+      "reviewed_type_ids": [
+        "faserplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            16,
+            19
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "melaminbeschichtet",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 17 · Spalte 2800 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 2800,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-mdf-melamin",
+      "id": "reviewed-20261209:krono-mdf-melamin",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "SwissMDF lackiert · L8110",
+      "reviewed_type_ids": [
+        "faserplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {
+        "thickness_mm": {
+          "kind": "options",
+          "values": [
+            3,
+            4,
+            5
+          ]
+        }
+      },
+      "species": [],
+      "grade": null,
+      "surface": "lackiert",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 16 · Spalte 2800 × 2070 mm",
+      "geometry_status": "Produktfamilie / Angebotsmasse gemäss Quelle",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "product_family_with_options",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 2800,
+      "thickness_mm": null,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-mdf-lack-l8110",
+      "id": "reviewed-20261209:krono-mdf-lack-l8110",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
+    },
+    {
+      "producer": "SWISS KRONO",
+      "family": "SwissMDF lackiert · L8190",
+      "reviewed_type_ids": [
+        "faserplatte"
+      ],
+      "reviewed_kind": "wood_panel",
+      "dimension_options": {},
+      "species": [],
+      "grade": null,
+      "surface": "lackiert",
+      "manufacturer_article_number": null,
+      "origin_region": null,
+      "origin_status": "unbekannt",
+      "origin_claims": [],
+      "origin_context": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "additional_source_ids": [
+        "reviewed-source-20261209:krono-holz"
+      ],
+      "source_locator": "Produktübersicht PO 2026 V1, S. 16 · Spalte 2800 × 2070 mm",
+      "geometry_status": "Katalogquerschnitt / Format",
+      "product_description": "Holzdeklaration nennt einen Rohstoffmix für die Trägerplatten-Produktion; Holzherkunft und Label der konkreten Ausführung anhand Verkaufsdokumenten prüfen. ",
+      "facts_checked_on": "2026-12-09",
+      "producer_role": "Hersteller",
+      "record_type": "documented_variant",
+      "width_mm": 2070,
+      "height_mm": null,
+      "length_mm": 2800,
+      "thickness_mm": 3,
+      "deck_width_mm": null,
+      "catalogue_family_key": "krono-mdf-lack-l8190",
+      "id": "reviewed-20261209:krono-mdf-lack-l8190",
+      "source_id": "reviewed-source-20261209:krono-2026",
+      "source_url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf"
     }
   ],
   "sources": [
@@ -1379,6 +5754,178 @@
       "retrieved_at": "2026-12-08",
       "kind": "product_page",
       "status": "Manuell geprüft"
+    },
+    {
+      "id": "s-8be1b56d2e7687f99c8f",
+      "url": "https://despond.ch/fr/produits/sciages/index.htm",
+      "producer": "Despond",
+      "retrieved_at": "2026-12-09",
+      "kind": "product_page",
+      "status": "Bestehende Quelle, nachgeprüft"
+    },
+    {
+      "id": "reviewed-source-20261209:kaempf",
+      "producer": "HZ Kämpf Raperswilen",
+      "url": "https://www.hzk.ch/holz/unsere-produkte",
+      "retrieved_at": "2026-12-09",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source-20261209:buttholz",
+      "producer": "Tschopp Holzindustrie",
+      "url": "https://shop.baucenter.ch/Dokumente/TschoppMerkblatt.pdf",
+      "retrieved_at": "2026-12-09",
+      "kind": "catalog_pdf",
+      "status": "Manuell geprüft",
+      "title": "Buttholz – Hersteller-Broschüre"
+    },
+    {
+      "id": "reviewed-source-20261209:krono-2026",
+      "producer": "SWISS KRONO",
+      "url": "https://proxy-tessa.swikr-web51.eimed-server.de/704746-20250121_Produktuebersicht.pdf",
+      "retrieved_at": "2026-12-09",
+      "kind": "catalog_pdf",
+      "status": "Manuell geprüft",
+      "title": "Produktübersicht SWISS KRONO AG Menznau · PO 2026 V1"
+    },
+    {
+      "id": "reviewed-source-20261209:krono-holz",
+      "producer": "SWISS KRONO",
+      "url": "https://www.baumann-kuechen.ch/wp-content/uploads/SwissKronoAG_Holzdeklaration_10350_DE.pdf",
+      "retrieved_at": "2026-12-09",
+      "kind": "catalog_pdf",
+      "status": "Manuell geprüft",
+      "title": "SWISS KRONO AG Holzdeklaration 10350_DE · 2023"
+    },
+    {
+      "id": "reviewed-source-20261209:resurses-latten",
+      "producer": "Resurses",
+      "url": "https://www.resurses.swiss/produkt/lattensortiment/",
+      "retrieved_at": "2026-12-09",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source-20261209:resurses-schnittholz",
+      "producer": "Resurses",
+      "url": "https://www.resurses.swiss/produkte/schnittholz/",
+      "retrieved_at": "2026-12-09",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source-20261209:bruehwiler-saege",
+      "producer": "August Brühwiler",
+      "url": "https://bruehwilerag.ch/saegewerk",
+      "retrieved_at": "2026-12-09",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source-20261209:bruehwiler-leim",
+      "producer": "August Brühwiler",
+      "url": "https://bruehwilerag.ch/leimwerk",
+      "retrieved_at": "2026-12-09",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source-20261209:obersee",
+      "producer": "Obersee Holzwerke",
+      "url": "https://obersee-holzwerke.ch/ratgeber/dachlatten-masse-querschnitt/",
+      "retrieved_at": "2026-12-09",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source-20261209:wyss",
+      "producer": "Josef Wyss",
+      "url": "https://www.wyss-holz.ch/",
+      "retrieved_at": "2026-12-09",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source-20261209:zanella",
+      "producer": "Zanella Sägewerk",
+      "url": "https://zanellaholz.ch/sagewerk/",
+      "retrieved_at": "2026-12-09",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source-20261209:lombardi",
+      "producer": "Segheria Lombardi",
+      "url": "https://segherialombardi.ch/prodotti",
+      "retrieved_at": "2026-12-09",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source-20261209:lombardi-ch",
+      "producer": "Segheria Lombardi",
+      "url": "https://segherialombardi.ch/chi-siamo",
+      "retrieved_at": "2026-12-09",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source-20261209:filippi-leim",
+      "producer": "Filippi SA",
+      "url": "https://www.filippi-sa.ch/travi-incollate/",
+      "retrieved_at": "2026-12-09",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source-20261209:parco",
+      "producer": "Azienda forestale Parco",
+      "url": "https://www.aforparco.ch/copia-di-pali-e-prodotti-in-legno",
+      "retrieved_at": "2026-12-09",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source-20261209:parco-ch",
+      "producer": "Azienda forestale Parco",
+      "url": "https://www.aforparco.ch/",
+      "retrieved_at": "2026-12-09",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source-20261209:premand",
+      "producer": "Premand & Cie",
+      "url": "https://www.scierie-premand.ch/index.php/produits",
+      "retrieved_at": "2026-12-09",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source-20261209:ammon",
+      "producer": "Ammon Swissholz",
+      "url": "https://www.ammon-swissholz.ch/produkte-fuer-den-innenbereich/",
+      "retrieved_at": "2026-12-09",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source-20261209:ammon-ch",
+      "producer": "Ammon Swissholz",
+      "url": "https://www.ammon-swissholz.ch/",
+      "retrieved_at": "2026-12-09",
+      "kind": "product_page",
+      "status": "Manuell geprüft"
+    },
+    {
+      "id": "reviewed-source-20261209:corbat-leim",
+      "producer": "Fagus Suisse",
+      "url": "https://www.groupe-corbat.ch/files/837/GC_Catalogue-A-DE_2026_Web.pdf",
+      "retrieved_at": "2026-12-09",
+      "kind": "catalog_pdf",
+      "status": "Manuell geprüft",
+      "title": "Groupe Corbat/Fagus, Katalog A 2026"
     }
   ]
 }

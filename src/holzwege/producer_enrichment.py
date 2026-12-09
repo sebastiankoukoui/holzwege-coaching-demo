@@ -19,12 +19,14 @@ def read(path):
 def extra_products():
     return [dict(p) for p in read(FILE).get('products',[])]
 
+def extra_sources_for(product):
+    ids = {product['source_id'], *product.get('additional_source_ids', [])}
+    ids.update(claim['source_id'] for claim in product.get('origin_claims', []))
+    return [dict(source, is_pdf=False) for source in read(FILE).get('sources', []) if source['id'] in ids]
+
 def extra_detail(id_):
-    data=read(FILE)
-    p=next((dict(p) for p in data.get('products',[]) if p['id']==id_),None)
-    if not p:return None
-    ids=[p['source_id']]+p.get('additional_source_ids',[])
-    return dict(product=p,sources=[dict(s,is_pdf=False) for s in data.get('sources',[]) if s['id'] in ids])
+    p = next((dict(p) for p in read(FILE).get('products', []) if p['id'] == id_), None)
+    return dict(product=p, sources=extra_sources_for(p)) if p else None
 
 def media_for(product,use):
     data=read(MEDIA);assets=data.get('assets',{})

@@ -161,7 +161,7 @@ def detail(id_,pointer=POINTER):
             row=con.execute('SELECT details_json FROM sources WHERE id=?',(id_,)).fetchone()
             if row:
                 s=json.loads(row[0]);s['is_pdf']=s.get('local_file','').endswith('.pdf');sources.append(s)
-        sources+=origin_review.sources_for(p)
+        sources += enrichment.extra_sources_for(p) + origin_review.sources_for(p)
         sources=list({s['id']:s for s in sources}.values())
         return dict(product=display_product(p),sources=sources)
 
