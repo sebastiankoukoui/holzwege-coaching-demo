@@ -71,12 +71,11 @@ def edit(file, old, new):
     path.write_text(s.replace(old, new), encoding="utf-8")
 
 edit("index.html", '<script src="app.js" defer>', '<script src="pages-catalog.js" defer></script>\n  <script src="app.js" defer>')
-edit("index.html", 'Lokaler akademischer Prototyp · Datenstand und Grenzen je Quelle.', 'Öffentliche Demo · Ergänzungen 09.12.2026.')
+edit("index.html", 'Lokaler akademischer Prototyp · Datenstand und Grenzen je Quelle.', 'Öffentliche Demo · Oberfläche vom 15.12.2026.')
 edit("index.html", 'Mein Vorhaben <span', 'Merkliste <span')
 edit("app.js", 'async function api(path){', 'async function api(path){return pagesApi(path);}\nasync function localApi(path){')
 edit("app.js", 'Der lokale Datenstand ist nicht erreichbar.', 'Die Demodaten konnten nicht geladen werden.')
 edit("app.js", ' Bitte den lokalen Server prüfen und die Seite neu laden.', ' Bitte die Seite neu laden.')
-edit("search-shell.js", '<a class="hw-direct-search" href="#produkte">Direkt suchen</a>', '<div><a class="hw-direct-search" href="testfaelle.html">Testfälle</a> <a class="hw-direct-search" href="#produkte">Direkt suchen</a></div>')
 edit("search-shell.js", "async function hwRenderProject(){", "async function hwRenderProject(){return pagesRenderSaved();}\nasync function hwRenderFullProject(){")
 edit("search-shell.js", "function hwCount(){", "function hwCount(){return pagesSavedCount();}\nfunction hwCountFullProject(){")
 edit("search-shell.js", ",'quellen','gebaeude','entdecken'", "")

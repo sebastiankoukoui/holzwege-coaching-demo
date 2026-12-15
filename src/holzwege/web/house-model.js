@@ -28,7 +28,7 @@ function install(host){
  const floor=new THREE.Mesh(new THREE.PlaneGeometry(200,200),new THREE.MeshStandardMaterial({color:'#eeeae0',roughness:1}));
  floor.rotation.x=-Math.PI/2;floor.position.y=-.22;floor.receiveShadow=true;scene.add(floor);
 
- const parts=[],cutOnly=[],closedOnly=[];let mode='section',selected={};
+ const parts=[],closedOnly=[];
  const materials={
   timber:new THREE.MeshStandardMaterial({color:'#c6a471',roughness:.72}),
   end:new THREE.MeshStandardMaterial({color:'#dec6a1',roughness:.88}),
@@ -100,10 +100,10 @@ function install(host){
  function roofStrip(side,z,depth,closed=false){
   const x=side*2.25,y=8.25-2.25*Math.tan(pitch);
   const m=box(x,y,z,slope,.16,depth,'roof','dach','dach-schalung');m.rotation.z=-side*pitch;
-  (closed?closedOnly:cutOnly).push(m);
+  if(closed)closedOnly.push(m);
   // Plywood/boarding is visible under a distinctly coloured roof covering.
   const underside=box(x,y-.14,z,slope,.07,depth,'panel','dach','dach-schalung');underside.rotation.z=-side*pitch;
-  (closed?closedOnly:cutOnly).push(underside);
+  if(closed)closedOnly.push(underside);
  }
  for(const side of [-1,1]){roofStrip(side,-1.65,4.1);roofStrip(side,2.30,3.80,true);}
  // Rafters: rear roof, plus front cut-edge. Purlins follow the full building length.
@@ -131,8 +131,6 @@ function install(host){
  for(let z=3.95;z<5.6;z+=.16)box(-1.5,.0,z,5,.10,.14,'cladding','terrasse','te-belag');
  for(const x of [-3.4,-1.5,.4])box(x,-.11,4.73,.09,.12,1.85,'timber','terrasse','te-uk');
 
- const buttons=[...host.parentElement.querySelectorAll('[data-hm-mode]')];
- function setMode(value){mode=value;closedOnly.forEach(m=>m.visible=value==='whole');cutOnly.forEach(m=>m.visible=true);buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.hmMode===value)));if(selected.component)highlight(selected.component,selected.layer,selected.label);draw();}
  function reset(){camera.position.set(-14,11,18);controls.target.set(0,3.3,.1);controls.update();draw();}
  function draw(){renderer.render(scene,camera);}
  function choose(part,layer=''){
@@ -150,12 +148,10 @@ function install(host){
  function resize(){const width=host.clientWidth,height=host.clientHeight;if(!width||!height)return;renderer.setSize(width,height,false);camera.aspect=width/height;camera.updateProjectionMatrix();draw();}
  const observer=new ResizeObserver(resize);observer.observe(host);
  controls.addEventListener('change',draw);
- host.parentElement.querySelector('[data-hm-reset]')?.addEventListener('click',reset);
- buttons.forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.hmMode)));
  canvas.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();const angle=e.key==='ArrowLeft' ? 0.18 : -0.18;const d=camera.position.clone().sub(controls.target).applyAxisAngle(new THREE.Vector3(0,1,0),angle);camera.position.copy(controls.target).add(d);controls.update();draw();}if(e.key==='Home'){e.preventDefault();reset();}});
  const selection=document.createElement('p');selection.className='hm-selection';selection.setAttribute('aria-hidden','true');host.append(selection);
  function highlight(component,layer,label,contexts=null){
-  selected={component,layer,label,contexts};let visible=false;
+  let visible=false;
   for(const m of parts){
    const on=contexts?contexts.some(c=>m.userData.part===c.component_id&&(!c.layer_id||m.userData.layer===c.layer_id)):m.userData.part===component&&(!layer||m.userData.layer===layer);
    m.material.color.copy(m.userData.base);if(on)m.material.color.lerp(new THREE.Color('#79976e'),.55);
@@ -168,7 +164,7 @@ function install(host){
  }
 
  function dispose(){observer.disconnect();controls.dispose();scene.traverse(o=>{o.geometry?.dispose();if(o.material){for(const m of Array.isArray(o.material)?o.material:[o.material])m.dispose();}});renderer.dispose();canvas.remove();selection.remove();}
- active={host,highlight,dispose};host.dataset.ready='true';setMode('section');reset();resize();
+ active={host,highlight,dispose};host.dataset.ready='true';closedOnly.forEach(mesh=>{mesh.visible=false;});reset();resize();
  host.dispatchEvent(new CustomEvent('house-model-ready',{bubbles:true}));
 }
 window.holzwegeHouseModel={install,highlight:(component,layer,label,contexts)=>active?.highlight(component,layer,label,contexts)};

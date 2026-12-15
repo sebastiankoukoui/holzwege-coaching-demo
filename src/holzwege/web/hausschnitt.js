@@ -49,7 +49,21 @@ const hsMarker = {
 function hsSave() {try {localStorage.setItem(hsKey, JSON.stringify(hsState));} catch {}}
 function hsChoices(){return hsState.choices||{};}
 function hsContexts(){return Object.entries(hsChoices()).flatMap(([component_id,layers])=>layers.length?layers.map(layer_id=>({component_id,layer_id})):[{component_id,layer_id:''}]);}
-function hsTogglePart(id){if(Object.hasOwn(hsChoices(),id))return;hsState.choices={[id]:[]};hsState.bauteil=id;hsState.schicht='';hsSave();hsRender();}
+function hsClearPart(){
+  hsState.choices={};
+  hsState.bauteil=hsDefaults.bauteil;
+  hsState.schicht='';
+  hsSave();
+  hsRender();
+}
+function hsTogglePart(id){
+  if(Object.hasOwn(hsChoices(),id)){hsClearPart();return;}
+  hsState.choices={[id]:[]};
+  hsState.bauteil=id;
+  hsState.schicht='';
+  hsSave();
+  hsRender();
+}
 function hsToggleLayer(component,id){const choices=structuredClone(hsChoices());const same=choices[component]?.[0]===id;choices[component]=!id||same?[]:[id];hsState.choices=choices;hsState.bauteil=component;hsState.schicht=choices[component][0]||'';hsSave();hsRender({focus:true});}
 
 function hsBauteil(id) {return hsData?.bauteile.find(b => b.id === id);}
@@ -93,7 +107,13 @@ document.addEventListener('house-model-module-ready',hsModelInstall);
 document.addEventListener('house-part-select',event=>{
   const {component,layer}=event.detail;
   const part=hsBauteil(component);if(!part)return;
-  const choices={[component]:part.schichten.some(s=>s.id===layer)?[layer]:[]};hsState.choices=choices;hsState.bauteil=component;hsState.schicht=choices[component][0]||'';hsSave();hsRender();
+  const selectedLayer=part.schichten.some(s=>s.id===layer)?layer:'';
+  if(Object.hasOwn(hsChoices(),component)&&hsState.schicht===selectedLayer){hsClearPart();return;}
+  hsState.choices={[component]:selectedLayer?[selectedLayer]:[]};
+  hsState.bauteil=component;
+  hsState.schicht=selectedLayer;
+  hsSave();
+  hsRender();
 });
 
 /* --- Panel ---------------------------------------------------------------- */
@@ -230,8 +250,10 @@ function hsRender({filter = false, focus = false} = {}) {
   if (box) {
     box.innerHTML = hsProductPanel();
     if(focus)box.querySelector('#hs-choice-title')?.focus({preventScroll:true});
-    const status=document.getElementById('hs-status');
-    if(status)status.textContent=Object.keys(hsChoices()).length?'Gewählt: '+hsSelectionLabel()+'.':'Noch kein Bauteil gewählt.';
+    const hasSelection=Object.keys(hsChoices()).length>0;
+    const clear=document.getElementById('hs-clear-part'),status=document.getElementById('hs-status');
+    if(clear)clear.hidden=!hasSelection;
+    if(status)status.textContent=hasSelection?'Gewählt: '+hsSelectionLabel()+'.':'Noch kein Bauteil gewählt.';
   }
   const research=document.getElementById('hs-research-body');
   if(research){
@@ -287,8 +309,8 @@ async function hausschnittInstall() {
   if (!host || document.getElementById('hs-block')) return;
   host.insertAdjacentHTML('afterbegin', `<section id="hs-block" class="hs-block" aria-label="Produkte am Haus wählen">
 
-    <div class="hs-layout"><aside class="hs-house-controls"><h2 class="hw-control-label">Bauteil wählen</h2><div class="hs-part-buttons" role="group" aria-label="Ein Bauteil wählen">${hsData.bauteile.map(b=>`<button type="button" data-hs-bauteil="${esc(b.id)}" aria-controls="hs-ergebnis" aria-label="${esc(hsMarker[b.id].kurz)} auswählen">${b.id==='geschossdecke'?'<span class="hs-wide-label">Geschossdecke</span><span class="hs-compact-label">Decke</span>':esc(hsMarker[b.id].kurz)}</button>`).join('')}</div>
-    <div id="hs-ergebnis"></div></aside><div class="hs-house-nav"><figure class="hs-bild"><div class="hs-model-toolbar" role="group" aria-label="Modellansicht"><button type="button" data-hm-mode="section" aria-pressed="true">Schnittmodell</button><button type="button" data-hm-reset aria-label="Ansicht zurücksetzen" title="Ansicht zurücksetzen"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 8M4 4v6h6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button></div><div id="hs-model" class="hs-model"><p class="hs-model-loading">Räumliches Modell wird geladen …</p></div><figcaption>Ziehen zum Drehen · Bauteil anklicken<span>Eigenes Modell · schematischer Aufbau</span></figcaption></figure>
+    <div class="hs-layout"><aside class="hs-house-controls"><div class="hs-part-heading"><h2 class="hw-control-label">Bauteil wählen</h2><button type="button" id="hs-clear-part" aria-controls="hs-ergebnis" hidden>Auswahl aufheben</button></div><div class="hs-part-buttons" role="group" aria-label="Ein Bauteil wählen">${hsData.bauteile.map(b=>`<button type="button" data-hs-bauteil="${esc(b.id)}" aria-controls="hs-ergebnis" aria-pressed="false">${b.id==='geschossdecke'?'<span class="hs-wide-label">Geschossdecke</span><span class="hs-compact-label">Decke</span>':esc(hsMarker[b.id].kurz)}</button>`).join('')}</div>
+    <div id="hs-ergebnis"></div></aside><div class="hs-house-nav"><figure class="hs-bild"><div id="hs-model" class="hs-model"><p class="hs-model-loading">Räumliches Modell wird geladen …</p></div><figcaption>Ziehen zum Drehen · Bauteil anklicken<span>Eigenes Modell · schematischer Aufbau</span></figcaption></figure>
     </div></div><p id="hs-status" class="hs-sr-only" role="status"></p>
     <section id="house-products" class="hp-library" aria-labelledby="hp-title" tabindex="-1"></section></section>`);
   hsRender();
@@ -320,6 +342,12 @@ document.addEventListener('click', event => {
       hsState.ort = {label: row.label, lat: row.lat, lon: row.lon, quelle: hsOrtQuelle};
       hsOrtTreffer = []; hsOrtMeldung = ''; hsSave(); hsRender({filter: true});
     }
+    return;
+  }
+  if (event.target.closest?.('#hs-clear-part')) {
+    const activePart=document.querySelector('.hs-part-buttons [aria-pressed="true"]');
+    hsClearPart();
+    activePart?.focus({preventScroll:true});
     return;
   }
   const bauteil = event.target.closest?.('[data-hs-bauteil]');

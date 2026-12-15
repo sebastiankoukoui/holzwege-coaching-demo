@@ -104,3 +104,10 @@
 }
 
 .hp-image-mode[hidden]{display:none}
+
+.hs-part-heading{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:12px}
+.hs-house-controls .hs-part-heading .hw-control-label{margin:0}
+#hs-clear-part{background:transparent;border:0;padding:6px 0;color:#4c6055;font:inherit;font-size:13px;text-align:right}
+#hs-clear-part:hover{text-decoration:underline}
+#hs-clear-part:focus-visible{outline:2px solid #34664b;outline-offset:3px;border-radius:4px}
+.hs-block .hs-house-nav .hs-model{border-radius:inherit}

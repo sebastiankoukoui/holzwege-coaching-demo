@@ -10,12 +10,14 @@ function hwUpdateCount(){const el=$('#saved-count');if(el)el.textContent=hwCount
 async function hwSetup(){v2Tax=v2Tax||await api('/api/product-taxonomy');await mpLoadComponents();v2Types=v2Tax.groups.flatMap(g=>g.types.map(t=>({...t,group_id:g.id,group_label:g.label})));}
 function hwPageFromHash(){const hash=location.hash.slice(1);return ({sortimente:'produkte',region:'karte',daten:'informationen'})[hash]||(['planen','produkte','karte','vorhaben','informationen','hilfe','quellen','gebaeude','entdecken'].includes(hash)?hash:'planen');}
 async function hwRenderPage(){
- if(hwPageFromHash()!==hw.page)hwCloseMenus();
+ const nextPage=hwPageFromHash(),pageChanged=nextPage!==hw.page;
+ if(pageChanged)hwCloseMenus();
  if(hw.regionOpen&&$('#hw-area-active'))hp.areaActive=$('#hw-area-active').checked;
- if(hw.regionOpen&&hwPageFromHash()===hw.page){hwShowRegion();return;}
+ if(hw.regionOpen&&!pageChanged){hwShowRegion();return;}
  const workspace=$('#workspace');workspace.inert=true;workspace.setAttribute('aria-busy','true');
- const ticket=++hw.ticket;hw.page=hwPageFromHash();route=hw.page;v2Ticket++;
- $('#hero').hidden=true;document.body.dataset.page=hw.page;
+ const ticket=++hw.ticket;hw.page=nextPage;route=nextPage;v2Ticket++;
+ if(pageChanged&&(nextPage==='produkte'||nextPage==='planen'))hp.resultView='list';
+ document.body.dataset.page=nextPage;
  $$('.site-header [data-nav]').forEach(a=>{const selected=a.dataset.nav===hw.page;a.classList.toggle('active',selected);if(selected)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});hwUpdateCount();
  try{
   await hwSetup();if(ticket!==hw.ticket)return;
@@ -160,6 +162,9 @@ function hwUpgrade(root=document){
 }
 let hwUpgradeQueued=false;new MutationObserver(()=>{if(hwUpgradeQueued)return;hwUpgradeQueued=true;queueMicrotask(()=>{hwUpgradeQueued=false;hwUpgrade();});}).observe(document.body,{childList:true,subtree:true});
 document.addEventListener('click',async event=>{
+ if(event.target.closest('.site-header [data-nav="produkte"]')&&hw.page==='produkte'&&hp.resultView==='map'){
+  $('#house-products [data-hp-result-view="list"]')?.click();
+ }
  const cluster=event.target.closest('[data-hw-map-cluster]');if(cluster){hwShowMapCluster(Number(cluster.dataset.hwMapCluster));return;}
  const marker=event.target.closest('.hw-map-marker');if(marker){$(`[data-hw-map-producer="${CSS.escape(marker.dataset.hwMapProducer)}"]`,$('#hw-map-list'))?.click();return;}
  const b=event.target.closest('button');if(!b)return;

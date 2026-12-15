@@ -55,7 +55,6 @@ function renderRoute(){
  if(requested==='region')tab='region';
  route=requested==='region'?'entdecken':['vorhaben','daten','entdecken','sortimente'].includes(requested)?requested:'planen';
  $$('.site-header [data-nav]').forEach(a=>{a.classList.toggle('active',a.dataset.nav===route);if(a.dataset.nav===route)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
- $('#hero').hidden=true;
  if(route==='sortimente')renderProducerCatalog();else if(route==='planen')renderWorkspaceV2();else if(route==='vorhaben'){if(window.hwRenderPage)hwRenderPage();else renderSourceShelfV2();}else if(route==='daten')renderDataV2();else renderDiscover();
  updateCount();
 }
@@ -205,7 +204,7 @@ $('#detail-dialog').addEventListener('cancel',()=>dialogRequest++);
 window.addEventListener('hashchange',()=>{if(data){renderRoute();window.scrollTo({top:0,behavior:'instant'});}});
 async function init(){
  if(location.protocol==='file:'){$('#workspace').innerHTML=empty('Bitte über den lokalen Server öffnen.','Starte Start-Holzwege.cmd im Projektordner. Die Website öffnet sich anschliessend über http://127.0.0.1.');return;}
- try{[data,status,mapData]=await Promise.all([api('/api/bootstrap'),api('/api/data-status'),api('/cantons.json').catch(()=>null)]);project.saved=project.saved.filter(id=>data.products.some(p=>p.id===id));if(!cantons[project.canton])project.canton='CH';$('#hero-map-art').innerHTML=mapSVG(true);renderRoute();}
+ try{[data,status,mapData]=await Promise.all([api('/api/bootstrap'),api('/api/data-status'),api('/cantons.json').catch(()=>null)]);project.saved=project.saved.filter(id=>data.products.some(p=>p.id===id));if(!cantons[project.canton])project.canton='CH';renderRoute();}
  catch(error){$('#workspace').innerHTML=empty('Der lokale Datenstand ist nicht erreichbar.',error.message+' Bitte den lokalen Server prüfen und die Seite neu laden.');}
 }
-init();
+document.addEventListener('DOMContentLoaded',init,{once:true});
