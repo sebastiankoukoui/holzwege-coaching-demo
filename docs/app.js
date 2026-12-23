@@ -204,7 +204,6 @@ $('#detail-dialog').addEventListener('click',event=>{if(event.target===$('#detai
 $('#detail-dialog').addEventListener('cancel',()=>dialogRequest++);
 window.addEventListener('hashchange',()=>{if(data){renderRoute();window.scrollTo({top:0,behavior:'instant'});}});
 async function init(){
- if(location.protocol==='file:'){$('#workspace').innerHTML=empty('Bitte über den lokalen Server öffnen.','Starte Start-Holzwege.cmd im Projektordner. Die Website öffnet sich anschliessend über http://127.0.0.1.');return;}
  try{[data,status,mapData]=await Promise.all([api('/api/bootstrap'),api('/api/data-status'),api('/cantons.json').catch(()=>null)]);project.saved=project.saved.filter(id=>data.products.some(p=>p.id===id));if(!cantons[project.canton])project.canton='CH';renderRoute();}
  catch(error){$('#workspace').innerHTML=empty('Die Demodaten konnten nicht geladen werden.',error.message+' Bitte die Seite neu laden.');}
 }

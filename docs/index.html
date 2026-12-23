@@ -7,50 +7,91 @@
   <meta name="description" content="Regionale Holzprodukte im frühen Entwurf erkunden. Produkte, Verarbeitung und Herkunft mit nachvollziehbaren Quellen prüfen.">
   <title>Holzwege · Schweizer Holzprodukte</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23293c31'/%3E%3Cpath d='M10 28V12m7 16V8m7 20V12m7 16V16' stroke='%23e7dfc9' stroke-width='3'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="project-v2.css">
-  <link rel="stylesheet" href="region-v2.css">
-  <link rel="stylesheet" href="results-v2.css">
-  <link rel="stylesheet" href="transport-v2.css">
-  <link rel="stylesheet" href="building-estimate.css">
-  <link rel="stylesheet" href="hausschnitt.css">
-  <link rel="stylesheet" href="sortimente.css">
-  <link rel="stylesheet" href="material-products.css">
-  <link rel="stylesheet" href="product-visuals.css">
-  <link rel="stylesheet" href="house-products.css">
-  <link rel="stylesheet" href="refinement.css">
-  <link rel="stylesheet" href="search-shell.css">
-  <link rel="stylesheet" href="search-controls.css">
-  <script type="module" src="house-model.js"></script>
-  <script src="pages-catalog.js" defer></script>
-  <script src="app.js" defer></script>
-  <script src="sources.js" defer></script>
-  <script src="region-v2.js" defer></script>
-  <script src="building-estimate.js" defer></script>
-  <script src="hausschnitt.js" defer></script>
-  <script src="project-v2.js" defer></script>
-  <script src="results-v2.js" defer></script>
-  <script src="transport-v2.js" defer></script>
-  <script src="product-geometry.js" defer></script>
-  <script src="product-visuals.js" defer></script>
-  <script src="origin-tooltip.js" defer></script>
-  <script src="sortimente.js" defer></script>
-  <script src="material-products.js" defer></script>
-  <script src="house-products.js" defer></script>
-  <script src="search-shell.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=231226">
+  <link rel="stylesheet" href="project-v2.css?v=231226">
+  <link rel="stylesheet" href="region-v2.css?v=231226">
+  <link rel="stylesheet" href="results-v2.css?v=231226">
+  <link rel="stylesheet" href="transport-v2.css?v=231226">
+  <link rel="stylesheet" href="building-estimate.css?v=231226">
+  <link rel="stylesheet" href="hausschnitt.css?v=231226">
+  <link rel="stylesheet" href="sortimente.css?v=231226">
+  <link rel="stylesheet" href="material-products.css?v=231226">
+  <link rel="stylesheet" href="product-visuals.css?v=231226">
+  <link rel="stylesheet" href="house-products.css?v=231226">
+  <link rel="stylesheet" href="refinement.css?v=231226">
+  <link rel="stylesheet" href="search-shell.css?v=231226">
+  <link rel="stylesheet" href="search-controls.css?v=231226">
+  <link rel="stylesheet" href="browse.css?v=231226">
+  <link rel="stylesheet" href="discovery.css?v=231226">
+  <script src="map-interaction.js?v=231226" defer></script>
+  <script type="module" src="house-model.js?v=231226"></script>
+  <script src="pages-catalog.js?v=231226" defer></script>
+  <script src="app.js?v=231226" defer></script>
+  <script src="sources.js?v=231226" defer></script>
+  <script src="region-v2.js?v=231226" defer></script>
+  <script src="building-estimate.js?v=231226" defer></script>
+  <script src="hausschnitt.js?v=231226" defer></script>
+  <script src="project-v2.js?v=231226" defer></script>
+  <script src="results-v2.js?v=231226" defer></script>
+  <script src="transport-v2.js?v=231226" defer></script>
+  <script src="product-geometry.js?v=231226" defer></script>
+  <script src="product-visuals.js?v=231226" defer></script>
+  <script src="origin-tooltip.js?v=231226" defer></script>
+  <script src="sortimente.js?v=231226" defer></script>
+  <script src="material-products.js?v=231226" defer></script>
+  <script src="house-products.js?v=231226" defer></script>
+  <script src="search-shell.js?v=231226" defer></script>
+  <link rel="stylesheet" href="anleitung.css?v=231226">
+  <script src="anleitung.js?v=231226" defer></script>
 </head>
 <body>
   <a href="#workspace" class="skip-link">Zum Inhalt</a>
   <header class="site-header">
     <a class="brand" href="#planen" aria-label="holzwege Startseite"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M5 29V13M13 29V5M21 29V9M29 29V17"/></svg><span>holzwege<span class="brand-dot">.</span></span></a>
     <nav aria-label="Hauptnavigation"><a href="#planen" data-nav="planen">Am Haus</a><a href="#produkte" data-nav="produkte">Produkte</a><a href="#karte" data-nav="karte">Karte</a><a href="#vorhaben" data-nav="vorhaben">Merkliste <span id="saved-count">0</span></a></nav>
+    <a class="hw-film-link" href="#hilfe" data-nav="hilfe"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.7"/><path fill="currentColor" d="M9.4 7.3 17 12l-7.6 4.7Z"/></svg>Anleitung</a>
   </header>
+  <template id="hw-tutorial-template">
+<section class="hw-tutorial" aria-labelledby="hw-tutor-title">
+  <header>
+    <div><h1 id="hw-tutor-title">Schweizer Holz für die Terrasse</h1>
+    <p>Vom Bauteil zur Merkliste <span>·</span> 1:08 Min. <span>·</span> Ohne Ton</p></div>
+    <a href="?beispiel=terrasse#planen" class="hw-try">Beispiel selbst testen <span aria-hidden="true">→</span></a>
+  </header>
+  <div class="hw-screen">
+    <div class="hw-cinema">
+      <video controls playsinline preload="metadata" poster="anleitung/Vorschau.png" src="anleitung/Holzwege.mp4" aria-label="Kurzanleitung für die Suche nach Schweizer Terrassenholz mit Texteinblendungen"><track kind="chapters" srclang="de" label="Kapitel" src="anleitung/Kapitel.vtt"></video>
+      <button type="button" aria-label="Anleitung abspielen" class="hw-play" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.5 4.6Q7.5 3.2 8.8 4L20.4 11.2Q21.5 12 20.4 12.8L8.8 20Q7.5 20.8 7.5 19.4Z"/></svg>
+      </button>
+    </div>
+    <section class="hw-chapters" aria-label="Kapitel">
+      <h2>Im Video</h2>
+      <div>
+        <button type="button" data-at="3.6"><time>0:04</time>Terrasse wählen</button>
+        <button type="button" data-at="9.7"><time>0:10</time>Umkreis festlegen</button>
+        <button type="button" data-at="22.7"><time>0:23</time>Holzarten filtern</button>
+        <button type="button" data-at="35.1"><time>0:35</time>Karte erkunden</button>
+        <button type="button" data-at="41.25"><time>0:41</time>Herkunft der Diele prüfen</button>
+        <button type="button" data-at="51.85"><time>0:52</time>Unterbau ergänzen</button>
+        <button type="button" data-at="60.1"><time>1:00</time>Merkliste öffnen</button>
+      </div>
+    </section>
+  </div>
+  <div class="hw-tutor-bottom"><div>
+    <p data-tutor-error role="status" hidden>Das Video lässt sich hier nicht abspielen. Öffne es direkt über den MP4-Link.</p>
+    <p>Die Karte zeigt die Anbieterorte. Die Holzherkunft findest du beim Produkt unter «Belege und Quellen».</p>
+  </div>
+  <a href="anleitung/Holzwege.mp4" download="Holzwege_Terrasse.mp4">MP4 herunterladen ↓</a></div>
+</section>
+
+  </template>
   <main>
     <section id="workspace" tabindex="-1" aria-label="Planungswerkzeug"><div class="loading" role="status"><span class="spinner" aria-hidden="true"></span>Holzwege wird geladen …</div></section>
   </main>
-  <footer class="site-footer"><a class="footer-brand" href="#planen">holzwege.</a><p>Ein Arbeitswerkzeug für frühe Entwurfsentscheide.<br>Öffentliche Demo · Oberfläche vom 15.12.2026.</p><div class="hw-footer-links"><a href="#hilfe">Hilfe & Anleitung</a><a href="#informationen">Über die Daten</a></div></footer>
+  <footer class="site-footer"><a class="footer-brand" href="#planen">holzwege.</a><p>Schweizer Holzprodukte · Stand 23.12.2026</p><div class="hw-footer-links"><a href="#hilfe">Anleitung</a><a href="#informationen">Über die Daten</a><a href="Varianten.html">Varianten</a></div></footer>
   <dialog id="detail-dialog" aria-labelledby="dialog-title"><button class="dialog-close icon-button" aria-label="Detailansicht schliessen" data-action="close-dialog">×</button><div id="dialog-body"></div></dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <noscript><p>Für Suche, Karte und Vorhaben wird JavaScript benötigt. Die Originalquellen stehen in der Projektdokumentation.</p></noscript>
+  <noscript><p>Für Suche, Karte und Vorhaben wird JavaScript benötigt. Die Originalquellen stehen direkt beim Produkt.</p></noscript>
 </body>
 </html>

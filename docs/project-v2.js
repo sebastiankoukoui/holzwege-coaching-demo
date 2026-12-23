@@ -15,7 +15,7 @@ if(!('building_scenario' in v2))v2.building_scenario=null;
 if(v2.building_scenario)buildingInput=structuredClone(v2.building_scenario);
 let v2Entry=localStorage.getItem('holzwege.entry.v1')||'building';
 if(!['building','material'].includes(v2Entry))v2Entry='building';
-function v2Persist(){window.hwUpdateCount?.();v2Revision++;v2Analysis=null;try{localStorage.setItem(v2Key,JSON.stringify(v2));}catch{toast('Browser kann das Vorhaben nicht speichern. Bitte Projektdatei herunterladen.');}}
+function v2Persist(){if(guidedDeck)return;window.hwUpdateCount?.();v2Revision++;v2Analysis=null;try{localStorage.setItem(v2Key,JSON.stringify(v2));}catch{toast('Browser kann das Vorhaben nicht speichern. Bitte Projektdatei herunterladen.');}}
 function v2Spec(id){return v2Types.find(t=>t.id===id);}
 function v2Row(){return v2Analysis?.positions.find(r=>r.position.id===v2Active);}
 function v2Position(){return v2.positions.find(p=>p.id===v2Active);}

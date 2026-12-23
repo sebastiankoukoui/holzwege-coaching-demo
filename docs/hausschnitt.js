@@ -12,13 +12,15 @@ let hsOrtTreffer = [];
 let hsOrtMeldung = '';
 try {const saved = JSON.parse(localStorage.getItem(hsKey) || 'null'); if (saved && typeof saved === 'object') hsState = {...hsState, ...saved};} catch {}
 
+
+const guidedDeck = !reportMode && new URLSearchParams(location.search).get('beispiel')==='terrasse';
+if(guidedDeck)hsState={...hsState,choices:{terrasse:['te-belag']},bauteil:'terrasse',schicht:'te-belag'};
 const hsRadien = [
   {value: 25, label: '25 km'}, {value: 50, label: '50 km'}, {value: 100, label: '100 km'},
   {value: 150, label: '150 km'}, {value: 0, label: 'ganze Schweiz'}
 ];
 
-/* Herkunft ist gestuft und nicht «Schweizer Holz ja/nein»: Pius Renggli wollte
-   steuern können, was ihm wichtig ist, und die Aussagen gelten unterschiedlich weit. */
+/* Herkunft ist gestuft und nicht «Schweizer Holz ja/nein»: Aussagen gelten unterschiedlich weit. */
 const hsHerkunftFilter = {
   alle: {label: 'alle Betriebe', stufen: null},
   mit_aussage: {label: 'mit Herkunftsaussage', stufen: ['schweiz', 'schweiz_und_europa', 'unklar']},
@@ -46,7 +48,7 @@ const hsMarker = {
   fenster:{kurz:'Fenster'}, tuer:{kurz:'Türen'}, bodenplatte:{kurz:'Boden'}, terrasse:{kurz:'Terrasse'}
 };
 
-function hsSave() {try {localStorage.setItem(hsKey, JSON.stringify(hsState));} catch {}}
+function hsSave() {if(guidedDeck)return;try {localStorage.setItem(hsKey, JSON.stringify(hsState));} catch {}}
 function hsChoices(){return hsState.choices||{};}
 function hsContexts(){return Object.entries(hsChoices()).flatMap(([component_id,layers])=>layers.length?layers.map(layer_id=>({component_id,layer_id})):[{component_id,layer_id:''}]);}
 function hsClearPart(){

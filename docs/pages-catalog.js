@@ -1,19 +1,21 @@
-/* Browser search over the published catalogue snapshot. */
+/* Public catalogue. Save only item ids in this browser. */
 'use strict';
-
-const pagesData = fetch(new URL('pages-data.json', document.baseURI)).then(response => {
-  if (!response.ok) throw Error('Suchdaten nicht abrufbar.');
-  return response.json();
-});
-
-const pagesStorageKey = 'holzwege.pages.saved.v1';
+const previewMode=false, reportMode=false;
+let offlineCatalogue;
+async function loadCatalogue(file){
+  const res=await fetch(new URL(file+'?v=231226',document.baseURI));
+  if(!res.ok)throw Error('Daten nicht abrufbar.');
+  return res.json();
+}
+const pagesData=loadCatalogue('pages-data.json').then(data=>(offlineCatalogue=data));
+const pagesStorageKey='holzwege.pages.saved.v1';
 let pagesSaved = new Set();
 try {
   const ids = JSON.parse(localStorage.getItem(pagesStorageKey) || '[]');
   if (Array.isArray(ids)) pagesSaved = new Set(ids.filter(id => typeof id === 'string'));
 } catch {}
 
-function pagesSavedCount() {return pagesSaved.size;}
+function pagesSavedCount() {return (offlineCatalogue?.catalogue||[]).filter(({product})=>pagesSaved.has(product.id)).length;}
 function pagesIsSaved(id) {return pagesSaved.has(id);}
 
 function pagesToggleSaved(id) {
@@ -45,7 +47,7 @@ async function pagesRenderSaved() {
 
 function pagesSites(provider, area) {
   const sites = provider?.sites || [];
-  if (!area) return sites;
+  if (!area||area.mode==='reference_site') return sites;
   if (area.mode === 'country') return sites.filter(site => (site.country || (site.canton ? 'CH' : '')) === area.country_code);
   if (area.mode === 'cantons' || area.mode === 'preset') {
     const codes = area.canton_codes || v2RegionPresets.find(preset => preset.id === area.preset_id)?.codes || [];
@@ -72,7 +74,7 @@ function pagesRow(product, type, dimensionStatus = 'not_requested', matchedConte
   };
 }
 
-function pagesSearch(snapshot, params) {
+function pagesSearch(snapshot, params, fullFamily = false) {
   const area = JSON.parse(params.get('area') || 'null');
   const providers = new Map(snapshot.providers.map(provider => [provider.producer, provider]));
   const locationsByProducer = new Map(snapshot.providers.map(provider => [provider.producer, pagesSites(provider, area)]));
@@ -97,7 +99,7 @@ function pagesSearch(snapshot, params) {
     const key = field === 'height_mm' && snapshot.linear.includes(candidateType) &&
       product.height_mm == null && !product.dimension_options?.height_mm ? 'thickness_mm' : field;
     const value = Number(params.get(field));
-    const fixed = product[key];
+    const fixed = product[key]??(product.terrace_update&&key==='width_mm'?product.deck_width_mm:null);
     if (fixed != null) return Number(fixed) === value ? 'match' : false;
     const option = product.dimension_options?.[key];
     if (option?.kind === 'options') return option.values.includes(value) ? 'match' : false;
@@ -122,6 +124,13 @@ function pagesSearch(snapshot, params) {
   const items = [], typeCounts = {}, groups = new Map(), producerNames = new Set(), species = new Set(), locations = new Map();
   for (const entry of snapshot.catalogue) {
     const {product, group, woods} = entry;
+    if(contexts.length && product.catalogue_only)continue;
+    if(!reportMode && contexts.length===1 && contexts[0][0].layer_id==='dach-rand' &&
+       !product.reviewed_layer_ids?.includes('dach-rand'))continue;
+    const terraceOnly=contexts.length===1&&contexts[0][0].component_id==='terrasse';
+    if(!reportMode&&terraceOnly&&!product.terrace_update&&!product.presentation.type_ids.includes('terrassendiele')&&
+      !/doppellatt|unterkonstruktion|terrassen/i.test(product.family)) continue;
+    if (previewMode && hp.newOnly && !product.review_status) continue;
     const name = product.producer;
     if (area && !locationsByProducer.get(name)?.length) continue;
     const contextMatches = contexts.filter(([context]) =>
@@ -133,8 +142,13 @@ function pagesSearch(snapshot, params) {
     woods.forEach(wood => species.add(wood));
     if (wood.length && !wood.some(value => woods.includes(value))) continue;
     if (params.get('origin') === 'CH' && (product.origin_region !== 'CH' || product.origin_status === 'Quellenkonflikt')) continue;
-    const text = [product.family, name, product.manufacturer_article_number, product.id].join(' ').toLowerCase();
-    if (!words.every(word => text.includes(word))) continue;
+    const norm=s=>s.toLowerCase().replace(/ä/g,'ae').replace(/ü/g,'ue').replace(/ö/g,'oe');
+    const tags=/stirnbrett/i.test(product.family)?'Dachrand Ortbrett Ortbretter Stirnbretter Ortgangbrett Ortladen Ortläden Stirnladen Stirnläden':
+     /traufbrett/i.test(product.family)?'Dachrand Traufbretter':/traufbalken/i.test(product.family)?'Dachrand Traufe':
+     product.presentation.type_ids.includes('terrassendiele')?'Terrasse Terrassendiele Terrassendielen Terrassenrost Holzrost Terrasseboden Terrassenboden Terrassenbelag':
+     product.reviewed_layer_ids?.includes('te-uk')||/doppellatt/i.test(product.family)?'Unterkonstruktion UK Latten Unterkonstruktionslatten'+(product.terrace_update?' Terrasse Terrassenrost':''):'';
+    const text = norm([product.family, name, product.manufacturer_article_number, product.id, ...woods, tags].join(' '));
+    if (!words.every(word => text.includes(norm(word).replace(/doppellatten$/,'doppellatte')))) continue;
     const foundLength = lengthCheck(product);
     if (!foundLength) continue;
     const tests = new Map(matchingTypes.map(id => [id, dimensions.map(field => sectionCheck(product, field, id))]));
@@ -164,22 +178,19 @@ function pagesSearch(snapshot, params) {
     locations.get(name).count++;
   }
   const rank = ['match','cut','range','unknown','not_requested'];
-  items.sort((a,b) => rank.indexOf(a.dimension_status) - rank.indexOf(b.dimension_status) ||
+  const terraceRank=p=>contexts[0]?.[0]?.component_id==='terrasse'&&!(p.terrace_update||p.presentation.type_ids.includes('terrassendiele'))?1:0;
+  items.sort((a,b) => terraceRank(a.product)-terraceRank(b.product)||rank.indexOf(a.dimension_status) - rank.indexOf(b.dimension_status) ||
     a.product.producer.localeCompare(b.product.producer, 'de') || a.product.family.localeCompare(b.product.family, 'de') ||
     a.product.id.localeCompare(b.product.id));
   const offset = (Math.max(1, Number(params.get('page')) || 1) - 1) * 24;
-  return {items: items.slice(offset, offset + 24), total: items.length, type_counts: typeCounts,
+  return {items: fullFamily ? items : items.slice(offset, offset + 24), total: items.length, type_counts: typeCounts,
     groups: [...groups.values()], producers: [...producerNames].sort(), species_options: [...species].sort(),
     confirmed_count: items.filter(row => ['match','cut'].includes(row.dimension_status)).length, locations: [...locations.values()]};
 }
 
 async function pagesApi(path) {
-  const url = new URL(path, document.baseURI);
-  if (url.pathname === '/cantons.json') {
-    const response = await fetch(new URL('cantons.json', document.baseURI));
-    if (!response.ok) throw Error('Kartendaten nicht abrufbar.');
-    return response.json();
-  }
+  const url = new URL(path, 'https://holzwege.invalid/');
+  if (url.pathname === '/cantons.json') return loadCatalogue('cantons.json');
   const snapshot = await pagesData;
   const route = url.pathname.replace(/^\/api\//, '');
   if (Object.hasOwn(snapshot, route)) return snapshot[route];
@@ -195,5 +206,5 @@ async function pagesApi(path) {
       return {...provider, sites, site: sites[0] || null};
     }).filter(provider => !area || provider.sites.length)};
   }
-  throw Error('Diese Daten sind in der öffentlichen Demo nicht enthalten.');
+  throw Error('Für diese Auswahl sind keine Daten verfügbar.');
 }

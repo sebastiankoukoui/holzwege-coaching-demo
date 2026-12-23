@@ -12,7 +12,7 @@ async function hwSetup(){v2Tax=v2Tax||await api('/api/product-taxonomy');await m
 function hwPageFromHash(){const hash=location.hash.slice(1);return ({sortimente:'produkte',region:'karte',daten:'informationen'})[hash]||(['planen','produkte','karte','vorhaben','informationen','hilfe'].includes(hash)?hash:'planen');}
 async function hwRenderPage(){
  const nextPage=hwPageFromHash(),pageChanged=nextPage!==hw.page;
- if(pageChanged)hwCloseMenus();
+ if(pageChanged){document.querySelector('#workspace video')?.pause();hwCloseMenus();hwGeo.release();hp.mapTicket++;hp.mapDetail=null;}
  if(hw.regionOpen&&$('#hw-area-active'))hp.areaActive=$('#hw-area-active').checked;
  if(hw.regionOpen&&!pageChanged){hwShowRegion();return;}
  const workspace=$('#workspace');workspace.inert=true;workspace.setAttribute('aria-busy','true');
@@ -27,13 +27,13 @@ async function hwRenderPage(){
    await hausschnittLaden();if(ticket!==hw.ticket)return;await hausschnittInstall();
   }else if(hw.page==='produkte'){
    $('#workspace').innerHTML='<section id="house-products" class="hp-library hw-catalog" aria-labelledby="hp-title"></section>';hpRender();
-  }else if(hw.page==='hilfe')$('#workspace').innerHTML='<section class="hw-information"><h1>Holzwege verwenden</h1><p>Am Haus ein Bauteil wählen oder direkt nach Produkten suchen. Öffne ein Produkt für Masse, Herkunft und Originalquelle.</p><a class="hw-link-button" href="#planen">Am Haus starten</a> <a class="hw-link-button" href="#produkte">Direkt suchen</a></section>';
+  }else if(hw.page==='hilfe')hwTutorial(workspace);
   else if(hw.page==='vorhaben')await hwRenderProject();
   else if(hw.page==='karte')await hwRenderMap(ticket);
   else if(hw.page==='gebaeude'){v2Entry='building';$('#workspace').innerHTML='<header class="hw-project-heading"><h1>Gebäudebedarf schätzen</h1><a href="#vorhaben">Zum Vorhaben ↗</a></header><div id="v2-building-entry">'+v2BuildingEntry()+'</div>';v2InstallBuildingExtras();document.querySelector('.building-estimate-more').open=true;const density=document.getElementById('building-density');density?.closest('.field')?.insertAdjacentHTML('beforebegin',buildingSelect('building-moisture','Einbau-/Feuchteumfeld',{unknown:'Noch offen',heated_interior:'Beheizter Innenraum',unheated_protected:'Unbeheizt, geschützt',exposed:'Witterung ausgesetzt'},buildingInput.moisture_context||'unknown'));await renderBuildingEstimate();}
   else if(hw.page==='quellen')renderProducerCatalog();
   else if(hw.page==='entdecken')renderDiscover();
-  else $('#workspace').innerHTML=`<section class="hw-information"><h1>Über die Daten</h1><p>Diese öffentliche Fassung enthält das Haus, die Produktsuche, die Karte und eine Merkliste im Browser. Grundbestand 28.10.2026, Ergänzungen 09.12.2026.</p><p>Holzherkunft, Anbieterstandort, technische Eignung und Lieferlos sind eigenständige Angaben. Ein fehlender Eintrag bedeutet nicht, dass es kein entsprechendes Angebot gibt.</p><a class="hw-link-button" href="#produkte">Produkte suchen</a><p>Die Produktkarten zeigen eigene Querschnittsschemata. Die Originalquellen findest du in den Produktdetails.</p></section>`;
+  else $('#workspace').innerHTML=`<section class="hw-information"><h1>Über die Daten</h1><p>Die Suche umfasst 2’081 Einträge von 33 Anbietern. 896 Einträge haben eine Schweizer Herkunftsangabe. Varianten und Sammelartikel sind mitgezählt. Stand 23. Dezember 2026.</p><p>Holzherkunft, Anbieterstandort, technische Eignung und Lieferlos sind eigenständige Angaben. Ein fehlender Eintrag bedeutet nicht, dass es kein entsprechendes Angebot gibt.</p><a class="hw-link-button" href="#produkte">Produkte suchen</a><p>Die Produktkarten zeigen eigene Querschnittsschemata. Die Originalquellen findest du in den Produktdetails. Die Merkliste bleibt in diesem Browser gespeichert. Die Ortssuche verwendet zuerst lokale Daten. Für andere Orte wird die Suchanfrage an swisstopo übermittelt.</p><p>Kantonsgrenzen © swisstopo · <a href="vendor/three/LICENSE.txt">Three.js</a></p></section>`;
   if(ticket!==hw.ticket)return;hwUpgrade();if(hw.regionOpen)hwShowRegion();
  }catch(error){if(ticket===hw.ticket)$('#workspace').innerHTML=empty('Ansicht konnte nicht geladen werden.',error.message);}
  finally{if(ticket===hw.ticket){workspace.inert=false;workspace.removeAttribute('aria-busy');}}
@@ -81,15 +81,11 @@ async function hwRenderMap(ticket){
  const response=await api('/api/producer-map?'+new URLSearchParams({area:hw.mapMode==='all'&&hp.areaActive?JSON.stringify(v2.region_scope):''}));if(ticket!==hw.ticket)return;hw.locations=response.locations||[];hw.selectedProducers=new Set();
  const selectedCounts=new Map();if(hw.mapMode==='project'&&v2.positions.length){const analysis=v2Analysis||await v2Analyse();if(ticket!==hw.ticket)return;for(const r of analysis?.positions||[])for(const name of [...(r.producer_catalog?.selected||[]).map(x=>x.product.producer),...(r.selected||[]).map(x=>x.company)]){hw.selectedProducers.add(name);selectedCounts.set(name,(selectedCounts.get(name)||0)+1);}}
  const locations=hw.locations.filter(x=>hw.mapMode!=='project'||hw.selectedProducers.has(x.producer)).map(x=>hw.mapMode==='project'?{...x,count:selectedCounts.get(x.producer)}:x);if(hw.mapMode==='project')for(const name of hw.selectedProducers)if(!locations.some(x=>x.producer===name))locations.push({producer:name,count:selectedCounts.get(name),site:null});
- const site=v2.project_site,point=site?hwMapPoint(site.lat,site.lon):null;let markers='';const groups=[];
- for(const l of locations)for(const s of l.sites||[l.site]){if(!s?.lat||!s?.lon)continue;const [x,y]=hwMapPoint(s.lat,s.lon);let group=groups.find(g=>Math.hypot(g.x-x,g.y-y)<5);if(!group){group={x,y,names:[],sites:[]};groups.push(group);}if(!group.names.includes(l.producer))group.names.push(l.producer);group.sites.push(s);if(point&&hw.mapMode==='project')markers+=`<path class="hw-map-connection" d="M${point[0]} ${point[1]}L${x} ${y}"/>`;}
- hw.mapClusters=groups;
- groups.forEach((g,i)=>{const multiple=g.names.length>1;markers+=`<g class="hw-map-marker ${g.names.includes(hw.mapProducer)?'selected':''}" role="button" tabindex="0" ${multiple?`data-hw-map-cluster="${i}"`:`data-hw-map-producer="${esc(g.names[0])}"`} aria-label="${esc(multiple?g.names.length+' Anbieter: '+g.names.join(', '):'Produkte von '+g.names[0]+' anzeigen')}"><circle cx="${g.x}" cy="${g.y}" r="${multiple?9:7}"/>${multiple?`<text x="${g.x}" y="${g.y}" class="hw-cluster-count">${g.names.length}</text>`:''}<title>${esc(g.names.join(' · '))}</title></g>`;});
- if(point)markers+=`<g class="hw-map-site"><circle cx="${point[0]}" cy="${point[1]}" r="10"/><path d="M${point[0]-4} ${point[1]}h8M${point[0]} ${point[1]-4}v8"/><title>Bauort: ${esc(site.label)}</title></g>`;
- const pathFor=c=>c.rings.map(r=>'M'+r.map(([x,y])=>`${(x-2480000)/620},${(1300000-y)/620}`).join('L')+'Z').join('');
- $('#hw-map').innerHTML=mapData?`<svg viewBox="-10 -10 601 391" role="group" aria-label="Anbieter und Bauort in der Schweiz">${mapData.cantons.map(c=>`<path class="hw-map-canton" d="${pathFor(c)}"/>`).join('')}${markers}</svg><p class="hw-map-legend"><span>● Anbieterstandort</span><span>⊕ Bauort</span></p>`:'<p>Kantonsgrenzen konnten nicht geladen werden.</p>';
+ const site=v2.project_site,point=site?hwMapPoint(site.lat,site.lon):null;
+ hw.mapClusters=hwGeo.sites(locations);
+ hwGeo.mount($('#hw-map'),hw.mapClusters,{project:hw.mapMode==='project',point,site});
  const mapped=locations.filter(l=>(l.sites||[l.site]).some(s=>s?.lat&&s?.lon)),siteCount=locations.reduce((n,l)=>n+(l.sites||[l.site]).filter(s=>s?.lat&&s?.lon).length,0);
- $('#hw-map-list').innerHTML=`<p class="hw-map-count">${mapped.length} Anbieter · ${siteCount} Standorte${hp.areaActive&&hw.mapMode==='all'?' · '+esc(v2RegionLabel(v2.region_scope)):''}</p><label class="hw-map-search"><span class="hs-sr-only">Anbieter oder Ort suchen</span><input id="hw-map-query" type="search" placeholder="Anbieter oder Ort suchen"></label><p class="hw-map-note">Orts- und PLZ-Näherungen. Linien sind Luftlinien – keine Lieferwege und kein Nachweis der Rohholzherkunft.</p>${!locations.length?`<p>${hw.mapMode==='project'?'Noch keine Produkte im Vorhaben. Merke zuerst Produkte oder wähle «Alle Anbieter».':'Keine Anbieter im gewählten Gebiet.'}</p>`:''}<div id="hw-map-provider-rows">${locations.map(l=>`<button type="button" class="hw-map-provider" data-hw-map-producer="${esc(l.producer)}" aria-pressed="${hw.mapProducer===l.producer}"><strong>${esc(l.producer)}</strong><span>${(l.sites||[l.site]).filter(s=>s?.locality).map(s=>esc(s.locality)+' · '+esc(s.canton)).join(' / ')||'Standort nicht zugeordnet'}</span><span>${hw.mapMode==='project'?l.count+' gemerkt':l.browse_count?l.browse_count+' Produkte':l.count?'Originalbestand · noch nicht zugeordnet':'Sortiment noch nicht erfasst'}</span></button>`).join('')}</div>`;
+ $('#hw-map-list').innerHTML=`<p class="hw-map-count">${mapped.length} Anbieter · ${siteCount} Standorte${hp.areaActive&&hw.mapMode==='all'?' · '+esc(v2RegionLabel(v2.region_scope)):''}</p><label class="hw-map-search"><span class="hs-sr-only">Anbieter oder Ort suchen</span><input id="hw-map-query" type="search" placeholder="Anbieter oder Ort suchen"></label><p class="hw-map-note">Orts- und PLZ-Näherungen. Linien sind Luftlinien – keine Lieferwege und kein Nachweis der Rohholzherkunft.</p>${!locations.length?`<p>${hw.mapMode==='project'?'Noch keine Produkte im Vorhaben. Merke zuerst Produkte oder wähle «Alle Anbieter».':'Keine Anbieter im gewählten Gebiet.'}</p>`:''}<div id="hw-map-provider-rows">${locations.map(l=>`<button type="button" class="hw-map-provider"  data-hw-map-producer="${esc(l.producer)}" aria-pressed="${hw.mapProducer===l.producer}"><strong>${esc(l.producer)}</strong><span>${(l.sites||[l.site]).filter(s=>s?.locality).map(s=>esc(s.locality)+' · '+esc(s.canton)).join(' / ')||'Standort nicht zugeordnet'}</span><span>${hw.mapMode==='project'?l.count+' gemerkt':l.browse_count?l.browse_count+' Produkte':l.count?'Originalbestand · noch nicht zugeordnet':'Sortiment noch nicht erfasst'}</span></button>`).join('')}</div>`;
 }
 function hwShowMapCluster(index){
  const group=hw.mapClusters?.[index];if(!group)return;let panel=$('#hw-map-cluster');if(!panel){panel=document.createElement('div');panel.id='hw-map-cluster';panel.className='hw-maker-popover';panel.setAttribute('popover','auto');document.body.append(panel);}
@@ -99,7 +95,7 @@ function hwChooseMapProducer(name){
  hp.projectMapBrowse=hw.mapMode==='project';
  const provider=hw.locations.find(l=>l.producer===name);$('#hw-map-cluster')?.hidePopover();hw.mapProducer=name;
  if(provider&&!provider.browse_count){const target=$('#hw-map-list');target.innerHTML=`<button type="button" class="hw-text-button" data-hw-map-mode="all">‹ Alle Anbieter</button><section class="hw-map-contact"><h2>${esc(name)}</h2><p>${provider.count?'Originalbestand vorhanden, noch keiner Produktgruppe zugeordnet.':'Sortiment noch nicht erfasst.'}</p>${(provider.sites||[provider.site]).filter(Boolean).map(s=>`<p>${esc(s.locality)} · ${esc(s.canton)} <a href="${esc(s.source)}" target="_blank" rel="noreferrer">Standortquelle ↗</a></p>`).join('')}<a class="hw-link-button" href="${esc(provider.source_url||provider.site?.source||'#informationen')}" target="_blank" rel="noreferrer">Anbieter ansehen ↗</a></section>`;return;}
- Object.assign(hp,{context:'catalog',searchContexts:[],type:'',q:'',group:'',producer:name,origin:'all',species:'',dimensions:{},lengthUpper:null,page:1,resultView:'map'});hw.mapMode='results';hwRenderPage();
+ Object.assign(hp,{newOnly:false,context:'catalog',searchContexts:[],type:'',q:'',group:'',producer:name,origin:'all',species:'',dimensions:{},lengthUpper:null,page:1,resultView:'map'});hw.mapMode='results';hwRenderPage();
 }
 
 // Custom menus retain the native select as the form/data contract, without a system popup.
@@ -168,12 +164,19 @@ document.addEventListener('click',async event=>{
   $('#house-products [data-hp-result-view="list"]')?.click();
  }
  const cluster=event.target.closest('[data-hw-map-cluster]');if(cluster){hwShowMapCluster(Number(cluster.dataset.hwMapCluster));return;}
- const marker=event.target.closest('.hw-map-marker');if(marker){$(`[data-hw-map-producer="${CSS.escape(marker.dataset.hwMapProducer)}"]`,$('#hw-map-list'))?.click();return;}
+ const marker=event.target.closest('.hw-map-marker');if(marker){hwChooseMapProducer(marker.dataset.hwMapProducer);return;}
  const b=event.target.closest('button');if(!b)return;
  if(b.hasAttribute('data-hw-region'))hwShowRegion(b);
  if(b.hasAttribute('data-hw-region-expand')){hw.regionExpanded=!hw.regionExpanded;hwShowRegion();}
  if(b.hasAttribute('data-hw-close-region'))$('#hw-region-sheet')?.hidePopover();
- if(b.hasAttribute('data-hw-apply-region')){hp.projectMapBrowse=false;hw.regionSnapshot=null;if($('#hw-area-active'))hp.areaActive=$('#hw-area-active').checked;hw.regionOpen=false;$('#hw-region-sheet').hidePopover();hp.page=1;if(hw.page==='karte')hwRenderPage();else if($('#hp-grid')){hwUpdateArea();hpLoad();}}
+ if(b.hasAttribute('data-hw-apply-region')){
+ const km=$('#v2-region-radius-km');
+ if($('#hw-area-active')?.checked&&km){
+ if(!km.reportValidity()||!Number(km.value))return;
+ if(v2.region_scope?.mode!=='radius'||!v2.region_scope.center){v2RegionRenderSearch('center','Bitte zuerst einen Mittelpunkt suchen und auswählen.');return;}
+ v2.region_scope.radius_km=Number(km.value);v2Persist();
+ }
+ hp.projectMapBrowse=false;hw.regionSnapshot=null;if($('#hw-area-active'))hp.areaActive=$('#hw-area-active').checked;hw.regionOpen=false;$('#hw-region-sheet').hidePopover();hp.page=1;if(hw.page==='karte')hwRenderPage();else if($('#hp-grid')){hwUpdateArea();hpLoad();}}
  if(b.dataset.hwProjectTab){hw.projectTab=b.dataset.hwProjectTab;await hwRenderProject();hwUpgrade();}
  if(b.dataset.hwInspect){v2Active=b.dataset.hwInspect;hw.projectTab='material';v2Output='overview';await hwRenderProject();hwUpgrade();}
  if(b.dataset.hwMapMode){hp.projectMapBrowse=false;hw.mapMode=b.dataset.hwMapMode;hwRenderPage();}
@@ -182,8 +185,8 @@ document.addEventListener('click',async event=>{
  if(b.hasAttribute('data-hw-legacy-shelf')){renderSourceShelfV2();hwUpgrade();}
 });
 document.addEventListener('keydown',event=>{const marker=event.target.closest('.hw-map-marker');if(marker&&['Enter',' '].includes(event.key)){event.preventDefault();marker.dispatchEvent(new MouseEvent('click',{bubbles:true}));}});
-document.addEventListener('input',event=>{if(event.target.id!=='hw-map-query')return;const q=event.target.value.trim().toLocaleLowerCase('de');const names=new Set();document.querySelectorAll('#hw-map-provider-rows .hw-map-provider').forEach(b=>{b.hidden=!b.textContent.toLocaleLowerCase('de').includes(q);if(!b.hidden)names.add(b.dataset.hwMapProducer);});document.querySelectorAll('.hw-map-marker').forEach(m=>{m.style.display=(m.hasAttribute('data-hw-map-cluster')?hw.mapClusters[Number(m.dataset.hwMapCluster)].names.some(n=>names.has(n)):names.has(m.dataset.hwMapProducer))?'':'none';});});
-function hwUpdateArea(){const button=$('[data-hw-region-filter]');if(button)button.innerHTML=esc(hpAreaApplied()?v2RegionLabel(v2.region_scope):'Gebiet')+' <span class="hp-chevron" aria-hidden="true"></span>';}
+document.addEventListener('input',event=>{if(event.target.id!=='hw-map-query')return;const q=event.target.value.trim().toLocaleLowerCase('de');const names=new Set();document.querySelectorAll('#hw-map-provider-rows .hw-map-provider').forEach(b=>{b.hidden=!b.textContent.toLocaleLowerCase('de').includes(q);if(!b.hidden)names.add(b.dataset.hwMapProducer);});document.querySelectorAll('.hw-map-marker').forEach(m=>{m.style.display=(m.hasAttribute('data-hw-map-cluster')?hw.mapClusters[Number(m.dataset.hwMapCluster)].names.some(n=>names.has(n)):names.has(m.dataset.hwMapProducer))?'':'none';});hwGeo.redraw();});
+function hwUpdateArea(){const button=$('[data-hw-region-filter]');if(button)button.innerHTML=esc(hpAreaApplied()&&v2.region_scope?.mode==='radius'?v2.region_scope.radius_km+' km':hpAreaApplied()?'Gebiet aktiv':'Gebiet')+' <span class="hp-chevron" aria-hidden="true"></span>';}
 renderRoute=hwRenderPage;
 
 updateCount=hwUpdateCount;

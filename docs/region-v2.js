@@ -40,7 +40,7 @@ function v2RegionLabel(scope){
 function v2RegionSelectedPreset(scope){return v2RegionPresets.find(x=>x.id===scope?.preset_id)||v2RegionPresets[0];}
 function v2RegionPointLabel(point){return point?.label?`<span class="v2-region-selected-place"><strong>${v2RegionEscape(point.label)}</strong><small>Ort gewählt · ${Number(point.lat).toFixed(4)}° N, ${Number(point.lon).toFixed(4)}° E</small></span>`:'<span class="v2-region-selected-place is-empty">Noch kein Ort gewählt</span>';}
 function v2RegionPlaceSearch(target,title,point){
- return `<div class="v2-region-place"><div class="v2-region-place-head"><label for="v2-region-search-${target}">${title}</label>${v2RegionPointLabel(point)}</div><div class="v2-region-search-row"><input id="v2-region-search-${target}" data-region-input="search" type="search" maxlength="120" placeholder="Adresse, Gemeinde oder PLZ suchen" autocomplete="off"><button class="subtle-button" type="button" data-region-action="search" data-region-target="${target}">Ort suchen</button></div><div id="v2-region-search-results-${target}" class="v2-region-search-results" role="status" aria-live="polite"></div><p class="v2-region-place-note">Ortssuche über swisstopo / geo.admin.ch; der Suchbegriff wird erst beim Klick an den Dienst gesendet. Trefferauswahl prüfen.</p></div>`;
+ return `<div class="v2-region-place"><div class="v2-region-place-head"><label for="v2-region-search-${target}">${title}</label>${v2RegionPointLabel(point)}</div><div class="v2-region-search-row"><input id="v2-region-search-${target}" data-region-input="search" type="search" maxlength="120" placeholder="Adresse, Gemeinde oder PLZ suchen" autocomplete="off"><button class="subtle-button" type="button" data-region-action="search" data-region-target="${target}">Ort suchen</button></div><div id="v2-region-search-results-${target}" class="v2-region-search-results" role="status" aria-live="polite"></div><p class="v2-region-place-note">Städte und Anbieterorte sind lokal verfügbar. Weitere Orte sucht swisstopo online.</p></div>`;
 }
 function v2RegionEditor(scope,projectSite){
  if(v2RegionDraftMode&&v2RegionDraftAgainst!==scope){v2RegionDraftMode='';v2RegionDraftAgainst=null;}
@@ -74,6 +74,7 @@ function v2RegionHandleInput(event){
  const kind=el.dataset.regionInput;
  if(kind==='search')return true;
  if(kind==='mode'){
+  if(el.value==='radius'&&document.querySelector('#hw-area-active'))document.querySelector('#hw-area-active').checked=true;
   const mode=el.value;
   if(mode==='country')v2RegionCommit({mode:'country',country_code:v2.region_scope?.country_code||'CH'});
   else if(mode==='preset')v2RegionCommit({mode:'preset',preset_id:v2.region_scope?.preset_id||'zentralschweiz'});
@@ -100,8 +101,8 @@ function v2RegionHandleInput(event){
   const radius=Number(el.value);
   if(!Number.isFinite(radius)||radius<=0||radius>20000){toast('Bitte einen Umkreis zwischen 1 und 20 000 km eingeben.');return true;}
   const center=v2.region_scope?.mode==='radius'?v2.region_scope.center:v2.project_site;
-  if(center)v2RegionCommit({mode:'radius',center,radius_km:radius});
-  else{v2RegionDraftMode='radius';v2RegionDraftAgainst=v2.region_scope;renderWorkspaceV2();}
+  if(center){v2.region_scope={mode:'radius',center,radius_km:radius};v2Persist();}
+  else{v2RegionDraftMode='radius';v2RegionDraftAgainst=v2.region_scope;}
   return true;
  }
  return false;
@@ -121,6 +122,12 @@ async function v2RegionSearch(target){
  const field=document.getElementById(`v2-region-search-${target}`);
  const query=field?.value.trim()||'';
  if(query.length<3){v2RegionRenderSearch(target,'Mindestens drei Zeichen eingeben.');return;}
+
+ const norm=s=>String(s).toLowerCase().replace(/ue/g,'ü').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'');
+ const local=offlineCatalogue.hausschnitt.beispielorte.map(o=>({label:o.name,origin:'Stadtzentrum · Näherung',source:'Ortsliste Holzwege',lat:o.lat,lon:o.lon}));
+ for(const p of offlineCatalogue.providers)for(const a of p.sites||[])if(a.locality&&a.lat&&a.lon&&!local.some(b=>b.label===a.locality&&b.zip===a.postal_code))local.push({label:a.locality,zip:a.postal_code,lat:a.lat,lon:a.lon,origin:'Ortspunkt · '+a.postal_code,source:a.coordinate_source});
+ const matches=local.filter(b=>norm(b.label).startsWith(norm(query))||String(b.zip||'').startsWith(query));
+ if(matches.length&&norm(query)){v2RegionSearchResults[target]=matches.slice(0,8);v2RegionRenderSearch(target);return;}
  if(v2RegionSearchPending[target])return;
  v2RegionSearchPending[target]=true;v2RegionRenderSearch(target,'Suche Orte …');
  const button=document.querySelector(`[data-region-action="search"][data-region-target="${target}"]`);if(button)button.disabled=true;
@@ -134,7 +141,7 @@ async function v2RegionSearch(target){
    return {label:v2RegionPlainLabel(attrs.label||attrs.detail||row.label).slice(0,160),lat,lon,origin:String(attrs.origin||''),source:v2RegionSearchSource};
   }).filter(row=>row.label&&Number.isFinite(row.lat)&&Number.isFinite(row.lon)).slice(0,8);
   v2RegionRenderSearch(target);
- }catch(error){v2RegionSearchResults[target]=[];v2RegionRenderSearch(target,error.name==='AbortError'?'Ortssuche hat zu lange gedauert. Später erneut versuchen.':'Ortssuche derzeit nicht erreichbar. Die bestehende Gebietsdefinition bleibt erhalten.');}
+ }catch(error){v2RegionSearchResults[target]=[];v2RegionRenderSearch(target,error.name==='AbortError'?'Ortssuche hat zu lange gedauert. Später erneut versuchen.':'Ort online nicht erreichbar. Lokal verfügbar sind z. B. Zürich, Bern, Luzern und Chur.');}
  finally{clearTimeout(timeout);v2RegionSearchPending[target]=false;if(button?.isConnected)button.disabled=false;}
 }
 async function v2RegionHandleClick(event){
@@ -144,6 +151,7 @@ async function v2RegionHandleClick(event){
  if(action==='choose-place'){
   const target=button.dataset.regionTarget,row=v2RegionSearchResults[target]?.[Number(button.dataset.regionIndex)];
   if(!row)return true;
+  const radius=document.getElementById('v2-region-radius-km');if(radius&&!radius.reportValidity())return true;
   const point={label:row.label,lat:row.lat,lon:row.lon,source:row.source};
   if(target==='site'){
    v2.project_site=point;

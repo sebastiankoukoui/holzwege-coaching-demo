@@ -1,0 +1,19 @@
+
+.hw-reference {font-size:14px; margin:12px 0; color:#285840}
+.hw-review-tag {display:inline-block;font-size:11px;line-height:1.5;font-weight:500;letter-spacing:0;color:#7b4a00;padding:2px 6px;border-radius:5px;background:#fff0d5; margin-left:6px; text-transform:none;}
+/* Discovery */
+.hw-result-bars {display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:10px 0 12px}
+.hw-result-bars .hp-status{margin:0}
+.hw-new-only {font:inherit;font-size:12px;line-height:1.6;background:white;border:1px solid #e0d0bd;color:#704117;border-radius:16px;padding:5px 11px;display:inline-flex;align-items:center;gap:7px}
+.hw-new-only:before{content:"";width:8px;height:8px;border:1px solid #aa5d1d;border-radius:50%}
+.hw-new-only[aria-pressed=true]{color:#784706;background:#fff0d5;border-color:#cb9556}
+.hw-new-only[aria-pressed=true]:before{background:#aa5d1d}
+.hp-library .hw-review-tag {margin:0;white-space:nowrap}
+
+#hp-search-form .hp-filter-trigger {min-width:0;overflow:hidden;text-overflow:ellipsis}
+#hp-search-form [data-hw-region-filter]{white-space:nowrap;max-width:100%;justify-content:center;gap:9px;padding:0 8px}
+#hw-region-sheet input:focus-visible{outline:3px solid rgba(43,113,79,.18)!important;outline-offset:1px;border-color:#4f856c}
+#hw-region-sheet input{accent-color:#296950}
+.hp-facts p.hw-reference{font-weight:400;font-size:13px;line-height:1.5}
+.hp-card .hp-card-copy strong{overflow-wrap:anywhere}
+#hp-search-form .hp-select-trigger span:first-child{overflow:hidden;text-overflow:ellipsis}

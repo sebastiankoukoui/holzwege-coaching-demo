@@ -1,14 +1,20 @@
 # Holzwege für das Coaching
 
-Interaktive Testfassung mit Hausansicht, Produktsuche, Karte und Vorhaben. Der mitgelieferte datierte Suchbestand läuft direkt mit Python.
+Holzprodukte am Haus, in der Suche oder auf der Karte finden und im Browser merken.
 
 ## Im Browser testen
 
-[Öffentliche Holzwege-Demo](https://sebastiankoukoui.github.io/holzwege-coaching-demo/) mit Haus, Produktsuche, Karte und Merkliste. Der Suchbestand hat den Stand vom 28. Oktober 2026.
+[Öffentliche Holzwege-Demo](https://sebastiankoukoui.github.io/holzwege-coaching-demo/) mit Haus, Produktsuche, Karte und Merkliste. Der Webstand vom 23. Dezember 2026 umfasst 2’081 Einträge von 33 Anbietern. Varianten und Sammelartikel zählen als Suchzeilen. Die 896 Schweizer Angaben beziehen sich auf die beschriebenen Angebote. Die Herkunft eines Lieferloses ist beim Anbieter zu klären.
+
+[Videoanleitung mit sieben Kapiteln](https://sebastiankoukoui.github.io/holzwege-coaching-demo/#hilfe) · [Beispiel Zürich selbst testen](https://sebastiankoukoui.github.io/holzwege-coaching-demo/?beispiel=terrasse#planen)
+
+GitHub Pages verwendet den Ordner `docs`. Die nachfolgende Python-Testfassung und die Quelldaten im Stammverzeichnis haben einen früheren Stand. Ein erneuter Export aus dieser Fassung würde die neuere Websuche überschreiben.
+
+## Frühere Python-Testfassung
 
 [Codespace öffnen](https://codespaces.new/sebastiankoukoui/holzwege-coaching-demo?quickstart=1). Wenn der Browser die Vorschau nicht automatisch öffnet, in Codespaces unter **Ports** bei **8778 · Holzwege** auf **Open in Browser** klicken. Die Vorschau ist über den privaten Port an den GitHub-Zugang gebunden.
 
-**Testweg:** Dach wählen, «Dachrand / Stirn- und Traufbretter» anklicken, dann «Passende Produkte anzeigen». Über «Karte» lassen sich die Treffer nach Anbieterort ansehen.
+Im Film führt die Suche für eine Terrasse von der Holzart über den Anbieterort und den Herkunftsbeleg bis zur Merkliste.
 
 ## Lokal testen
 
