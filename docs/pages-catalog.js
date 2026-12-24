@@ -3,11 +3,22 @@
 const previewMode=false, reportMode=false;
 let offlineCatalogue;
 async function loadCatalogue(file){
-  const res=await fetch(new URL(file+'?v=231226',document.baseURI));
+  const res=await fetch(new URL(file+'?v=ch241226',document.baseURI));
   if(!res.ok)throw Error('Daten nicht abrufbar.');
   return res.json();
 }
-const pagesData=loadCatalogue('pages-data.json').then(data=>(offlineCatalogue=data));
+function pagesSwiss({product}) {
+  return product.origin_region==='CH' && product.origin_status!=='Quellenkonflikt'
+    && (!product.origin_countries?.length || product.origin_countries.every(c=>c==='CH'));
+}
+const pagesData=loadCatalogue('pages-data.json').then(data=>{
+  data.catalogue=data.catalogue.filter(pagesSwiss);
+  const counts=new Map();
+  for(const {product} of data.catalogue)counts.set(product.producer,(counts.get(product.producer)||0)+1);
+  data.providers=data.providers.filter(p=>counts.has(p.producer))
+    .map(p=>({...p,count:counts.get(p.producer),browse_count:counts.get(p.producer)}));
+  return offlineCatalogue=data;
+});
 const pagesStorageKey='holzwege.pages.saved.v1';
 let pagesSaved = new Set();
 try {
@@ -19,6 +30,7 @@ function pagesSavedCount() {return (offlineCatalogue?.catalogue||[]).filter(({pr
 function pagesIsSaved(id) {return pagesSaved.has(id);}
 
 function pagesToggleSaved(id) {
+  if (!offlineCatalogue.catalogue.some(({product})=>product.id===id)) return;
   if (pagesSaved.has(id)) pagesSaved.delete(id);
   else pagesSaved.add(id);
   try {localStorage.setItem(pagesStorageKey, JSON.stringify([...pagesSaved]));} catch {}
@@ -123,6 +135,7 @@ function pagesSearch(snapshot, params, fullFamily = false) {
 
   const items = [], typeCounts = {}, groups = new Map(), producerNames = new Set(), species = new Set(), locations = new Map();
   for (const entry of snapshot.catalogue) {
+    if (!pagesSwiss(entry)) continue;
     const {product, group, woods} = entry;
     if(contexts.length && product.catalogue_only)continue;
     if(!reportMode && contexts.length===1 && contexts[0][0].layer_id==='dach-rand' &&
@@ -141,7 +154,6 @@ function pagesSearch(snapshot, params, fullFamily = false) {
     if (!matchingTypes.length) continue;
     woods.forEach(wood => species.add(wood));
     if (wood.length && !wood.some(value => woods.includes(value))) continue;
-    if (params.get('origin') === 'CH' && (product.origin_region !== 'CH' || product.origin_status === 'Quellenkonflikt')) continue;
     const norm=s=>s.toLowerCase().replace(/ä/g,'ae').replace(/ü/g,'ue').replace(/ö/g,'oe');
     const tags=/stirnbrett/i.test(product.family)?'Dachrand Ortbrett Ortbretter Stirnbretter Ortgangbrett Ortladen Ortläden Stirnladen Stirnläden':
      /traufbrett/i.test(product.family)?'Dachrand Traufbretter':/traufbalken/i.test(product.family)?'Dachrand Traufe':

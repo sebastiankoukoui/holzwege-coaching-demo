@@ -1,25 +1,19 @@
-# Holzwege für das Coaching
+# Holzwege
 
-Holzprodukte am Haus, in der Suche oder auf der Karte finden und im Browser merken.
+[Holzwege öffnen](https://sebastiankoukoui.github.io/holzwege-coaching-demo/) · [Direkt zur Produktsuche](https://sebastiankoukoui.github.io/holzwege-coaching-demo/#produkte) · [Karte](https://sebastiankoukoui.github.io/holzwege-coaching-demo/#karte) · [Videoanleitung](https://sebastiankoukoui.github.io/holzwege-coaching-demo/#hilfe)
 
-## Im Browser testen
+Holzwege hilft bei der Suche nach Produkten aus Schweizer Holz. Die Auswahl umfasst 896 Katalogeinträge von 29 Anbietern. Je nach Katalog entspricht ein Eintrag einer einzelnen Abmessung oder einem Angebot in mehreren Varianten.
 
-[Öffentliche Holzwege-Demo](https://sebastiankoukoui.github.io/holzwege-coaching-demo/) mit Haus, Produktsuche, Karte und Merkliste. Der Webstand vom 23. Dezember 2026 umfasst 2’081 Einträge von 33 Anbietern. Varianten und Sammelartikel zählen als Suchzeilen. Die 896 Schweizer Angaben beziehen sich auf die beschriebenen Angebote. Die Herkunft eines Lieferloses ist beim Anbieter zu klären.
+## Eine Terrasse in Zürich planen
 
-[Videoanleitung mit sieben Kapiteln](https://sebastiankoukoui.github.io/holzwege-coaching-demo/#hilfe) · [Beispiel Zürich selbst testen](https://sebastiankoukoui.github.io/holzwege-coaching-demo/?beispiel=terrasse#planen)
+[Beispiel öffnen](https://sebastiankoukoui.github.io/holzwege-coaching-demo/?beispiel=terrasse#planen). Im Umkreis von 150 km erscheinen vier Angebote aus Lärche oder Douglasie. In den Produktdetails lassen sich die Angaben der Anbieter prüfen. Die Merkliste bleibt im verwendeten Browser gespeichert.
 
-GitHub Pages verwendet den Ordner `docs`. Die nachfolgende Python-Testfassung und die Quelldaten im Stammverzeichnis haben einen früheren Stand. Ein erneuter Export aus dieser Fassung würde die neuere Websuche überschreiben.
+Die Karte zeigt Anbieterstandorte. Der Filter bezieht sich auf die Luftlinie zum gewählten Ort. Die Angabe zur Holzherkunft stammt vom Anbieter und kann für einen Artikel oder ein Sortiment gelten. Einen Nachweis für eine bestimmte Lieferung erhält man beim Anbieter.
 
-## Frühere Python-Testfassung
+## Website betreiben
 
-[Codespace öffnen](https://codespaces.new/sebastiankoukoui/holzwege-coaching-demo?quickstart=1). Wenn der Browser die Vorschau nicht automatisch öffnet, in Codespaces unter **Ports** bei **8778 · Holzwege** auf **Open in Browser** klicken. Die Vorschau ist über den privaten Port an den GitHub-Zugang gebunden.
+GitHub Pages veröffentlicht den Ordner [docs](docs) aus dem Branch `main`. Für die lokale Vorschau im Stammverzeichnis `python -m http.server 8778 --bind 127.0.0.1 --directory docs` ausführen und [die Suche öffnen](http://127.0.0.1:8778/).
 
-Im Film führt die Suche für eine Terrasse von der Holzart über den Anbieterort und den Herkunftsbeleg bis zur Merkliste.
+Der Webkatalog liegt in [pages-data.json](docs/pages-data.json). Bei Änderungen auch die [Varianten](docs/Varianten.html) und Suchbeispiele prüfen. In der Produktsuche dürfen nur Angebote mit eindeutiger Schweizer Holzherkunft erscheinen. Die Anwendung nutzt eigene Produktschemata und verlinkt die Originalquellen.
 
-## Lokal testen
-
-Unter Windows kann `Start-Holzwege.cmd` direkt geöffnet werden. Alternativ `python src/holzwege/server.py --port 8778` ausführen und im Browser `http://127.0.0.1:8778/` öffnen.
-
-[Suchdaten und Quellen](Datenstand.json) · [Quellenregister](Quellen/Quellenregister.csv) · [Pflege](Pflege.md)
-
-Die Coaching-Fassung verwendet eigene Produktschemata und verlinkt auf die Herstelleroriginale.
+Die Python-Entwicklungsdateien ausserhalb von `docs` sind für GitHub Pages nicht erforderlich. Für die aktuelle Vorschau dient der Befehl oben.

@@ -39,11 +39,30 @@ const hwGeo = (() => {
     active=null;
     if(clear) remembered=null;
   }
-  function mount(host, groups, {results=false, project=false, point=null, site=null, missing=0}={}) {
+  function mount(host, groups, {results=false, project=false, point=null, site=null, scope=null, missing=0}={}) {
     release(false);
     if (!mapData) {host.textContent='Kantonsgrenzen konnten nicht geladen werden.';return;}
-    const layer = results ? 'results' : project ? 'project' : 'providers';
-    const extras = new Set(typeof offlineSupplement === 'undefined' ? [] : offlineSupplement.providers.map(p=>p.producer));
+    // Follow the same great-circle distances as the provider filter, then project to LV95.
+    const center = scope?.mode === 'radius' && scope.center?.lat != null && scope.center?.lon != null
+      ? {...scope.center,lat:Number(scope.center.lat),lon:Number(scope.center.lon)} : null;
+    const kmRadius = Number(scope?.radius_km);
+    const showRadius = center && [center.lat,center.lon,kmRadius].every(Number.isFinite) && kmRadius > 0;
+    let ring = '';
+    if (showRadius) {
+      site = center;
+      point = hwMapPoint(center.lat,center.lon);
+      const rad = Math.PI / 180, lat = center.lat * rad, arc = kmRadius / 6371.0088;
+      const edge = Array.from({length:180}, (_,i)=>{
+        const az = 2 * i * rad;
+        const y = Math.asin(Math.sin(lat)*Math.cos(arc) + Math.cos(lat)*Math.sin(arc)*Math.cos(az));
+        const dx = Math.atan2(Math.sin(az)*Math.sin(arc)*Math.cos(lat), Math.cos(arc)-Math.sin(lat)*Math.sin(y));
+        return hwMapPoint(y/rad,center.lon+dx/rad).map(n=>n.toFixed(3)).join(' ');
+      });
+      ring = '<path class="geo-radius" d="M'+edge.join('L')+'Z" vector-effect="non-scaling-stroke" fill="#2979b8" fill-opacity=".08" stroke="#246697" stroke-dasharray="6 4" stroke-width="1.8" pointer-events="none"/>';
+    }
+    const layer = (results ? 'results' : project ? 'project' : 'providers') +
+      (showRadius ? '/'+center.lat+'/'+center.lon+'/'+kmRadius : '');
+    const extras = new Set();
     const hasNew = g=>g.names.some(n=>extras.has(n));
     const path=c=>c.rings.map(r=>'M'+r.map(([x,y])=>((x-2480000)/620).toFixed(2)+','+((1300000-y)/620).toFixed(2)).join('L')+'Z').join('');
     const cantons=mapData.cantons.map(c=>'<path class="hw-map-canton" data-region="'+esc(c.properties.ak)+'" d="'+path(c)+'"/>').join('');
@@ -56,13 +75,13 @@ const hwGeo = (() => {
       const cls = (results?'hp-result-marker':'hw-map-marker')+(hasNew(g)?' is-new-site':'');
       return '<g role="button" tabindex="0" class="geo-pin '+cls+'" '+data+' aria-label="'+esc(label)+'" data-geo-id="'+i+'"><circle r="'+(text.length>3?19:text?15:10)+'"/><text class="hw-cluster-count" x="0" y="0">'+text+'</text></g>';
     }
-    const projectPoint=point?'<g class="hw-map-site" pointer-events="none"><circle r="11"/><path d="M-5 0h10M0 -5v10"/><title>'+esc('Bauort '+site.label)+'</title></g>':'';
+    const projectPoint=point?'<g class="hw-map-site" pointer-events="none"><circle r="11"/><path d="M-5 0h10M0 -5v10"/><title>'+esc((showRadius?'Suchmittelpunkt ':'Projektstandort ')+(site.label||''))+'</title></g>':'';
     host.classList.add('geo-frame');
-    host.innerHTML='<div class="geo-stage"><svg class="geo-surface" tabindex="0" role="group" aria-label="Schweiz. Mit Plus, Minus und Pfeiltasten zoomen und verschieben."><g class="geo-land">'+cantons+lines+'</g><g class="geo-leaders">'+groups.map(()=>'<line/>').join('')+'</g><g class="geo-labels" pointer-events="none"></g><g class="geo-pins">'+groups.map(pin).join('')+'</g>'+projectPoint+'</svg>'+
+    host.innerHTML='<div class="geo-stage"><svg class="geo-surface" tabindex="0" role="group" aria-label="Schweiz. Mit Plus, Minus und Pfeiltasten zoomen und verschieben."><g class="geo-land">'+cantons+ring+lines+'</g><g class="geo-leaders">'+groups.map(()=>'<line/>').join('')+'</g><g class="geo-labels" pointer-events="none"></g><g class="geo-pins">'+groups.map(pin).join('')+'</g>'+projectPoint+'</svg>'+
       '<div class="geo-controls">'+tool('in','Vergrössern')+tool('out','Verkleinern')+tool('home','Ganze Schweiz anzeigen')+'</div>'+
       '<div class="geo-tip" hidden></div><div class="geo-scale" aria-hidden="true"></div></div>'+
       '<div class="geo-legend"><span class="geo-dot">'+(results?'Produkte am Anbieterort':'Anbieterort')+'</span>'+(groups.some(hasNew)?'<span class="geo-dot extra">Prüfung offen</span>':'')+
-      (point?'<span>⊕ Bauort</span>':'')+'<span>'+(missing?missing+' ohne Ort · ':'')+'Orts- oder PLZ-Punkte</span></div>';
+      (showRadius?'<span class="geo-radius-key" style="color:#205b86">⊕ '+esc(site.label||'Suchmittelpunkt')+' · '+kmRadius+' km Luftlinie</span>':point?'<span>⊕ Projektstandort</span>':'')+'<span>'+(missing?missing+' ohne Ort · ':'')+'Orts- oder PLZ-Punkte</span></div>';
     const stage=host.querySelector('.geo-stage'), svg=stage.querySelector('.geo-surface');
     const land=svg.querySelector('.geo-land'), pins=[...svg.querySelectorAll('.geo-pin')], leaders=[...svg.querySelectorAll('line')];
     const tip=host.querySelector('.geo-tip'), scale=host.querySelector('.geo-scale');
@@ -84,7 +103,10 @@ const hwGeo = (() => {
       host.dataset.zoom=view.z.toFixed(2);
       const [tx,ty]=projectXY([0,0]);
       land.setAttribute('transform','translate('+tx+' '+ty+') scale('+k+')');
-      const taken=[], positions=[];
+      const taken=point?[[...projectXY(point),14]]:[], positions=[];
+      const middle = showRadius ? projectXY(point) : null;
+      const keepInside = middle && kmRadius*k/.62 > 54;
+      const limit = kmRadius*k/.62;
       // Reserve the map controls, particularly on small screens.
       const farRight=width-(width<480?23:33);
       for(const y of [32,66,101,124])taken.push([farRight,y,23]);
@@ -103,7 +125,8 @@ const hwGeo = (() => {
         if(!visible) return;
         let a=x,b=y;
         for(let j=0;j<460;j++){
-          if(!taken.some(([u,v,s])=>(u-a)**2+(v-b)**2<(s+r+1)**2))break;
+          const beyond = keepInside && j<140 && Math.hypot(a-middle[0],b-middle[1])>limit && j>0;
+          if(!beyond && !taken.some(([u,v,s])=>(u-a)**2+(v-b)**2<(s+r+1)**2))break;
           const radius=5.4*Math.sqrt(j+1),angle=(j+1)*2.39996+i*.72;
           a=clamp(x+Math.cos(angle)*radius,r+1,width-r-1);
           b=clamp(y+Math.sin(angle)*radius,r+1,height-r-1);
@@ -230,7 +253,7 @@ const hwGeo = (() => {
     const observer=new ResizeObserver(schedule);observer.observe(stage);
     active={homeView,focus,stage,draw,destroy(){observer.disconnect();cancelAnimationFrame(frame);}};
     draw();
-    if(groups.length===1 && !project)focus(groups[0]);
+    if(groups.length===1 && !project && !showRadius)focus(groups[0]);
     else if(groups.length>1 && pins.every(pin=>pin.style.visibility==='hidden'))homeView();
   }
   return {mount,sites,place,release,home:()=>active?.homeView(),focus:g=>active?.focus(g),redraw:()=>active?.draw()};

@@ -1,9 +1,10 @@
 /* Contextual discovery with one compact filter form and a product-only map rail. */
 'use strict';
-const hp={group:'',groups:[],areaActive:false,context:'',type:'',q:'',origin:(previewMode && new URLSearchParams(location.search).get('umfang')==='alle')?'all':'CH',producer:'',page:1,dimensions:{},species:'',speciesOptions:[],lengthOperator:'gte',lengthUpper:null,resultView:'list',searchContexts:[],locations:[],verified:false,items:[],ticket:0,saving:false,positions:new Map(),typeCounts:null,emptyShown:false,needOpen:false,draftWoods:[],draftRange:[0,12000],mapRows:[],mapTotal:0,mapPoint:null,mapPage:1,mapDetail:null,mapTicket:0};
+const hp={group:'',groups:[],areaActive:false,context:'',type:'',q:'',producer:'',page:1,dimensions:{},species:'',speciesOptions:[],lengthOperator:'gte',lengthUpper:null,resultView:'list',searchContexts:[],locations:[],verified:false,items:[],ticket:0,saving:false,positions:new Map(),typeCounts:null,emptyShown:false,needOpen:false,draftWoods:[],draftRange:[0,12000],mapRows:[],mapTotal:0,mapPoint:null,mapPage:1,mapDetail:null,mapTicket:0};
 
 let demoInitial=guidedDeck;
-const hpKind=id=>({bodenriemen:'board',bsh:'laminated_beam',vollholz_konstruktionsholz:'beam',kvh:'beam',dachlatte:'batten',konterlatte:'batten',fassadenbekleidung_holz:'cladding',innenbekleidung_holz:'cladding',schalungsbrett:'board',betonschalungsplatte:'wood_panel'}[id]||'panel');
+let radiusExample=new URLSearchParams(location.search).get('beispiel')==='zuerich';
+const hpKind=id=>({massivparkett:'board',mehrschichtparkett:'board',fensterkantel:'laminated_beam',werk_weitere:'board',bodenriemen:'board',bsh:'laminated_beam',vollholz_konstruktionsholz:'beam',kvh:'beam',dachlatte:'batten',konterlatte:'batten',fassadenbekleidung_holz:'cladding',innenbekleidung_holz:'cladding',schalungsbrett:'board',betonschalungsplatte:'wood_panel'}[id]||'panel');
 const hpTypeLabel=id=>({fassadenbekleidung_holz:'Fassadenschalung',vollholz_konstruktionsholz:'Bauholz / Kantholz',balkenschichtholz:'Duo / Trio',innenbekleidung_holz:'Innenbekleidung',dachlatte:'Dachlatten',konterlatte:'Latten',faserplatte:'MDF / HDF'}[id]||v2Spec(id)?.label||id);
 function hpBrowse(){return !!window.hw&&hw.page!=='planen';}
 function hpAreaApplied(){return hp.areaActive&&!(window.hw?.page==='karte'&&(hw.mapMode==='project'||hp.projectMapBrowse));}
@@ -20,6 +21,10 @@ window.hpRender=function(){
  if(hp.context===context&&host.dataset.ready)return;
  const terraceWood=(!reportMode&&hp.context.includes('terrasse')&&context.includes('terrasse'))?hp.species:'';
  if(hp.context!==context){Object.assign(hp,{context,group:'',type:'',producer:'',q:'',page:1,dimensions:{},species:terraceWood,lengthUpper:null,lengthOperator:'gte',verified:false,typeCounts:null,emptyShown:false});}
+ if(radiusExample&&hw.page==='karte'){
+  radiusExample=false;hp.areaActive=true;
+  v2.region_scope={mode:'radius',center:{label:'Zürich',lat:47.377,lon:8.54,source:'Ortsliste Holzwege'},radius_km:150};
+ }
  if(demoInitial&&hw.page==='planen'&&hpLayer()==='te-belag'){
   demoInitial=false;hp.species='Lärche/Douglasie';hp.areaActive=true;
   v2.region_scope={mode:'radius',center:{label:'Zürich',lat:47.377,lon:8.54,source:'Ortsliste Holzwege'},radius_km:150};
@@ -27,11 +32,11 @@ window.hpRender=function(){
  hpResetDraft();host.dataset.ready='true';
  host.innerHTML=`<header class="hp-heading"><div><${hw.page==='produkte'?'h1':'h2'} id="hp-title" tabindex="-1">${hw.page==='planen'?'Passende Produkte':'Produkte'} <button type="button" class="hp-info" popovertarget="hp-image-info" aria-label="Hinweise zu Bildern und Herkunft">i</button></${hw.page==='produkte'?'h1':'h2'}><p class="hp-context-path">${hpBrowse()?'':esc(hsSelectionLabel())}</p></div><div class="hp-heading-switches"><div class="hp-result-switch" role="group" aria-label="Ergebnisansicht"><button type="button" data-hp-result-view="list" aria-pressed="${hp.resultView==='list'}">Produkte</button><button type="button" data-hp-result-view="map" aria-pressed="${hp.resultView==='map'}">Karte</button></div></div></header>
  <div class="hp-taxonomy"><p class="hp-stage-label">${hw.page==='planen'?'Nach Produktgruppe filtern':'Produktgruppen'}</p><div id="hp-types" class="hp-types" role="group" aria-label="Produktgruppe wählen"></div><div id="hp-groups" class="hw-profile-groups" role="group" aria-label="Profil wählen"></div></div>
- <form id="hp-search-form" class="hp-compact-search" role="search"><label class="hp-query-field"><span class="hs-sr-only">Produktname oder Artikelnummer</span><input id="hp-query" type="search" maxlength="200" placeholder="Produkt / Artikelnummer" value="${esc(hp.q)}"></label><button type="button" class="hp-filter-trigger" popovertarget="hp-woods" id="hp-woods-trigger">Holzarten <span class="hp-chevron" aria-hidden="true"></span></button><button type="button" class="hp-filter-trigger" popovertarget="hp-length-panel" id="hp-length-trigger">${esc(hpRangeLabel())} <span class="hp-chevron" aria-hidden="true"></span></button><button type="button" class="hp-filter-trigger" popovertarget="hp-dimensions" id="hp-dim-trigger">Querschnitt <span class="hp-chevron" aria-hidden="true"></span></button><label class="hp-maker-field"><span class="hs-sr-only">Hersteller</span><select id="hp-maker-select" data-search-choice><option value="">Alle Hersteller</option></select></label><div class="hp-origin" role="group" aria-label="Holzherkunft"><button type="button" data-hp-origin="CH" aria-pressed="${hp.origin==='CH'}">Schweizer Holz</button><button type="button" data-hp-origin="all" aria-pressed="${hp.origin==='all'}">Alle</button></div><button type="button" class="hp-filter-trigger" data-hw-region data-hw-region-filter>${esc(hpAreaApplied()&&v2.region_scope?.mode==='radius'?v2.region_scope.radius_km+' km':hpAreaApplied()?'Gebiet aktiv':'Gebiet')} <span class="hp-chevron" aria-hidden="true"></span></button><button type="submit" class="hp-submit">OK</button></form>
- <div id="hp-woods" class="hp-dropdown" popover><header><strong>Holzarten</strong><small>Mehrere wählbar</small></header><div id="hp-wood-options" class="hp-choice-list"></div><footer><button type="button" data-hp-woods-reset>Alle Holzarten</button><button type="button" popovertarget="hp-woods" popovertargetaction="hide">Fertig</button></footer></div>
- <div id="hp-length-panel" class="hp-dropdown hp-length-dropdown" popover><header><strong>Länge</strong><small>Bereich in Metern</small></header><div class="hp-range-summary"><span id="hp-range-low-label"></span><span id="hp-range-high-label"></span></div><div class="hp-dual-range"><div class="hp-range-track"></div><div id="hp-range-fill" class="hp-range-fill"></div><input id="hp-length-min" type="range" min="0" max="12000" step="100" value="${hp.draftRange[0]}" aria-label="Minimale Länge"><input id="hp-length-max" type="range" min="0" max="12000" step="100" value="${hp.draftRange[1]}" aria-label="Maximale Länge"></div><div class="hp-range-scale"><span>0 / unter 1 m</span><span>12 m +</span></div><div class="hp-range-values"><label>Von <input id="hp-range-from" type="number" min="0" max="12000" step="100" value="${hp.draftRange[0]}"> mm</label><label>Bis <input id="hp-range-to" type="number" min="0" max="12000" step="100" value="${hp.draftRange[1]}"> mm</label></div><p>12 m + lässt längere Produkte zu. Gleiche Werte suchen eine exakte Länge.</p><footer><button type="button" data-hp-length-reset>Zurücksetzen</button><button type="button" popovertarget="hp-length-panel" popovertargetaction="hide">Fertig</button></footer></div>
- <div id="hp-dimensions" class="hp-dropdown" popover><header><strong>Querschnitt</strong><small>Millimeter</small></header><div id="hp-need"></div><footer><button type="button" popovertarget="hp-dimensions" popovertargetaction="hide">Fertig</button></footer></div>
- <div id="hp-active-filters" class="hw-active-filters"></div><div class="hw-result-bars"><p id="hp-status" class="hp-status" role="status"></p>${previewMode?'<button type="button" class="hw-new-only" data-only-new aria-pressed="'+!!hp.newOnly+'">Nur neue Angebote</button>':''}</div><section id="hp-result-map" class="hp-result-map" ${hp.resultView==='map'?'':'hidden'} aria-label="Produkte auf der Karte"></section><div class="hp-content" ${hp.resultView==='map'?'hidden':''}><div class="hp-results"><div id="hp-grid" class="hp-grid"></div><div id="hp-pages"></div></div><aside id="hp-detail" class="hp-detail" hidden><button type="button" class="hp-close" data-hp-close>Zurück zu den Produkten</button><div id="hp-detail-body"></div></aside></div><div id="hp-image-info" class="hp-info-popover" popover><strong>Bilder und Herkunft</strong><p>Die Produktkarten zeigen eigene Querschnittsschemata. Die Schweizerflagge kennzeichnet dokumentierte Schweizer-Holz-Angaben. Anbieterort und Holzherkunft bleiben getrennt.</p></div><p id="hp-saved-status" class="hp-saved-status" role="status"></p>`;
+ <form id="hp-search-form" class="hp-compact-search" role="search"><label class="hp-query-field"><span class="hs-sr-only">Produktname oder Artikelnummer</span><input id="hp-query" type="search" maxlength="200" placeholder="Produkt / Artikelnummer" value="${esc(hp.q)}"></label><button type="button" class="hp-filter-trigger" popovertarget="hp-woods" id="hp-woods-trigger">Holzarten <span class="hp-chevron" aria-hidden="true"></span></button><button type="button" class="hp-filter-trigger" popovertarget="hp-length-panel" id="hp-length-trigger">${esc(hpRangeLabel())} <span class="hp-chevron" aria-hidden="true"></span></button><button type="button" class="hp-filter-trigger" popovertarget="hp-dimensions" id="hp-dim-trigger">Querschnitt <span class="hp-chevron" aria-hidden="true"></span></button><label class="hp-maker-field"><span class="hs-sr-only">Hersteller</span><select id="hp-maker-select" data-search-choice><option value="">Alle Hersteller</option></select></label><button type="button" class="hp-filter-trigger" data-hw-region data-hw-region-filter><span class="hw-area-label">${esc(hwRegionShortLabel())}</span> <span class="hp-chevron" aria-hidden="true"></span></button><button type="submit" class="hp-submit">OK</button></form>
+ <div id="hp-woods" class="hp-dropdown" popover><header><strong>Holzarten</strong><small>Mehrere wählbar</small></header><div id="hp-wood-options" class="hp-choice-list"></div><footer><button type="button" data-hp-woods-reset>Alle Holzarten</button><button type="button" popovertarget="hp-woods" popovertargetaction="hide" data-hp-apply>Fertig</button></footer></div>
+ <div id="hp-length-panel" class="hp-dropdown hp-length-dropdown" popover><header><strong>Länge</strong><small>Bereich in Metern</small></header><div class="hp-range-summary"><span id="hp-range-low-label"></span><span id="hp-range-high-label"></span></div><div class="hp-dual-range"><div class="hp-range-track"></div><div id="hp-range-fill" class="hp-range-fill"></div><input id="hp-length-min" type="range" min="0" max="12000" step="100" value="${hp.draftRange[0]}" aria-label="Minimale Länge"><input id="hp-length-max" type="range" min="0" max="12000" step="100" value="${hp.draftRange[1]}" aria-label="Maximale Länge"></div><div class="hp-range-scale"><span>0 / unter 1 m</span><span>12 m +</span></div><div class="hp-range-values"><label>Von <input id="hp-range-from" type="number" min="0" max="12000" step="100" value="${hp.draftRange[0]}"> mm</label><label>Bis <input id="hp-range-to" type="number" min="0" max="12000" step="100" value="${hp.draftRange[1]}"> mm</label></div><p>12 m + lässt längere Produkte zu. Gleiche Werte suchen eine exakte Länge.</p><footer><button type="button" data-hp-length-reset>Zurücksetzen</button><button type="button" popovertarget="hp-length-panel" popovertargetaction="hide" data-hp-apply>Fertig</button></footer></div>
+ <div id="hp-dimensions" class="hp-dropdown" popover><header><strong>Querschnitt</strong><small>Millimeter</small></header><div id="hp-need"></div><footer><button type="button" popovertarget="hp-dimensions" popovertargetaction="hide" data-hp-apply>Fertig</button></footer></div>
+ <div id="hp-active-filters" class="hw-active-filters"></div><div class="hw-result-bars"><p id="hp-status" class="hp-status" role="status"></p>${previewMode?'<button type="button" class="hw-new-only" data-only-new aria-pressed="'+!!hp.newOnly+'">Nur neue Angebote</button>':''}</div><section id="hp-result-map" class="hp-result-map" ${hp.resultView==='map'?'':'hidden'} aria-label="Produkte auf der Karte"></section><div class="hp-content" ${hp.resultView==='map'?'hidden':''}><div class="hp-results"><div id="hp-grid" class="hp-grid"></div><div id="hp-pages"></div></div><aside id="hp-detail" class="hp-detail" hidden><button type="button" class="hp-close" data-hp-close>Zurück zu den Produkten</button><div id="hp-detail-body"></div></aside></div><div id="hp-image-info" class="hp-info-popover" popover><strong>Bilder und Herkunft</strong><p>Die Produktkarten zeigen eigene Querschnittsschemata. Die Suche zeigt nur Angebote, für die der Anbieter Schweizer Holz ausweist. Der Kartenpunkt zeigt die Adresse des Anbieters. Das konkrete Werk und die Herkunft einer Lieferung können abweichen.</p></div><p id="hp-saved-status" class="hp-saved-status" role="status"></p>`;
  hpRenderTypes();hpUpdateSpecies();hpUpdateRange();hpLoad();
 };
 function hpUpdateSpecies(){const focused=document.activeElement?.dataset?.hpWood;const list=$('#hp-wood-options');if(!list)return;const names=[...new Set([...hp.speciesOptions,...hp.draftWoods])].sort((a,b)=>a.localeCompare(b,'de'));list.innerHTML=names.map(s=>`<button type="button" class="hp-dot-choice" data-hp-wood="${esc(s)}" aria-pressed="${hp.draftWoods.includes(s)}"><span class="hp-choice-dot" aria-hidden="true"></span>${esc(s)}</button>`).join('');$('#hp-woods-trigger').innerHTML=(hp.draftWoods.length?esc(hp.draftWoods.length===1?hp.draftWoods[0]:hp.draftWoods.length+' Holzarten'):'Holzarten')+' <span class="hp-chevron" aria-hidden="true"></span>';if(focused&&$('#hp-woods').matches(':popover-open'))document.querySelector('[data-hp-wood="'+CSS.escape(focused)+'"]')?.focus({preventScroll:true});}
@@ -44,24 +49,66 @@ function hpRenderTypes(renderNeed=true){
 }
 function hpRenderNeed(){const spec=v2Spec(hp.type);$('#hp-need').innerHTML=spec?`<div class="hp-cross-fields">${spec.dimension_fields.filter(f=>f.id!=='length_mm').map(f=>`<label>${esc(f.label)}<input id="hp-${esc(f.id)}" data-hp-dimension="${esc(f.id)}" type="number" min="0.001" max="100000" step="any" value="${esc(hp.dimensions[f.id]||'')}" placeholder="Alle"></label>`).join('')}</div>`:'<p>Wähle zuerst eine Produktgruppe für Breite, Höhe oder Stärke.</p>';}
 window.hpChooseType=function(type){if(!hpTypes().includes(type)&&type)return;hp.type=type;hp.group='';hp.dimensions=hp.dimensions.length_mm?{length_mm:hp.dimensions.length_mm}:{};hp.page=1;hpCloseDetail();hpRenderTypes();hpLoad();};
-function hpParams(){return new URLSearchParams({component_id:'',layer_id:'',contexts:hpContexts().length?JSON.stringify(hpContexts()):'',type_id:hp.type,q:hp.q,origin:hp.origin,producer:hp.producer,page:hp.page,verified:hp.verified?'1':'0',species:hp.species,length_operator:hp.lengthOperator,length_upper:hp.lengthUpper||'',group:hp.group,area:hpAreaApplied()?JSON.stringify(v2.region_scope):'',...hp.dimensions});}
-function hpReadFilters(){hp.q=$('#hp-query').value.trim();hp.producer=$('#hp-maker-select').value;hp.species=hp.draftWoods.join('/');hp.dimensions={};document.querySelectorAll('[data-hp-dimension]').forEach(f=>{if(f.value)hp.dimensions[f.dataset.hpDimension]=Number(f.value);});const [lo,hi]=hp.draftRange;hp.lengthUpper=null;if(lo||hi<12000){hp.dimensions.length_mm=lo||hi;hp.lengthOperator=hi===12000?'gte':lo===hi?'eq':!lo?'lte':'between';if(hp.lengthOperator==='between')hp.lengthUpper=hi;}else hp.lengthOperator='gte';hp.page=1;document.querySelectorAll('.hp-dropdown:popover-open').forEach(p=>p.hidePopover());hpCloseDetail();hpLoad();}
+function hpParams(){return new URLSearchParams({component_id:'',layer_id:'',contexts:hpContexts().length?JSON.stringify(hpContexts()):'',type_id:hp.type,q:hp.q,origin:'CH',producer:hp.producer,page:hp.page,verified:hp.verified?'1':'0',species:hp.species,length_operator:hp.lengthOperator,length_upper:hp.lengthUpper||'',group:hp.group,area:hpAreaApplied()?JSON.stringify(v2.region_scope):'',...hp.dimensions});}
+function hpFilterDraft(){
+ const dimensions={};
+ document.querySelectorAll('[data-hp-dimension]').forEach(field=>{
+   if(field.value)dimensions[field.dataset.hpDimension]=Number(field.value);
+ });
+ const [lo,hi]=hp.draftRange;
+ let lengthOperator='gte',lengthUpper=null;
+ if(lo||hi<12000){
+   dimensions.length_mm=lo||hi;
+   lengthOperator=hi===12000?'gte':lo===hi?'eq':!lo?'lte':'between';
+   if(lengthOperator==='between')lengthUpper=hi;
+ }
+ return {q:$('#hp-query').value.trim(),producer:$('#hp-maker-select').value,
+   species:hp.draftWoods.join('/'),dimensions,lengthOperator,lengthUpper};
+}
+function hpSyncSubmit(){
+ const submit=$('#hp-search-form .hp-submit');
+ if(!submit)return false;
+ const draft=hpFilterDraft();
+ const changed=['q','producer','species','lengthOperator','lengthUpper'].some(k=>draft[k]!==hp[k])||
+   Object.keys({...draft.dimensions,...hp.dimensions}).some(k=>draft.dimensions[k]!==hp.dimensions[k]);
+ submit.classList.toggle('is-pending',changed);
+ submit.setAttribute('aria-label',changed?'OK – Änderungen anwenden':'OK – Produkte suchen');
+ return changed;
+}
+function hpReadFilters(){
+ const invalid=document.querySelector('#hp-dimensions input:invalid');
+ if(invalid){
+   const panel=$('#hp-dimensions');
+   if(!panel.matches(':popover-open'))panel.showPopover();
+   invalid.reportValidity();return;
+ }
+ Object.assign(hp,hpFilterDraft(),{page:1});
+ document.querySelectorAll('.hp-dropdown:popover-open').forEach(p=>p.hidePopover());
+ hpLoad();
+}
+function hpArrow(direction){
+ const path=direction==='next'?'M9 5l7 7-7 7':'M15 5l-7 7 7 7';
+ return `<svg class="hp-arrow" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="${path}"/></svg>`;
+}
 async function hpLoad(){
+ hpSyncSubmit();
  hpCloseDetail();
  const ticket=++hp.ticket,grid=$('#hp-grid'),status=$('#hp-status');if(!grid)return;hp.mapTicket++;hp.mapPoint=null;hp.mapDetail=null;hp.mapPage=1;hp.items=[];grid.inert=true;grid.setAttribute('aria-busy','true');status.textContent='Produkte werden geladen …';
  try{const m=await api('/api/producer-catalog/explore?'+hpParams());if(ticket!==hp.ticket||!grid.isConnected)return;hp.items=m.items;hp.locations=m.locations||[];hp.typeCounts=m.type_counts||{};hp.groups=m.groups||[];hp.speciesOptions=m.species_options||[];hp.mapRows=m.items;hp.mapTotal=m.total;hpRenderTypes(false);hpUpdateSpecies();
- status.dataset.total=m.total;status.dataset.confirmed=m.confirmed_count;status.textContent=num(m.total)+(m.total===1?' Produkt':' Produkte');
- if(!reportMode&&hpLayer()==='dach-rand'&&hp.origin==='CH')status.textContent+=' · Ort- und Stirnbretter aus der EU findest du unter «Alle».';
+ status.dataset.total=m.total;status.dataset.confirmed=m.confirmed_count;status.textContent=num(m.total)+(m.total===1?' Produkt':' Produkte')+' aus Schweizer Holz';
  if(!reportMode&&hpComponent()==='terrasse'&&hpLayer()!=='te-belag')status.textContent+=' · Bei Latten die Eignung für den Aussenbereich prüfen.';
  const maker=$('#hp-maker-select'),current=maker.value;maker.innerHTML='<option value="">Alle Hersteller</option>'+[...new Set([...(m.producers||[]),...(hp.producer?[hp.producer]:[])])].map(s=>`<option value="${esc(s)}" ${s===(hp.producer||current)?'selected':''}>${esc(s)}</option>`).join('');
  const profileParent=hp.type||(hpTypes().length===1?hpTypes()[0]:'');$('#hp-groups').innerHTML=profileParent&&(hp.groups.length||hp.group)?`<span class="hp-stage-label">Profile · ${esc(hpTypeLabel(profileParent))}</span><div class="hp-profile-segments"><button type="button" data-hp-group="" aria-pressed="${!hp.group}"><span class="hp-choice-dot"></span>Alle Profile</button>${hp.groups.map(g=>`<button type="button" data-hp-group="${esc(g.id)}" aria-pressed="${hp.group===g.id}"><span class="hp-choice-dot"></span>${esc(g.label)}</button>`).join('')}</div>`:'';
  $('.hp-context-path').textContent=[hpBrowse()?'':hsSelectionLabel(),hp.type?hpTypeLabel(hp.type):'',hp.group?hp.groups.find(g=>g.id===hp.group)?.label||hp.groupLabel:''].filter(Boolean).join(' › ');
- const chips=[hp.producer?['producer',hp.producer]:null,hp.group?['group',hp.groups.find(g=>g.id===hp.group)?.label||hp.groupLabel||hp.group]:null,hp.species?['species',hp.species.split('/').join(', ')]:null,hp.dimensions.length_mm?['length',hpRangeLabel()]:null,hpAreaApplied()?['area',v2RegionLabel(v2.region_scope)]:null].filter(Boolean);$('#hp-active-filters').innerHTML=chips.map(([id,label])=>`<button type="button" data-hp-clear="${id}">${esc(label)} <span>×</span></button>`).join('');
+ const chips=[hp.producer?['producer',hp.producer]:null,hp.group?['group',hp.groups.find(g=>g.id===hp.group)?.label||hp.groupLabel||hp.group]:null,hp.species?['species',hp.species.split('/').join(', ')]:null,hp.dimensions.length_mm?['length',hpRangeLabel()]:null,...Array.from(document.querySelectorAll('[data-hp-dimension]'),field=>{
+   const key=field.dataset.hpDimension,value=hp.dimensions[key];
+   return value?['dim-'+key,field.closest('label').textContent.trim()+' '+num(value)+' mm']:null;
+ }),hpAreaApplied()?['area',hwRegionShortLabel()]:null].filter(Boolean);$('#hp-active-filters').innerHTML=chips.map(([id,label])=>`<button type="button" data-hp-clear="${id}" aria-label="${esc(label)} entfernen">${esc(label)} <span aria-hidden="true">×</span></button>`).join('');
  grid.innerHTML=m.items.length?m.items.map(hpCard).join(''):hpTypes().length?'<div class="hp-empty"><h3>Keine Produkte in dieser Auswahl</h3><p>Ändere die Filter oder wähle eine andere Produktgruppe.</p></div>':'<div class="hp-empty"><h3>Produkte noch nicht erfasst</h3><p>Für diese Anwendung ist noch keine Produktgruppe zugeordnet. Wähle eine andere Funktion oder suche direkt nach Produkten.</p></div>';$('#hp-pages').innerHTML=hpPagination(m.total,hp.page,'data-hp-page');hpRenderResultMap();
  }catch(e){if(ticket===hp.ticket&&grid.isConnected){status.textContent='Produkte konnten nicht geladen werden.';grid.innerHTML=`<p role="alert">${esc(e.message)} <button type="button" data-hp-retry>Erneut laden</button></p>`;}}
  finally{if(ticket===hp.ticket){grid.removeAttribute('aria-busy');grid.inert=false;}}
 }
-function hpPagination(total,page,attr){return total>24?`<nav class="hp-pages"><button type="button" ${attr}="${page-1}" ${page===1?'disabled':''}>Zurück</button><span>${page} / ${Math.ceil(total/24)}</span><button type="button" ${attr}="${page+1}" ${page*24>=total?'disabled':''}>Weitere Produkte</button></nav>`:'';}
+function hpPagination(total,page,attr){return total>24?`<nav class="hp-pages" aria-label="Produktseiten"><button type="button" ${attr}="${page-1}" ${page===1?'disabled':''}>${hpArrow('back')}Zurück</button><span>${page} / ${Math.ceil(total/24)}</span><button type="button" ${attr}="${page+1}" ${page*24>=total?'disabled':''}><span>Weitere<span class="hp-page-long"> Produkte</span></span>${hpArrow('next')}</button></nav>`:'';}
 function hpRenderResultMap(){
  const pane=$('#hp-result-map'); if(!pane)return;
  pane.hidden=hp.resultView!=='map'; $('.hp-content').hidden=!pane.hidden;
@@ -70,7 +117,9 @@ function hpRenderResultMap(){
  const missing=hp.locations.length-new Set(groups.flatMap(g=>g.names)).size;
  hp.mapClusters=groups;
  pane.innerHTML='<div class="hp-map-workspace"><div class="hp-map-canvas"><div class="hw-map"></div></div><aside class="hp-map-products" aria-label="Produkte am gewählten Standort"><div id="hp-map-rail"></div></aside></div>';
- hwGeo.mount(pane.querySelector('.hw-map'),groups,{results:true,missing});
+ const site=v2.project_site;
+ hwGeo.mount(pane.querySelector('.hw-map'),groups,{results:true,missing,scope:hpAreaApplied()?v2.region_scope:null,
+   site,point:site?hwMapPoint(site.lat,site.lon):null});
  hpRenderMapRail();
 }
 function hpMapCard(row){return hpCard(row).replaceAll('data-hp-detail=','data-hp-map-detail=').replaceAll('aria-controls="hp-detail"','aria-controls="hp-map-product-detail"');}
@@ -78,7 +127,7 @@ function hpRenderMapRail(){
  const rail=$('#hp-map-rail');if(!rail)return;
  const point=hp.mapPoint===null?null:hp.mapClusters[hp.mapPoint];
  const subtitle=point?hwGeo.place(point):(hp.locations.length===1?'1 Anbieter':num(hp.locations.length)+' Anbieter');
- rail.innerHTML=`<header class="hp-map-rail-head">${point?'<button type="button" data-hp-map-all>‹ Alle Standorte</button>':''}<h3>${num(hp.mapTotal)} ${hp.mapTotal===1?'Produkt':'Produkte'}</h3><p>${esc(subtitle)}</p></header><div id="hp-map-product-list" class="hp-map-product-list">${hp.mapRows.map(hpMapCard).join('')||'<p>Keine Produkte für diese Auswahl.</p>'}</div><div id="hp-map-product-detail" hidden></div><div id="hp-map-pagination">${hpPagination(hp.mapTotal,hp.mapPage,'data-hp-map-page')}</div>`;
+ rail.innerHTML=`<header class="hp-map-rail-head">${point?'<button type="button" data-hp-map-all>'+hpArrow('back')+'Alle Standorte</button>':''}<h3>${num(hp.mapTotal)} ${hp.mapTotal===1?'Produkt':'Produkte'}</h3><p>${esc(subtitle)}</p></header><div id="hp-map-product-list" class="hp-map-product-list">${hp.mapRows.map(hpMapCard).join('')||'<p>Keine Produkte für diese Auswahl.</p>'}</div><div id="hp-map-product-detail" hidden></div><div id="hp-map-pagination">${hpPagination(hp.mapTotal,hp.mapPage,'data-hp-map-page')}</div>`;
  rail.parentElement.scrollTop=0;
 }
 function hpMapBack(){
@@ -88,8 +137,8 @@ function hpMapBack(){
  rail.parentElement.scrollTop=hp.mapScroll||0;
  if(id)rail.querySelector('[data-hp-map-detail="'+CSS.escape(id)+'"]')?.focus({preventScroll:true});
 }
-async function hpLoadMapPoint(index,page=1){const ticket=++hp.mapTicket;hp.mapDetail=null;hp.mapScroll=0;hp.mapPoint=index;hp.mapPage=page;document.querySelectorAll('.hp-result-marker').forEach(m=>m.classList.toggle('is-selected',index!==null&&Number(m.dataset.hpMapCluster)===index));const rail=$('#hp-map-rail');if(!rail)return;rail.innerHTML='<p class="hp-map-loading" role="status">Produkte werden geladen …</p>';const params=hpParams();params.set('page',page);if(index!==null)params.set('producer_names',JSON.stringify(hp.mapClusters[index].providers.map(p=>p.producer)));try{const m=await api('/api/producer-catalog/explore?'+params);if(ticket!==hp.mapTicket||!rail.isConnected)return;hp.mapRows=m.items;hp.mapTotal=m.total;hpRenderMapRail();}catch(error){if(ticket===hp.mapTicket&&rail.isConnected)rail.innerHTML=`<p>${esc(error.message)}</p><button type="button" data-hp-map-all>Zurück zu allen Produkten</button>`;}}
-async function hpMapDetail(id){const ticket=++hp.mapTicket;hp.mapDetail=id;const rail=$('#hp-map-rail');hp.mapScroll=rail.parentElement.scrollTop;rail.parentElement.scrollTop=0;rail.innerHTML=`<header class="hp-map-rail-head"><button type="button" data-hp-map-back>‹ ${hp.mapTotal===1?'Zurück zum Produkt':'Zurück zu '+num(hp.mapTotal)+' Produkten'}</button></header><div id="hp-map-product-detail"></div>`;await window.showProducerProduct(id,$('#hp-map-product-detail'));if(ticket===hp.mapTicket&&rail.isConnected)$('#hp-map-product-detail h2')?.focus({preventScroll:true});}
+async function hpLoadMapPoint(index,page=1){const ticket=++hp.mapTicket;hp.mapDetail=null;hp.mapScroll=0;hp.mapPoint=index;hp.mapPage=page;document.querySelectorAll('.hp-result-marker').forEach(m=>m.classList.toggle('is-selected',index!==null&&Number(m.dataset.hpMapCluster)===index));const rail=$('#hp-map-rail');if(!rail)return;rail.innerHTML='<p class="hp-map-loading" role="status">Produkte werden geladen …</p>';const params=hpParams();params.set('page',page);if(index!==null)params.set('producer_names',JSON.stringify(hp.mapClusters[index].providers.map(p=>p.producer)));try{const m=await api('/api/producer-catalog/explore?'+params);if(ticket!==hp.mapTicket||!rail.isConnected)return;hp.mapRows=m.items;hp.mapTotal=m.total;hpRenderMapRail();}catch(error){if(ticket===hp.mapTicket&&rail.isConnected)rail.innerHTML=`<p>${esc(error.message)}</p><button type="button" data-hp-map-all>${hpArrow("back")}Zurück zu allen Produkten</button>`;}}
+async function hpMapDetail(id){const ticket=++hp.mapTicket;hp.mapDetail=id;const rail=$('#hp-map-rail');hp.mapScroll=rail.parentElement.scrollTop;rail.parentElement.scrollTop=0;rail.innerHTML=`<header class="hp-map-rail-head"><button type="button" data-hp-map-back>${hpArrow("back")}${hp.mapTotal===1?'Zurück zum Produkt':'Zurück zu '+num(hp.mapTotal)+' Produkten'}</button></header><div id="hp-map-product-detail"></div>`;await window.showProducerProduct(id,$('#hp-map-product-detail'));if(ticket===hp.mapTicket&&rail.isConnected)$('#hp-map-product-detail h2')?.focus({preventScroll:true});}
 
 function hpProductName(p){
  // Only remove information already shown on the card; keep the original in details/title.
@@ -104,7 +153,6 @@ function hpSaveMarkup(p,saved){
 function hpCard(row){
  const p=row.product,saved=pagesIsSaved(p.id),d=productCompactDimensions(p,row.matched_type_id);
  return `<article class="hp-card ${p.origin_region==='CH'&&p.origin_status!=='Quellenkonflikt'?'hp-card-ch':'hp-card-origin-open'}" data-hp-product="${esc(p.id)}" data-hp-producer-name="${esc(p.producer)}" data-hp-status="${esc(row.dimension_status)}">
- <div class="hp-origin-corner">${productOriginBadge(p,{compact:true})}</div>
  <button type="button" class="hp-card-open" data-hp-detail="${esc(p.id)}" aria-expanded="false" aria-controls="hp-detail">${productShape(p,row.assignment)}<span class="hp-card-copy"><span class="eyebrow">${productProducerLogo(p)}${p.review_status?'<span class="hw-review-tag">Prüfung offen</span>':''}</span><strong title="${esc(p.family)}">${esc(hpProductName(p))}</strong></span></button>
  <div class="hp-card-meta"><p class="hp-dimension ${d.open?'hp-value-open':''}" title="${esc(d.label)}${d.label.includes('Deck')?'; Deckbreite ersetzt keine Nennbreite':''}"><strong>${esc(d.value)}</strong></p><div class="hp-material-line">${p.species?.length?`<span class="hp-species-known">${esc(p.species.join(' / '))}</span>`:''}${p.density_kg_m3?`<span class="hp-density" title="Rohdichte, keine Plattendicke">${esc(p.density_kg_m3)} kg/m³</span>`:''}${p.grade?`<span class="hp-grade">${esc(p.grade)}</span>`:''}</div>${row.dimension_status!=='not_requested'?`<p class="hp-match ${row.dimension_status==='unknown'?'hp-value-open':''}">${esc(row.label)}</p>`:''}</div>
  ${hpSaveMarkup(p,saved)}</article>`;
@@ -206,7 +254,7 @@ function hpPresentDetail(body,p){
 function hpVariantLinks(snapshot,p,facts,body){
  if(!body.isConnected||body.dataset.productId!==p.id||!facts.isConnected)return;
  if(hw.page==='vorhaben')return;
- const family=snapshot.catalogue.filter(({product:v})=>v.producer===p.producer&&v.family===p.family);
+ const family=snapshot.catalogue.filter(({product:v})=>v.producer===p.producer&&v.family===p.family&&v.origin_region==='CH'&&v.origin_status!=='Quellenkonflikt');
  if(family.length<2)return;
  // Keep the quick switch inside the active search. The separate comparison page shows the entire family.
  const all=facts.querySelector('.hw-reference a');
@@ -255,7 +303,7 @@ async function hpSaveFullProject(id,button){
  let p=hpSavedPosition(row.matched_type_id);
  if(!p)p=v2.positions.find(p=>p.type_id===row.matched_type_id&&p.component_id===hpComponent()&&p.layer_id===hpLayer()&&JSON.stringify(p.dimensions)===JSON.stringify(hp.dimensions)&&p.species===hp.species&&p.producer_product_ids.includes(id));
  const existing=!!p;
- if(!p){if(v2.positions.length>=80)return toast('Bis zu 80 Positionen je Vorhaben.');p=v2NewPosition(row.matched_type_id);const ctx=row.matched_context||{component_id:hpComponent(),layer_id:hpLayer()};p.component_id=ctx.component_id;p.layer_id=ctx.layer_id;p.dimensions={...hp.dimensions};if(!['gte','eq'].includes(hp.lengthOperator))delete p.dimensions.length_mm;p.species=hp.species;p.origin_goal=hp.origin==='CH'?'swiss':'open';p.title=(hpBrowse()?'':mpContextText(p)+' · ')+v2Spec(p.type_id).label;}
+ if(!p){if(v2.positions.length>=80)return toast('Bis zu 80 Positionen je Vorhaben.');p=v2NewPosition(row.matched_type_id);const ctx=row.matched_context||{component_id:hpComponent(),layer_id:hpLayer()};p.component_id=ctx.component_id;p.layer_id=ctx.layer_id;p.dimensions={...hp.dimensions};if(!['gte','eq'].includes(hp.lengthOperator))delete p.dimensions.length_mm;p.species=hp.species;p.origin_goal='swiss';p.title=(hpBrowse()?'':mpContextText(p)+' · ')+v2Spec(p.type_id).label;}
  else p=structuredClone(p);
  const selected=p.producer_product_ids.includes(id);if(!selected&&p.producer_product_ids.length>=12)return toast('Bis zu zwölf Produkte je Position merken.');
  p.producer_product_ids=selected?p.producer_product_ids.filter(x=>x!==id):[...p.producer_product_ids,id];
@@ -278,6 +326,17 @@ document.addEventListener('input',event=>{
  const id=event.target.id;if(!['hp-length-min','hp-length-max','hp-range-from','hp-range-to'].includes(id))return;
  let [lo,hi]=hp.draftRange;const value=Math.max(0,Math.min(12000,Number(event.target.value)||0));if(['hp-length-min','hp-range-from'].includes(id))lo=Math.min(value,hi);else hi=Math.max(100,value,lo);hp.draftRange=[lo,hi];hpUpdateRange();
 });
+document.addEventListener('input',event=>{
+ if(event.target.closest('#hp-search-form,#hp-length-panel,#hp-dimensions'))hpSyncSubmit();
+});
+document.addEventListener('change',event=>{
+ if(event.target.id==='hp-maker-select'&&hpSyncSubmit())hpReadFilters();
+});
+document.addEventListener('keydown',event=>{
+ if(event.key==='Enter'&&!event.defaultPrevented&&event.target.matches('#hp-length-panel input,#hp-dimensions input')){
+   event.preventDefault();event.target.closest('.hp-dropdown').querySelector('[data-hp-apply]').click();
+ }
+});
 document.addEventListener('click',event=>{
  const b=event.target.closest('button');const marker=event.target.closest('[data-hp-map-cluster]');
  if(marker){
@@ -297,11 +356,21 @@ document.addEventListener('click',event=>{
  if(b.hasAttribute('data-hp-type'))hpChooseType(b.dataset.hpType);
  if(b.hasAttribute('data-hp-gaps')){hp.emptyShown=!hp.emptyShown;hpRenderTypes(false);document.querySelector('[data-hp-gaps]')?.focus({preventScroll:true});if(hp.emptyShown){const list=$('#hp-types'),extra=list.querySelector('.hp-types-extra');list.scrollTo({left:Math.max(0,extra.offsetLeft-list.offsetLeft-120),behavior:'smooth'});}}
  if(b.hasAttribute('data-hp-group')){hp.group=b.dataset.hpGroup;hp.groupLabel=b.textContent;hp.page=1;hpLoad();}
+ if(b.hasAttribute('data-hp-apply')){
+   event.preventDefault();
+   const panel=b.closest('.hp-dropdown');
+   if(hpSyncSubmit())hpReadFilters();
+   else panel.hidePopover();
+   if(!panel.matches(':popover-open'))document.querySelector('#hp-search-form [popovertarget="'+panel.id+'"]')?.focus({preventScroll:true});
+   return;
+ }
  if(b.hasAttribute('data-hp-wood')){const s=b.dataset.hpWood;hp.draftWoods=hp.draftWoods.includes(s)?hp.draftWoods.filter(v=>v!==s):[...hp.draftWoods,s];hpUpdateSpecies();}
  if(b.hasAttribute('data-hp-woods-reset')){hp.draftWoods=[];hpUpdateSpecies();}
  if(b.hasAttribute('data-hp-length-reset')){hp.draftRange=[0,12000];hpUpdateRange();}
- if(b.hasAttribute('data-hp-origin')){hp.origin=b.dataset.hpOrigin;document.querySelectorAll('[data-hp-origin]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));hp.page=1;hpLoad();}
- if(b.dataset.hpClear){const key=b.dataset.hpClear;if(key==='area')hp.areaActive=false;else if(key==='length'){delete hp.dimensions.length_mm;hp.lengthUpper=null;}else hp[key]='';hpResetDraft();hpUpdateSpecies();hpUpdateRange();if(key==='producer')$('#hp-maker-select').value='';hp.page=1;hwUpdateArea();hpLoad();}
+ if(b.matches('[data-hp-wood],[data-hp-woods-reset],[data-hp-length-reset]'))hpSyncSubmit();
+ if(b.dataset.hpClear){const key=b.dataset.hpClear;if(key==='area')hp.areaActive=false;else if(key.startsWith('dim-')){
+   delete hp.dimensions[key.slice(4)];hpRenderNeed();
+ }else if(key==='length'){delete hp.dimensions.length_mm;hp.lengthUpper=null;hp.lengthOperator='gte';}else hp[key]='';hpResetDraft();hpUpdateSpecies();hpUpdateRange();if(key==='producer')$('#hp-maker-select').value='';hp.page=1;hwUpdateArea();hpLoad();}
  if(b.dataset.hpResultView){
   if(hw.page==='karte'&&b.dataset.hpResultView==='list'){location.hash='produkte';return;}
    if(hp.resultView===b.dataset.hpResultView)return;
@@ -312,7 +381,17 @@ document.addEventListener('click',event=>{
    if(hp.resultView==='list')hpRenderResultMap();
  }
  if(b.dataset.hpView){hpCloseDetail();setProductMediaMode(b.dataset.hpView);document.querySelectorAll('[data-hp-view]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));$('#hp-grid').innerHTML=hp.items.map(hpCard).join('');if(hp.resultView==='map'){if(hp.mapDetail)hpMapDetail(hp.mapDetail);else hpRenderMapRail();}}
- if(b.dataset.hpPage){hp.page=Number(b.dataset.hpPage);hpLoad();}
+ if(b.dataset.hpPage){
+   hp.page=Number(b.dataset.hpPage);
+   const requested=hp.page;
+   hpLoad().then(()=>{
+     if(hp.page!==requested||hp.resultView!=='list')return;
+     const status=$('#hp-status');
+     if(!status||status.getClientRects().length===0)return;
+     status.scrollIntoView({block:'start'});
+     $('#hp-grid .hp-card-open')?.focus({preventScroll:true});
+   });
+ }
  if(b.dataset.hpMapPage)hpLoadMapPoint(hp.mapPoint,Number(b.dataset.hpMapPage));
  if(b.hasAttribute('data-hp-map-all')){hwGeo.home();hpLoadMapPoint(null);}
  if(b.hasAttribute('data-hp-map-back'))hpMapBack();
